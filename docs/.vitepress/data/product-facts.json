@@ -106,7 +106,7 @@
   },
   "subscriptionService": {
     "toolSupportCatalog": "docs/.vitepress/data/tool-catalog.json",
-    "unsupportedByJego": ["v2rayn", "v2rayng", "loon", "oneclick"],
+    "unsupportedByJego": ["v2rayng", "loon", "oneclick"],
     "deviceLimit": 6,
     "reviewStatus": "verified",
     "lastVerified": "2026-07-10",

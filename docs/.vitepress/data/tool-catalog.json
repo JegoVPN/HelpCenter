@@ -17,7 +17,7 @@
     "sing-boxforapple": "supported",
     "surfboard": "supported",
     "surge": "supported",
-    "v2rayn": "unsupported",
+    "v2rayn": "supported",
     "v2rayng": "unsupported"
   },
   "tools": [
@@ -37,7 +37,7 @@
     { "slug": "sing-boxforapple", "name": { "zh": "sing-box for Apple", "en": "sing-box for Apple" }, "platforms": ["macos", "ios", "ipados", "tvos"], "architectures": [], "subscriptionFormats": [], "lifecycle": "current", "recommendation": "recommended", "securityStatus": "needs-review", "supportedVersions": [], "replacements": [], "officialSources": ["https://github.com/SagerNet/sing-box", "https://apps.apple.com/app/sing-box-vt/id6673731168"], "lastVerified": "2026-07-10" },
     { "slug": "surfboard", "name": { "zh": "Surfboard", "en": "Surfboard" }, "platforms": ["android"], "architectures": [], "subscriptionFormats": [], "lifecycle": "current", "recommendation": "not-recommended", "securityStatus": "needs-review", "supportedVersions": [], "replacements": [], "officialSources": ["https://github.com/getsurfboard/surfboard"], "lastVerified": "2026-07-10" },
     { "slug": "surge", "name": { "zh": "Surge", "en": "Surge" }, "platforms": ["macos", "ios"], "architectures": [], "subscriptionFormats": [], "lifecycle": "current", "recommendation": "recommended", "securityStatus": "needs-review", "supportedVersions": [], "replacements": [], "officialSources": ["https://nssurge.com/", "https://apps.apple.com/us/app/surge-3/id1442620678"], "lastVerified": "2026-07-10" },
-    { "slug": "v2rayn", "name": { "zh": "v2rayN", "en": "v2rayN" }, "platforms": ["windows"], "architectures": [], "subscriptionFormats": [], "lifecycle": "current", "recommendation": "not-recommended", "securityStatus": "needs-review", "supportedVersions": [], "replacements": ["flclash", "clashverge"], "officialSources": ["https://github.com/2dust/v2rayN"], "lastVerified": "2026-07-10" },
+    { "slug": "v2rayn", "name": { "zh": "v2rayN", "en": "v2rayN" }, "platforms": ["windows"], "architectures": [], "subscriptionFormats": [], "lifecycle": "current", "recommendation": "advanced", "securityStatus": "needs-review", "supportedVersions": [], "replacements": [], "officialSources": ["https://github.com/2dust/v2rayN"], "lastVerified": "2026-11-04" },
     { "slug": "v2rayng", "name": { "zh": "v2rayNG", "en": "v2rayNG" }, "platforms": ["android"], "architectures": [], "subscriptionFormats": [], "lifecycle": "current", "recommendation": "not-recommended", "securityStatus": "needs-review", "supportedVersions": [], "replacements": ["sing-boxforandroid", "flclash"], "officialSources": ["https://github.com/2dust/v2rayNG", "https://play.google.com/store/apps/details?id=com.v2ray.ang"], "lastVerified": "2026-07-10" }
   ]
 }

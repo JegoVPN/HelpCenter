@@ -8865,12 +8865,16 @@
       ],
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 15,
-        "currentMediaCount": 15,
+        "currentMediaCount": 13,
         "removedMedia": [
-          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png"
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png",
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FaYKfbg1ALEl3fpQZmO82_2F1706695132-v2rayN-enable-Router-Mode_2.jpg",
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FuPiGnlIgKPEkDUipRhw3_2F1707289273-v2rayN-Choose-Node_3.jpg"
         ],
         "approvedRemovedMedia": [
-          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png"
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png",
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FaYKfbg1ALEl3fpQZmO82_2F1706695132-v2rayN-enable-Router-Mode_2.jpg",
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FuPiGnlIgKPEkDUipRhw3_2F1707289273-v2rayN-Choose-Node_3.jpg"
         ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
@@ -15822,12 +15826,16 @@
       ],
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 15,
-        "currentMediaCount": 15,
+        "currentMediaCount": 13,
         "removedMedia": [
-          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png"
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png",
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FaYKfbg1ALEl3fpQZmO82_2F1706695132-v2rayN-enable-Router-Mode_2.jpg",
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FuPiGnlIgKPEkDUipRhw3_2F1707289273-v2rayN-Choose-Node_3.jpg"
         ],
         "approvedRemovedMedia": [
-          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png"
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png",
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FaYKfbg1ALEl3fpQZmO82_2F1706695132-v2rayN-enable-Router-Mode_2.jpg",
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FuPiGnlIgKPEkDUipRhw3_2F1707289273-v2rayN-Choose-Node_3.jpg"
         ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,

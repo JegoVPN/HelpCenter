@@ -47,13 +47,13 @@ MetaCubeX launched the new Mihomo kernel based on Clash core, the team continuou
 
 sing-box is a cross-platform network proxy project. GUI.for.SingBox is a community GUI. Verify current protocols, platforms, versions, and official command-line packages from each project source.
 
+<div class="client-guide-link"><img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FzSfmyRFCh3igxLUDkYXc_2Fimage_2.png" width="26" height="26" alt="v2rayN icon"><a href="/en/subscription/clients/v2rayn">v2rayN</a></div>
+
+v2rayN is a widely used proxy client for Windows. Use version 6.32 or later; the Jego subscription runs as a custom configuration on the mihomo core.
+
 ---
 
 ### More clients
-
-<div class="client-guide-link"><img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FzSfmyRFCh3igxLUDkYXc_2Fimage_2.png" width="26" height="26" alt="v2rayN icon"><a href="/en/subscription/clients/v2rayn">v2rayN</a></div>
-
-v2rayN is a proxy software client for Windows systems, with powerful features and support for multiple proxy protocols such as VMess, VLESS, Trojan, Socks, Shadowsocks and other proxy protocols.
 
 <div class="client-guide-link"><img src="/images/image_clash_2.png" width="26" height="26" alt="Clash icon"><a href="/en/subscription/clients/clash-for-windows">Clash for Windows</a></div>
 

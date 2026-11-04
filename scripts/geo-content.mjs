@@ -141,7 +141,9 @@ export const APPROVED_MEDIA_RETIREMENTS = {
     '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIJSBJWhaXZhdze3wrTAj_2Fimage_2.png'
   ],
   'docs/en/tool/v2rayn.md': [
-    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png'
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png',
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FuPiGnlIgKPEkDUipRhw3_2F1707289273-v2rayN-Choose-Node_3.jpg',
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FaYKfbg1ALEl3fpQZmO82_2F1706695132-v2rayN-enable-Router-Mode_2.jpg'
   ],
   'docs/en/tool/v2rayng.md': [
     '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png'
@@ -198,7 +200,9 @@ export const APPROVED_MEDIA_RETIREMENTS = {
     '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIJSBJWhaXZhdze3wrTAj_2Fimage_2.png'
   ],
   'docs/tool/v2rayn.md': [
-    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png'
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png',
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FuPiGnlIgKPEkDUipRhw3_2F1707289273-v2rayN-Choose-Node_3.jpg',
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FaYKfbg1ALEl3fpQZmO82_2F1706695132-v2rayN-enable-Router-Mode_2.jpg'
   ],
   'docs/tool/v2rayng.md': [
     '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png'

@@ -47,13 +47,13 @@ MetaCubeX基于Clash核心推出的全新的Mihomo内核，团队持续地在开
 
 sing-box 是跨平台网络代理项目；GUI.for.SingBox 是社区图形客户端。当前协议、平台、版本和官方命令行包以各自项目来源为准。
 
+<div class="client-guide-link"><img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FzSfmyRFCh3igxLUDkYXc_2Fimage_2.png" width="26" height="26" alt="v2rayN图标"><a href="/subscription/clients/v2rayn">v2rayN</a></div>
+
+v2rayN 是 Windows 上常用的代理客户端。请使用 6.32 及以上版本，无忧行订阅会以 mihomo 内核的自定义配置运行。
+
 ---
 
 ### 更多客户端
-
-<div class="client-guide-link"><img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FzSfmyRFCh3igxLUDkYXc_2Fimage_2.png" width="26" height="26" alt="v2rayN图标"><a href="/subscription/clients/v2rayn">v2rayN</a></div>
-
-v2rayN是Windows系统下的代理软件客户端，功能强大且支持多种代理协议，如VMess、VLESS、Trojan、Socks、Shadowsocks等代理协议。
 
 <div class="client-guide-link"><img src="/images/image_clash_2.png" width="26" height="26" alt="Clash图标"><a href="/subscription/clients/clash-for-windows">Clash for Windows</a></div>
 

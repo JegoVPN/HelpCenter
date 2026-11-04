@@ -1,15 +1,15 @@
 ---
-jegoSupport: unsupported
+jegoSupport: supported
 tool: v2rayn
 clientKind: null
 minimumOs: []
 architectures: []
 subscriptionFormats: []
 lifecycle: current
-recommendation: not-recommended
+recommendation: advanced
 securityStatus: needs-review
 supportedVersions: []
-replacements: [flclash, clashverge]
+replacements: []
 officialSources: [https://github.com/2dust/v2rayN]
 translationKey: tool-v2rayn
 contentType: tool-guide
@@ -20,30 +20,28 @@ locale: en
 status: current
 owner: docs
 reviewStatus: needs-review
-lastVerified: 2026-07-10
+lastVerified: 2026-11-04
 platforms: [windows]
 tools: [v2rayn]
 appliesTo: []
 sources: [https://github.com/2dust/v2rayN]
 title: v2rayN - Tools & Software
-description: v2rayN install and subscription guide for Windows, plus currently supported alternative clients.
+description: Install v2rayN 6.32 or later on Windows, import the Jego universal subscription, and choose nodes from its proxy groups.
 ---
 
 # v2rayN
 
 v2rayN is a v2ray Windows client that is relatively friendly to beginners on PC platforms.
 
-::: danger Not Recommended
-Jego no longer supports v2rayN’s current subscription protocol; use a supported alternative client instead.
-
-Please use [Jego's recommended clients](/en/subscription/#_1-about-which-client-to-use)
+::: tip Version requirement
+Use v2rayN 6.32 or later. In v2rayN, the Jego subscription is imported as one custom configuration that runs on the mihomo core and includes all nodes and routing rules. Versions earlier than 6.32 can use only some of the nodes.
 :::
 
 ## <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2F7qSsONFAwi0T78ewIQku_2Fimage_2.png" width="26" height="26" alt="v2rayN icon"> Get v2rayN
 
 **v2rayN official website** download address: [https://github.com/2dust/v2rayN/releases](https://github.com/2dust/v2rayN/releases)
 
-The download links below are kept for existing users maintaining old setups; for a new installation, use the recommended client from the notice at the top. If you do download, choose the stable build marked `Latest`.
+Choose the stable build marked `Latest`.
 
 ## Installation Tutorial
 
@@ -59,7 +57,7 @@ Find the main program `v2rayN.exe` and double-click the left mouse button to sta
 
 In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the first row, **Universal (all apps)**. It detects your client automatically and returns the matching format. If the universal URL imports no nodes or fails to update, copy the **Mihomo** row instead.
 
-After import, v2rayN shows the Jego subscription as one custom configuration that runs on the mihomo core instead of listing each node. Choose nodes from that configuration's proxy groups. Use v2rayN 6.32 or later. If you set a specific core (Xray or sing-box) for this subscription, the configuration fails to load, so change the subscription's core setting back to the default.
+After import, v2rayN shows the Jego subscription as one custom configuration that runs on the mihomo core instead of listing each node. Choose nodes from that configuration's proxy groups. If you set a specific core (Xray or sing-box) for this subscription, the configuration fails to load, so change the subscription's core setting back to the default.
 
 <img src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row">
 
@@ -87,13 +85,13 @@ After adding, click on `Subscription Group` in the software main interface, then
 
 ## Usage Tutorial
 
-After adding node information, enable system proxy and select routing mode, and you can start using proxy servers to access the internet, as described in the **System Proxy** and **Routing Mode** sections below.
+After updating the subscription, select the Jego configuration and enable the system proxy to start browsing, as described in **Select Node** and **System Proxy** below.
 
 #### Select Node
 
-In the software main interface, select any node, right-click the mouse, find Set as Active Server in the popup window to select the node, as shown in the figure below, then enable system proxy. You can also select any node and double-click the left mouse button to select the node.
+After the subscription updates, the server list shows one configuration named after the alias you entered. Select it, right-click, and choose **Set as active server**, or double-click it.
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FuPiGnlIgKPEkDUipRhw3_2F1707289273-v2rayN-Choose-Node_3.jpg" alt="Select node">
+Once it starts, the main window shows a **Proxies** tab with the Jego proxy groups and nodes. In a proxy group, right-click the node you want and choose **Select active node**, or double-click the node, to switch.
 
 #### System Proxy
 
@@ -103,15 +101,9 @@ After configuring the server (node) according to the configuration tutorial abov
 
 #### Routing Mode
 
-The function of routing is to send incoming data to different outbound connections according to needs, to achieve on-demand proxy. A common usage of this function is to route domestic and foreign traffic, which can judge traffic from different regions through internal mechanisms, and then send them to different outbound proxies. There are three routing modes to choose from.
+The Jego subscription includes its own routing rules, so you do not need to choose a v2rayN routing mode. v2rayN's whitelist, blacklist, and other routing settings do not apply to this configuration.
 
-* Bypass Mainland (Whitelist) mode: That is, the whitelist in the original version, only websites in the whitelist access the internet through node server proxy
-* Blacklist mode: Except for websites in the blacklist, all other websites access the internet through node server proxy
-* Global mode: All websites access the internet through node server proxy
-
-Choose the appropriate routing mode according to different needs, generally choose whitelist mode.
-
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FaYKfbg1ALEl3fpQZmO82_2F1706695132-v2rayN-enable-Router-Mode_2.jpg" alt="Enable routing mode">
+To send all websites through the proxy temporarily, switch the mode from **Rule** to **Global** on the **Proxies** tab.
 
 #### Icon Description
 
@@ -127,7 +119,7 @@ The icon color of the software is different in different states, refer to the ic
 
 #### Core type differences
 
-There are four core types in total: v2fly, SagerNet, Xray, sing-box. Generally, there's no difference in daily use, you can choose any one randomly.
+The Jego subscription uses the mihomo core automatically. Do not change the subscription or configuration to another core such as Xray or sing-box, or the configuration will fail to load.
 
 #### Supported protocols
 
@@ -135,4 +127,4 @@ There are four core types in total: v2fly, SagerNet, Xray, sing-box. Generally, 
 
 #### Relationship with v2rayNG
 
-<img src="/images/image_1707374615-v2rayNG-150x150_1.png" alt="v2rayNG" width="30">The Android mobile version of v2rayN is called v2rayNG, you can go to [v2rayNG](/en/subscription/clients/v2rayng) to download and view detailed tutorials.
+<img src="/images/image_1707374615-v2rayNG-150x150_1.png" alt="v2rayNG" width="30">The Android version of v2rayN is called v2rayNG, but the Jego subscription does not work in v2rayNG. On Android, use [sing-box for Android](/en/subscription/clients/sing-boxforandroid) or [FlClash](/en/subscription/clients/flclash) instead.

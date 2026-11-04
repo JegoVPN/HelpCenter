@@ -332,7 +332,10 @@ if (!baselineMode) {
     for (const [slug, value] of supportEntries) {
       if (!TOOL_SLUGS.includes(slug) || !supportValues.has(value)) fail(`Jego 支持状态非法：${slug}`)
     }
-    for (const slug of ['v2rayn', 'v2rayng', 'loon', 'oneclick']) {
+    if (catalog.jegoSupport?.v2rayn !== 'supported') {
+      fail('v2rayN 已确认改为支持（2026-11-04 所有者决定），不得回退')
+    }
+    for (const slug of ['v2rayng', 'loon', 'oneclick']) {
       const tool = catalog.tools?.find((entry) => entry.slug === slug)
       if (catalog.jegoSupport?.[slug] !== 'unsupported' || tool?.recommendation !== 'not-recommended') {
         fail(`已确认的 Jego 不支持状态发生回退：${slug}`)

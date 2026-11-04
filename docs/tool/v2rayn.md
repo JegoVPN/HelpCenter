@@ -1,15 +1,15 @@
 ---
-jegoSupport: unsupported
+jegoSupport: supported
 tool: v2rayn
 clientKind: null
 minimumOs: []
 architectures: []
 subscriptionFormats: []
 lifecycle: current
-recommendation: not-recommended
+recommendation: advanced
 securityStatus: needs-review
 supportedVersions: []
-replacements: [flclash, clashverge]
+replacements: []
 officialSources: [https://github.com/2dust/v2rayN]
 translationKey: tool-v2rayn
 contentType: tool-guide
@@ -20,30 +20,28 @@ locale: zh-Hans
 status: current
 owner: docs
 reviewStatus: needs-review
-lastVerified: 2026-07-10
+lastVerified: 2026-11-04
 platforms: [windows]
 tools: [v2rayn]
 appliesTo: []
 sources: [https://github.com/2dust/v2rayN]
 title: v2rayN - 工具软件
-description: v2rayN 在 Windows 上的安装与订阅教程，以及当前受支持的替代客户端。
+description: 在 Windows 上安装 v2rayN（6.32 及以上），导入无忧行通用订阅并在策略组里选择节点。
 ---
 
 # v2rayN
 
 v2rayN 是PC 平台上一个对新手比较友好的v2ray Windows 客户端。
 
-::: danger 不推荐使用
-Jego 已不再支持 v2rayN 的当前订阅协议，建议改用受支持的替代客户端。
-
-请使用[无忧行推荐的客户端](/subscription/#_1、关于应该使用什么客户端)
+::: tip 版本要求
+请使用 v2rayN 6.32 及以上版本。无忧行订阅在 v2rayN 里会导入为一个使用 mihomo 内核的自定义配置，包含全部节点和分流规则；6.32 以下的版本只能用到部分节点。
 :::
 
 ## <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2F7qSsONFAwi0T78ewIQku_2Fimage_2.png" width="26" height="26" alt="v2rayN图标"> 获取 v2rayN
 
 **v2rayN官网**下载地址：[https://github.com/2dust/v2rayN/releases](https://github.com/2dust/v2rayN/releases)
 
-如果你还在用旧配置，可从下面下载；新安装请改用顶部推荐的客户端。下载时选择版本号后标记为 `Latest` 的稳定版本。
+下载时选择版本号后标记为 `Latest` 的稳定版本。
 
 ## 安装教程
 
@@ -59,7 +57,7 @@ Jego 已不再支持 v2rayN 的当前订阅协议，建议改用受支持的替�
 
 在**无忧行 - 控制面板**里点击左侧导航栏**订阅节点**，复制第一行**通用（适配所有客户端）**的订阅地址，它会自动识别你用的客户端并下发对应格式。通用地址导入后没有节点或更新失败时，再复制 **Mihomo** 那一行。
 
-导入后，v2rayN 会把无忧行订阅显示成一个自定义配置（使用 mihomo 内核），不会逐个列出节点；节点在这份配置的策略组里选择。建议使用 v2rayN 6.32 以上版本。如果你给这个订阅手动指定过内核（Xray 或 sing-box），配置会加载失败，请把这个订阅的内核设置改回默认。
+导入后，v2rayN 会把无忧行订阅显示成一个自定义配置（使用 mihomo 内核），不会逐个列出节点；节点在这份配置的策略组里选择。如果你给这个订阅手动指定过内核（Xray 或 sing-box），配置会加载失败，请把这个订阅的内核设置改回默认。
 
 <img src="/images/subscription-universal/subscription-urls-zh.png" alt="订阅节点页的订阅地址列表，第一行是通用（适配所有客户端）">
 
@@ -87,13 +85,13 @@ Jego 已不再支持 v2rayN 的当前订阅协议，建议改用受支持的替�
 
 ## 使用教程
 
-在添加完节点信息后，开启系统代理并选择路由模式，即可开始使用代理服务器上网了，如下面**系统代理**及**路由模式**章节所述。
+更新订阅后，选中无忧行的配置并开启系统代理，就可以开始上网了，步骤见下面的**选择节点**和**系统代理**。
 
 #### 选择节点
 
-在软件主界面选择任意节点，单击鼠标右键，在弹出的窗口中找到设为活动服务器即可选择节点，如下图所示，然后开启系统代理即可，也可以选择任意节点，双击鼠标左键选择节点。
+更新订阅后，服务器列表里会出现一条以你填写的别名命名的配置。选中它，单击鼠标右键选择**设为活动**，也可以直接双击它。
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FuPiGnlIgKPEkDUipRhw3_2F1707289273-v2rayN-Choose-Node_3.jpg" alt="选择节点">
+启动后，主界面会出现**当前代理**页签，无忧行的策略组和节点都在这里。在策略组里右键想用的节点并选择**设为活动**，也可以双击节点，即可切换。
 
 #### 系统代理
 
@@ -103,15 +101,9 @@ Jego 已不再支持 v2rayN 的当前订阅协议，建议改用受支持的替�
 
 #### 路由模式
 
-路由的功能是将入站数据按需求由不同的出站连接发出，以达到按需代理的目的。这一功能的常见用法是分流国内外流量，可以通过内部机制判断不同地区的流量，然后将它们发送到不同的出站代理，有以下三种路由模式可以选择。
+无忧行订阅自带分流规则，不需要再选 v2rayN 的路由模式；v2rayN 的白名单、黑名单等路由设置对这份配置不起作用。
 
-* 绕过大陆(Whitelist)模式：即原先版本里的白名单，只是白名单内的网站通过节点服务器代理上网
-* 黑名单(Blacklist)模式：除了黑名单内的网站，其余网站都通过节点服务器代理上网
-* 全局(Global)模式：所有网站通过节点服务器代理上网
-
-根据不同的需求选择合适的路由模式，一般选择白名单模式。
-
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FaYKfbg1ALEl3fpQZmO82_2F1706695132-v2rayN-enable-Router-Mode_2.jpg" alt="启用路由模式">
+需要临时让所有网站都走代理时，可以在**当前代理**页签把模式从**规则**切换到**全局**。
 
 #### 图标说明
 
@@ -127,7 +119,7 @@ Jego 已不再支持 v2rayN 的当前订阅协议，建议改用受支持的替�
 
 #### core 类型的区别
 
-core类型一共有四个，分别是v2fly、SagerNet、Xray、sing-box，一般日常使用没有任何区别，随意选择哪个都可以。
+无忧行订阅会自动使用 mihomo 内核。不要在订阅或配置里手动改成 Xray、sing-box 等其他内核，否则配置会加载失败。
 
 #### 支持的协议
 
@@ -135,4 +127,4 @@ core类型一共有四个，分别是v2fly、SagerNet、Xray、sing-box，一般
 
 #### 与 v2rayNG 的关系
 
-<img src="/images/image_1707374615-v2rayNG-150x150_1.png" alt="v2rayNG" width="30">v2rayN 安卓手机版名为 v2rayNG，可移步至 [v2rayNG](/subscription/clients/v2rayng) 下载并查看详细教程。
+<img src="/images/image_1707374615-v2rayNG-150x150_1.png" alt="v2rayNG" width="30">v2rayN 的安卓版叫 v2rayNG，但无忧行订阅不能在 v2rayNG 中使用。安卓手机请改用 [sing-box for Android](/subscription/clients/sing-boxforandroid) 或 [FlClash](/subscription/clients/flclash)。

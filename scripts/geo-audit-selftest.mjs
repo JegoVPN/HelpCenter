@@ -78,7 +78,10 @@ try {
   expectMissingFileFailure('删除基线页面', 'docs/guide/overview.md')
   expectMissingFileFailure('删除基线公开资产', 'docs/public/favicon.ico')
   expectMutationFailure('回退用户确认的 Jego 支持状态', 'docs/.vitepress/data/tool-catalog.json', (raw) =>
-    raw.replace('"v2rayn": "unsupported"', '"v2rayn": "supported"')
+    raw.replace('"v2rayng": "unsupported"', '"v2rayng": "supported"')
+  )
+  expectMutationFailure('回退用户确认的 v2rayN 支持状态', 'docs/.vitepress/data/tool-catalog.json', (raw) =>
+    raw.replace('"v2rayn": "supported"', '"v2rayn": "unsupported"')
   )
   expectMutationFailure('把 OneClick 改回仍在更新', 'docs/.vitepress/data/tool-catalog.json', (raw) =>
     raw.replace('"slug": "oneclick", "name": { "zh": "OneClick", "en": "OneClick" }, "platforms": ["ios", "ipados", "android"], "architectures": [], "subscriptionFormats": [], "lifecycle": "discontinued"', '"slug": "oneclick", "name": { "zh": "OneClick", "en": "OneClick" }, "platforms": ["ios", "ipados", "android"], "architectures": [], "subscriptionFormats": [], "lifecycle": "current"')
