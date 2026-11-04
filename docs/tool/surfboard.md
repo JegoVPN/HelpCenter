@@ -56,7 +56,7 @@ Surfboard 是一款运行在 Android 系统上的网络代理工具。
 
 ## 配置订阅
 
-打开 Surfboard 主界面，切换到配置选项卡，点击右下方的添加订阅按钮，选择"从URL导入"，在弹出的输入框中粘贴刚才复制的 Surfboard 订阅地址。点击导入后Surfboard将下载订阅链接。
+打开 Surfboard 主界面，切换到配置选项卡，点击右下方的添加订阅按钮，选择"从URL导入"，在弹出的输入框中粘贴刚才复制的订阅地址。点击导入后Surfboard将下载订阅链接。
 
 <img src="/images/Screenshot_2025-08-04-00-49-02-803_com.getsurfboard.jpg" alt="添加订阅" width="300">
 

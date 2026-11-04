@@ -51,7 +51,7 @@ You can visit the [Mihomo Series Software](/en/subscription/clients/mihomo) page
 
 The old archive is not an official, maintained, or integrity-verifiable distribution source, so this page no longer links it. Install a maintained replacement above. The remaining steps and screenshots exist only for subscription migration and settings identification on an old device. Do not download similarly named `.7z`, `.exe`, or `.dmg` files from search results.
 
-## Add Clash Configuration Subscription
+## Add Subscription
 
 ### **Add Subscription:**
 
@@ -69,7 +69,7 @@ Open Clash for Windows, click on **Profiles** (Configuration Files) on the left 
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FKUWlGIFpAyHjpFHOAhYE_2Fimage_3.png" alt="Profiles page">
 
-At the top of the Profiles page, paste the **Clash configuration subscription link**, then click **Download** to download the configuration file.
+At the top of the Profiles page, paste the **subscription URL** you copied, then click **Download** to download the configuration file.
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FFXfU18yTGxoAoAIfYaGe_2Fimage_1.png" alt="Download configuration">
 

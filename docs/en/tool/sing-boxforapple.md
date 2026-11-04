@@ -76,7 +76,7 @@ Open the sing-box client, go to `Profiles -> New Profile`
 
 1. Fill in `Jego` in Name
 2. Select `Remote` for Type
-3. Paste the `sing-box subscription URL` copied from Jego in URL
+3. Paste the subscription URL copied from Jego in URL
 4. Don't change anything else, just click `Create`
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FUVouSyaeUPhkLV9rNm2A_2Fimage_1.png" alt="macOS configuration settings">
@@ -111,7 +111,7 @@ Open the sing-box client, go to `Profiles -> New Profile`
 
 1. Fill in `Jego` in Name
 2. Select `Remote` for Type
-3. Paste the `sing-box subscription URL` copied from Jego in URL
+3. Paste the subscription URL copied from Jego in URL
 4. Don't change anything else, just click `Create`
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FAmFAcPyKVpuBQXXrvZKK_2F20250714-162644_2.png" alt="iOS configuration settings 1" width="300"> <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Ff2h51eKe6LMghnHdmdzl_2F20250714-162647_3.png" alt="iOS configuration settings 2" width="300">

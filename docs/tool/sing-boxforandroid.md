@@ -70,7 +70,7 @@ sing-box for Android 简称 SFA，SFA是sing-box官方推出的图形界面客�
 
 1. Name处填`Jego`
 2. Type选`Remote`
-3. URL黏贴从无忧行复制的`sing-box的订阅URL`
+3. URL 粘贴从无忧行复制的订阅地址
 4. 其他不动，直接点击`Create`
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fsl4SHLXeYbC8vhLnqFNM_2FScreenshot_2025-07-30-08-17-51-367_io_nekohasekai_sfa_3.jpg" alt="配置设置" width="300">

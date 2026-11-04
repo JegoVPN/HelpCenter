@@ -75,7 +75,7 @@ GUI.for.SingBox是开源社区基于sing-box内核在Windows系统里做的图�
 
 打开GUI.for.SingBox客户端，进入`Overview -> QuickStart`
 
-1. Remote URL黏贴从无忧行复制的`sing-box的订阅URL`
+1. Remote URL 粘贴从无忧行复制的订阅地址
 2. 直接点击`Save`
 3. 默认会创建一个`ID_`开头的配置文件，直接点击`Click to Start`
 

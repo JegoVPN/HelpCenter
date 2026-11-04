@@ -51,7 +51,7 @@ Clash for Windows已于2023年11月2日下架。
 
 旧归档站不是官方、受维护或可验证完整性的分发入口，本页不再提供下载链接。请安装上方列出的受维护替代工具；以下步骤与截图仅用于从旧设备迁移订阅和识别设置。不要从搜索结果下载名称相似的 `.7z`、`.exe` 或 `.dmg` 文件。
 
-## 添加 Clash 配置订阅
+## 添加订阅
 
 ### **添加订阅：**
 
@@ -69,7 +69,7 @@ Clash for Windows已于2023年11月2日下架。
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FKUWlGIFpAyHjpFHOAhYE_2Fimage_3.png" alt="Profiles页面">
 
-在 Profiles 页面顶部，粘贴 **Clash 配置订阅链接**，随后点击 **Download** 下载配置文件。
+在 Profiles 页面顶部，粘贴刚才复制的**订阅地址**，随后点击 **Download** 下载配置文件。
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FFXfU18yTGxoAoAIfYaGe_2Fimage_1.png" alt="下载配置">
 

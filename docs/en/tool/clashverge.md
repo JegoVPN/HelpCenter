@@ -74,7 +74,7 @@ Open Clash Verge Rev, click **Import Subscription** in the top-left corner of th
 
 <img src="/images/screenshot-20250807-121741.png" alt="Import Subscription">
 
-In the popup new configuration window, the **Type** defaults to `Remote`, **Name** should be `Jego`, description can be left blank, **Subscription Link** should be the `Mihomo subscription link` copied from the Jego Dashboard, **Update Interval** should be changed to `1440` minutes, then click **Save**.
+In the popup new configuration window, the **Type** defaults to `Remote`, **Name** should be `Jego`, description can be left blank, **Subscription Link** should be the subscription URL copied from the Jego Dashboard, **Update Interval** should be changed to `1440` minutes, then click **Save**.
 
 <img src="/images/screenshot-20250807-121847.png" alt="Edit Configuration">
 

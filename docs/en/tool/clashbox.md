@@ -79,7 +79,7 @@ Self-signed app validity and developer requirements can change with Huawei polic
 
 ## Add Subscription
 
-In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the **Mihomo** row. The universal URL in the first row has not been verified with ClashBox yet, so use the Mihomo row for now.
+In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the first row, **Universal (all apps)**. It detects your client automatically and returns the matching format. If the universal URL imports no nodes or fails to update, copy the **Mihomo** row instead.
 
 <img src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row">
 
@@ -92,7 +92,7 @@ You can also get the subscription URL on your phone: open <https://jego.us> in t
 ## ClashBox/ClashNEXT Usage Tutorial
 
 ### Configure Subscription
-Open `ClashBox`, go to the `Configuration` page, then click the ` + ` in the bottom right corner to add a subscription: choose import from URL, paste the Mihomo subscription URL you just copied, and save. A new entry in the configuration list means it was added (details may vary by version)
+Open `ClashBox`, go to the `Configuration` page, then click the ` + ` in the bottom right corner to add a subscription: choose import from URL, paste the subscription URL you just copied, and save. A new entry in the configuration list means it was added (details may vary by version)
 <img src="/images/clashbox_photo_2025-08-03_10-56-23.jpg" alt="ClashBox" width="297" heigh="640">
 
 ### Start Proxy

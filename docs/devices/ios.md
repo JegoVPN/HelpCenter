@@ -39,7 +39,7 @@ description: 在 iPhone 或 iPad 上选择合适的客户端，导入无忧行�
 
 <div class="client-guide-link"><img src="/images/clash-apple/clash-app-icon.webp" width="26" height="26" alt="Clash图标"><a href="/guide/clash-ios">Clash</a></div>
 
-Clash 是 iPhone 和 iPad 的原生规则代理客户端；教程包含安装、添加无忧行 Mihomo 订阅、选中配置和启动的完整截图。
+Clash 是 iPhone 和 iPad 的原生规则代理客户端；教程包含安装、添加无忧行订阅、选中配置和启动的完整截图。
 
 <div class="client-guide-link"><img src="/images/image_shadowrocket_2.png" width="26" height="26" alt="Shadowrocket图标"><a href="/subscription/clients/shadowrocket">Shadowrocket</a></div>
 

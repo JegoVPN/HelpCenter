@@ -70,7 +70,7 @@ Open the sing-box client, go to `Profiles -> New Profile -> Create Manually`
 
 1. Fill in `Jego` in Name
 2. Select `Remote` for Type
-3. Paste the `sing-box subscription URL` copied from Jego in URL
+3. Paste the subscription URL copied from Jego in URL
 4. Don't change anything else, just click `Create`
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fsl4SHLXeYbC8vhLnqFNM_2FScreenshot_2025-07-30-08-17-51-367_io_nekohasekai_sfa_3.jpg" alt="Configuration settings" width="300">

@@ -66,7 +66,7 @@ You can also get the subscription URL on your phone: open <https://jego.us> in t
 </div>
 
 Open Clash for Android, go to **Configuration** > **New Configuration** > **URL**. \
-In the URL field, paste the Clash configuration subscription link; for Auto Update (minutes), it's recommended to fill in **1440**, which means updating the configuration file from the link every 24 hours.
+In the URL field, paste the subscription URL you copied; for Auto Update (minutes), it's recommended to fill in **1440**, which means updating the configuration file from the link every 24 hours.
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fr3VUO5pTi3Lsxa5xPKFj_2Fimage_3.png" alt="Configuration interface" width="300">
 

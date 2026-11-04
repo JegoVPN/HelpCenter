@@ -29,7 +29,7 @@ New users can start with **Clash**. Select a client name to open its complete gu
 
 <div class="client-guide-link"><img src="/images/clash-apple/clash-app-icon.webp" width="26" height="26" alt="Clash icon"><a href="/en/guide/clash-macos">Clash</a></div>
 
-Clash is a native rule-based proxy client for Apple platforms. The guide includes screenshots for installation, adding the Jego Mihomo subscription, selecting the Profile, and starting.
+Clash is a native rule-based proxy client for Apple platforms. The guide includes screenshots for installation, adding the Jego subscription, selecting the Profile, and starting.
 
 <div class="client-guide-link"><img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fu2sHeQjHJurcgVhJB1zO_2Ficon_2.png" width="26" height="26" alt="FlClash icon"><a href="/en/subscription/clients/flclash">FlClash</a></div>
 

@@ -103,7 +103,7 @@ Clash Verge Rev is a multi-platform proxy client based on Mihomo (formerly Clash
 
 An older revision linked an unverified third-party “lazy configuration.” A remote configuration can change traffic routing and DNS behavior, so that URL has been neutralized. Import only the subscription URL generated for your account in the Jego Dashboard, or a configuration you have reviewed and maintain using Mihomo's official documentation.
 
-## Mihomo Subscription Address
+## Jego Subscription URL
 
 #### **Add Subscription:**
 

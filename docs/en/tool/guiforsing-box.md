@@ -75,7 +75,7 @@ As shown in the second image above, GUI.for.SingBox is only in available state w
 
 Open the GUI.for.SingBox client, go to `Overview -> QuickStart`
 
-1. Paste the `sing-box subscription URL` copied from Jego in Remote URL
+1. Paste the subscription URL copied from Jego in Remote URL
 2. Click `Save` directly
 3. A configuration file starting with `ID_` will be created by default, click `Click to Start` directly
 

@@ -76,7 +76,7 @@ macOS还可以通过Github和命令行安装
 
 1. Name处填`Jego`
 2. Type选`Remote`
-3. URL黏贴从无忧行复制的`sing-box的订阅URL`
+3. URL 粘贴从无忧行复制的订阅地址
 4. 其他不动，直接点击`Create`
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FUVouSyaeUPhkLV9rNm2A_2Fimage_1.png" alt="macOS配置设置">
@@ -109,7 +109,7 @@ macOS还可以通过Github和命令行安装
 
 1. Name处填`Jego`
 2. Type选`Remote`
-3. URL黏贴从无忧行复制的`sing-box的订阅URL`
+3. URL 粘贴从无忧行复制的订阅地址
 4. 其他不动，直接点击`Create`
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FAmFAcPyKVpuBQXXrvZKK_2F20250714-162644_2.png" alt="iOS配置设置1" width="300"> <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Ff2h51eKe6LMghnHdmdzl_2F20250714-162647_3.png" alt="iOS配置设置2" width="300">

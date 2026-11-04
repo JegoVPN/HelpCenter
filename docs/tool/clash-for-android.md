@@ -66,7 +66,7 @@ Clash for Android已于2023年11月3日下架。
 </div>
 
 打开 Clash for Android ，依次进入 **配置** > **新配置** > **URL** 。 \
-在 URL 一栏中粘贴 Clash 配置订阅链接；自动更新 (分钟) 推荐填写 **1440** ，即每 24 小时自动从链接中更新配置文件。
+在 URL 一栏中粘贴刚才复制的订阅地址；自动更新 (分钟) 推荐填写 **1440** ，即每 24 小时自动从链接中更新配置文件。
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fr3VUO5pTi3Lsxa5xPKFj_2Fimage_3.png" alt="配置界面" width="300">
 
