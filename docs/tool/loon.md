@@ -47,9 +47,9 @@ Loon 第三方项目可能仍在维护，但 Jego 已不再支持其当前订阅
 
 ## 添加订阅
 
-在**无忧行 - 控制面板**里点击左侧导航栏**订阅节点**  ，找到 Loon 订阅地址并点击**复制**。
+在**无忧行 - 控制面板**里点击左侧导航栏**订阅节点**，复制第一行**通用（适配所有客户端）**的订阅地址，它会自动识别 Loon 并下发节点列表。Loon 能读取的线路有限，导入后没有可用节点时，请改用顶部提示中推荐的客户端。
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FepWbFG2WzCAPvzzriSLX_2Fimage_3.png" alt="无忧行控制面板">
+<img src="/images/subscription-universal/subscription-urls-zh.png" alt="订阅节点页的订阅地址列表，第一行是通用（适配所有客户端）">
 
 <div class="tip custom-block" style="padding-top: 8px">
 

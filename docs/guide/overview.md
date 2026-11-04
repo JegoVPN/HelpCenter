@@ -32,7 +32,7 @@ description: 无忧行是专为 Chrome 和 Edge 设计的免费代理工具。�
 
 ### 二、订阅服务
 
-订阅服务适合在 Windows、macOS、Linux、Android、HarmonyOS、iPhone 或 iPad 上使用。会员登录控制面板后，进入**订阅节点**复制订阅地址，再把它导入兼容的电脑或手机客户端，浏览器之外的应用也可以使用代理。
+订阅服务适合在 Windows、macOS、Linux、Android、HarmonyOS、iPhone 或 iPad 上使用。会员登录控制面板后，进入**订阅节点**复制第一行的通用订阅地址（会自动识别客户端），再把它导入兼容的电脑或手机客户端，浏览器之外的应用也可以使用代理。
 
 [订阅服务指南](/subscription/)按设备整理好了入口：选好正在使用的设备，再跟着对应教程完成安装和导入即可。
 

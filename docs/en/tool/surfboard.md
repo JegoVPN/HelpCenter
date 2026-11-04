@@ -42,9 +42,9 @@ Do not install packages from APK aggregators or chat-forwarded links. Before dow
 
 ## Add Subscription
 
-In the **Jego Dashboard**, click on **Mobile Proxy** in the left navigation bar, find the Surfboard subscription address and click **Copy**.
+In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the first row, **Universal (all apps)**. It detects your client automatically and returns the matching format. If the universal URL imports no nodes or fails to update, copy the **Surfboard** row instead.
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZMDHBqHudtCdWwPe57a1_2Fimage_1.png" alt="Jego Dashboard">
+<img src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row">
 
 <div class="tip custom-block" style="padding-top: 8px">
 

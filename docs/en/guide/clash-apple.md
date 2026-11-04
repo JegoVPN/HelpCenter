@@ -15,12 +15,12 @@ tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/guide/, https://apps.apple.com/app/id6794257189?platform=iphone, https://apps.apple.com/app/id6794257189?platform=mac, https://apps.apple.com/app/id6794257189?platform=tv]
 title: Clash for Apple Platforms - Subscription Service
-description: Choose the iOS, macOS, or tvOS Clash guide to add a Jego Mihomo subscription and start the connection.
+description: Choose the iOS, macOS, or tvOS Clash guide to add a Jego subscription and start the connection.
 ---
 
 # Clash for Apple Platforms
 
-Choose your device. Each guide starts by copying the Jego Mihomo subscription, then walks through creating the configuration, choosing a node, and starting, using that device's own interface.
+Choose your device. Each guide starts by copying the Jego subscription URL, then walks through creating the configuration, choosing a node, and starting, using that device's own interface.
 
 <div class="installation-choice-grid">
   <a class="installation-choice-card" href="/en/guide/clash-ios">

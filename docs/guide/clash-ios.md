@@ -15,20 +15,20 @@ tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/zh/platforms/ios, https://clash.md/zh/guide/ios, https://apps.apple.com/app/id6794257189?platform=iphone]
 title: Clash for iOS 使用指南 - 无忧行订阅
-description: 在 iPhone 和 iPad 上安装 Clash，在配置中心粘贴无忧行 Mihomo 地址创建配置，并从首页启动。
+description: 在 iPhone 和 iPad 上安装 Clash，在配置中心粘贴无忧行订阅地址创建配置，并从首页启动。
 ---
 
 # Clash for iOS 使用指南
 
 本页适用于 iPhone 和 iPad。请先从 [Clash iOS 官网](https://clash.md/zh/platforms/ios) 或 [App Store](https://apps.apple.com/app/id6794257189?platform=iphone) 安装 Apple 原生版 Clash。
 
-## 复制 Mihomo 订阅
+## 复制订阅地址
 
 1. 打开 [无忧行控制面板](https://jego.us) 并登录。
 2. 进入 **订阅节点**。
-3. 找到 **Mihomo** 订阅地址，点 **复制**。
+3. 复制第一行**通用（适配所有客户端）**的地址。通用地址导入后没有节点时，再复制 **Mihomo** 那一行。
 
-<img class="jego-wide-screenshot" src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png" alt="无忧行控制面板中的 Mihomo 订阅地址" loading="lazy">
+<img class="jego-wide-screenshot" src="/images/subscription-universal/subscription-urls-zh.png" alt="订阅节点页的订阅地址列表，第一行是通用（适配所有客户端）" loading="lazy">
 
 Clash 把节点和规则都放在**配置中心**里管理。粘贴一次地址，它会下载节点、配好规则，生成一份可以直接启动的配置。
 
@@ -47,7 +47,7 @@ Clash 把节点和规则都放在**配置中心**里管理。粘贴一次地址�
   </figure>
   <figure>
     <img src="/images/clash-apple/iphone/03-create-node-link.webp" alt="iPhone 上的创建节点页面，链接页签中已粘贴配置链接" loading="lazy">
-    <figcaption>3. 在「链接」页签粘贴刚复制的 Mihomo 地址，点「下一步」。Clash 会先把节点下载下来。</figcaption>
+    <figcaption>3. 在「链接」页签粘贴刚复制的订阅地址，点「下一步」。Clash 会先把节点下载下来。</figcaption>
   </figure>
   <figure>
     <img src="/images/clash-apple/iphone/04-select-nodes.webp" alt="iPhone 上的选择节点页面，无忧行 JegoVPN.com 已勾选" loading="lazy">
@@ -82,7 +82,7 @@ Clash 把节点和规则都放在**配置中心**里管理。粘贴一次地址�
   </figure>
   <figure>
     <img src="/images/clash-apple/ipad/03-create-node-link.webp" alt="iPad 上弹出的创建节点窗口，链接页签中已粘贴配置链接" loading="lazy">
-    <figcaption>3. 向导以窗口弹出。在「链接」页签粘贴 Mihomo 地址，点「下一步」。</figcaption>
+    <figcaption>3. 向导以窗口弹出。在「链接」页签粘贴订阅地址，点「下一步」。</figcaption>
   </figure>
   <figure>
     <img src="/images/clash-apple/ipad/04-select-nodes.webp" alt="iPad 上的选择节点窗口，无忧行 JegoVPN.com 已勾选" loading="lazy">
@@ -138,7 +138,7 @@ Clash 把节点和规则都放在**配置中心**里管理。粘贴一次地址�
 
 ## 添加后没有节点
 
-先确认地址粘完整了，从控制面板复制时请用 **复制** 按钮，手动选中容易漏掉字符。然后到节点库点一次 **更新来源**。如果列表仍然是空的，回无忧行控制面板重新复制 **Mihomo** 订阅地址，在配置中心重新创建一次节点。
+先确认地址粘完整了，从控制面板复制时请用 **复制** 按钮，手动选中容易漏掉字符。然后到节点库点一次 **更新来源**。如果列表仍然是空的，回无忧行控制面板重新复制订阅地址，在配置中心重新创建一次节点。
 
 更多 iPhone 与 iPad 界面说明见 [Clash 官方 iOS 指南](https://clash.md/zh/guide/ios)。
 

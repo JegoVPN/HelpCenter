@@ -107,9 +107,9 @@ An older revision linked an unverified third-party “lazy configuration.” A r
 
 #### **Add Subscription:**
 
-In the **Jego Dashboard**, click on **Mobile Proxy** in the left navigation bar, find the **Mihomo** subscription address and click **Copy**.
+In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the first row, **Universal (all apps)**. It detects your client automatically and returns the matching format. If the universal URL imports no nodes or fails to update, copy the **Mihomo** row instead.
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIiJUB1Wa62NjydQ7rhLb_2Fimage_1.png" alt="Mihomo subscription address">
+<img src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row">
 
 <div class="tip custom-block" style="padding-top: 8px">
 

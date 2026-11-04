@@ -15,20 +15,20 @@ tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/platforms/tvos, https://clash.md/guide/tvos, https://apps.apple.com/app/id6794257189?platform=tv]
 title: tvOS Proxy Guide - Apple TV Device Support
-description: Install Clash on Apple TV, add a Jego Mihomo subscription, activate the Profile, and start the Tunnel.
+description: Install Clash on Apple TV, add a Jego subscription, activate the Profile, and start the Tunnel.
 ---
 
 # tvOS Proxy Guide
 
 The currently recommended Apple TV client is the native [Clash tvOS app](https://clash.md/platforms/tvos). [Download Clash from the App Store](https://apps.apple.com/app/id6794257189?platform=tv), then follow the steps below to add a Jego subscription and start it.
 
-## Copy the Mihomo subscription
+## Copy the subscription URL
 
 1. Sign in to the [Jego Dashboard](https://jego.us) on a phone or computer.
 2. Open **Mobile Proxy**.
-3. Find the **Mihomo** subscription and select **Copy**.
+3. Copy the first row, **Universal (all apps)**. If it imports no nodes, copy the **Mihomo** row instead.
 
-<img class="jego-wide-screenshot" src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png" alt="The Mihomo subscription URL in the Jego Dashboard" loading="lazy">
+<img class="jego-wide-screenshot" src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row" loading="lazy">
 
 ## Add the Profile and start
 
@@ -40,7 +40,7 @@ Follow screenshots 1–3 to add the Profile and return Home. Allow the VPN confi
     <figcaption>1. Select Add a profile on the first launch.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/tvos/03-filled-subscription-blurred.webp" alt="Add Profile on Apple TV with a blurred Mihomo subscription URL filled in" loading="lazy">
+    <img src="/images/clash-apple/tvos/03-filled-subscription-blurred.webp" alt="Add Profile on Apple TV with a blurred subscription URL filled in" loading="lazy">
     <figcaption>2. Paste the URL, then select Add profile. The example URL is blurred.</figcaption>
   </figure>
   <figure>

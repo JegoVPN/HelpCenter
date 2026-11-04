@@ -15,20 +15,20 @@ tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/platforms/macos, https://clash.md/guide/macos, https://apps.apple.com/app/id6794257189?platform=mac]
 title: Clash for macOS - Jego Subscription Guide
-description: Install Clash on Mac, add a Jego Mihomo subscription, select the Profile, and start from Home.
+description: Install Clash on Mac, add a Jego subscription, select the Profile, and start from Home.
 ---
 
 # Clash for macOS
 
 Install the native Apple version from the [Clash macOS website](https://clash.md/platforms/macos) or the [App Store](https://apps.apple.com/app/id6794257189?platform=mac).
 
-## Copy the Mihomo subscription
+## Copy the subscription URL
 
 1. Sign in to the [Jego Dashboard](https://jego.us).
 2. Open **Mobile Proxy**.
-3. Find the **Mihomo** subscription and select **Copy**.
+3. Copy the first row, **Universal (all apps)**. If it imports no nodes, copy the **Mihomo** row instead.
 
-<img class="jego-wide-screenshot" src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png" alt="The Mihomo subscription URL in the Jego Dashboard" loading="lazy">
+<img class="jego-wide-screenshot" src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row" loading="lazy">
 
 ## Add the Profile and start
 
@@ -44,7 +44,7 @@ Follow screenshots 1–3 to add and select the Profile. Allow the VPN configurat
     <figcaption>2. Select Add Profile. After adding, select the Jego Profile and confirm its checkmark.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/macos/04-filled-subscription-blurred.webp" alt="Add Profile on Mac with the Jego name and a blurred Mihomo subscription URL filled in" loading="lazy">
+    <img src="/images/clash-apple/macos/04-filled-subscription-blurred.webp" alt="Add Profile on Mac with the Jego name and a blurred subscription URL filled in" loading="lazy">
     <figcaption>3. Choose Link, paste the URL, enter the name, and select Add. The example URL is blurred.</figcaption>
   </figure>
 </div>

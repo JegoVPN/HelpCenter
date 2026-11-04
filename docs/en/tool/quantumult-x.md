@@ -43,9 +43,9 @@ If the [official Quantumult X App Store page](https://apps.apple.com/us/app/quan
 
 ## Add Subscription
 
-In the **Jego Dashboard**, click on **Mobile Proxy** in the left navigation bar, find the **Quantumult X** subscription address and click **Copy**.
+In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the first row, **Universal (all apps)**. It detects your client automatically and returns the matching format. If the universal URL imports no nodes or fails to update, copy the **QuantumultX** row instead.
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQm1BeQfkNoZIVisl8RpP_2Fimage_1.png" alt="Jego Dashboard">
+<img src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row">
 
 <div class="tip custom-block" style="padding-top: 8px">
 

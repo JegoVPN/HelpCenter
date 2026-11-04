@@ -57,9 +57,11 @@ Find the main program `v2rayN.exe` and double-click the left mouse button to sta
 
 ## **Add Subscription:**
 
-In the **Jego Dashboard**, click on **Mobile Proxy** in the left navigation bar, find the **v2rayN** subscription address and click **Copy**.
+In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the first row, **Universal (all apps)**. It detects your client automatically and returns the matching format. If the universal URL imports no nodes or fails to update, copy the **Mihomo** row instead.
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png" alt="Jego Dashboard">
+After import, v2rayN shows the Jego subscription as one custom configuration that runs on the mihomo core instead of listing each node. Choose nodes from that configuration's proxy groups. Use v2rayN 6.32 or later. If you set a specific core (Xray or sing-box) for this subscription, the configuration fails to load, so change the subscription's core setting back to the default.
+
+<img src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row">
 
 <div class="tip custom-block" style="padding-top: 8px">
 

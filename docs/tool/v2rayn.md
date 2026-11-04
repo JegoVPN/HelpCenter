@@ -57,9 +57,11 @@ Jego 已不再支持 v2rayN 的当前订阅协议，建议改用受支持的替�
 
 ## **添加订阅：**
 
-在**无忧行 - 控制面板**里点击左侧导航栏**订阅节点** ，找到**v2rayN**订阅地址并点击**复制**。
+在**无忧行 - 控制面板**里点击左侧导航栏**订阅节点**，复制第一行**通用（适配所有客户端）**的订阅地址，它会自动识别你用的客户端并下发对应格式。通用地址导入后没有节点或更新失败时，再复制 **Mihomo** 那一行。
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png" alt="无忧行控制面板">
+导入后，v2rayN 会把无忧行订阅显示成一个自定义配置（使用 mihomo 内核），不会逐个列出节点；节点在这份配置的策略组里选择。建议使用 v2rayN 6.32 以上版本。如果你给这个订阅手动指定过内核（Xray 或 sing-box），配置会加载失败，请把这个订阅的内核设置改回默认。
+
+<img src="/images/subscription-universal/subscription-urls-zh.png" alt="订阅节点页的订阅地址列表，第一行是通用（适配所有客户端）">
 
 <div class="tip custom-block" style="padding-top: 8px">
 

@@ -32,7 +32,7 @@ Follow these guides in order: [Install the extension](/en/guide/installation) â†
 
 ### 2. Subscription service
 
-Use the subscription service on Windows, macOS, Linux, Android, HarmonyOS, iPhone, or iPad. Members can open **Mobile Proxy** in the Dashboard, copy the subscription URL, and import it into a compatible computer or mobile client so other apps can use Jego too.
+Use the subscription service on Windows, macOS, Linux, Android, HarmonyOS, iPhone, or iPad. Members can open **Mobile Proxy** in the Dashboard, copy the universal subscription URL in the first row (it detects the client automatically), and import it into a compatible computer or mobile client so other apps can use Jego too.
 
 The [subscription guide](/en/subscription/) is organized by device: pick yours, then follow the matching guide to install a client and import the subscription.
 

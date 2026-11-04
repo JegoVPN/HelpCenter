@@ -82,6 +82,126 @@ export const APPROVED_MEDIA_RETIREMENTS = {
   ],
   'docs/en/guide/support.md': [
     '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbdg94Dg1RfBdLyc4L8EI_2Fimage_1.png'
+  ],
+  'docs/devices/tvos.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/en/devices/tvos.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/en/guide/clash-ios.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/en/guide/clash-macos.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/en/tool/clash-for-android.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png'
+  ],
+  'docs/en/tool/clash-for-windows.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png'
+  ],
+  'docs/en/tool/clashbox.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/en/tool/clashverge.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/en/tool/flclash.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/en/tool/guiforsing-box.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png'
+  ],
+  'docs/en/tool/loon.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FepWbFG2WzCAPvzzriSLX_2Fimage_3.png'
+  ],
+  'docs/en/tool/mihomo.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIiJUB1Wa62NjydQ7rhLb_2Fimage_1.png'
+  ],
+  'docs/en/tool/oneclick.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FSw1y49nJ027tgYJL8gvd_2Fimage_3.png'
+  ],
+  'docs/en/tool/quantumult-x.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQm1BeQfkNoZIVisl8RpP_2Fimage_1.png'
+  ],
+  'docs/en/tool/shadowrocket.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FR0ByTjT0xp3A9tvDTjft_2Fimage_2.png'
+  ],
+  'docs/en/tool/sing-boxforandroid.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png'
+  ],
+  'docs/en/tool/sing-boxforapple.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png'
+  ],
+  'docs/en/tool/surfboard.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZMDHBqHudtCdWwPe57a1_2Fimage_1.png'
+  ],
+  'docs/en/tool/surge.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIJSBJWhaXZhdze3wrTAj_2Fimage_2.png'
+  ],
+  'docs/en/tool/v2rayn.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png'
+  ],
+  'docs/en/tool/v2rayng.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png'
+  ],
+  'docs/guide/clash-ios.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/guide/clash-macos.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/tool/clash-for-android.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png'
+  ],
+  'docs/tool/clash-for-windows.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png'
+  ],
+  'docs/tool/clashbox.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/tool/clashverge.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/tool/flclash.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png'
+  ],
+  'docs/tool/guiforsing-box.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png'
+  ],
+  'docs/tool/loon.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FepWbFG2WzCAPvzzriSLX_2Fimage_3.png'
+  ],
+  'docs/tool/mihomo.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIiJUB1Wa62NjydQ7rhLb_2Fimage_1.png'
+  ],
+  'docs/tool/oneclick.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FSw1y49nJ027tgYJL8gvd_2Fimage_3.png'
+  ],
+  'docs/tool/quantumult-x.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQm1BeQfkNoZIVisl8RpP_2Fimage_1.png'
+  ],
+  'docs/tool/shadowrocket.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FR0ByTjT0xp3A9tvDTjft_2Fimage_2.png'
+  ],
+  'docs/tool/sing-boxforandroid.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png'
+  ],
+  'docs/tool/sing-boxforapple.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png'
+  ],
+  'docs/tool/surfboard.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZMDHBqHudtCdWwPe57a1_2Fimage_1.png'
+  ],
+  'docs/tool/surge.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIJSBJWhaXZhdze3wrTAj_2Fimage_2.png'
+  ],
+  'docs/tool/v2rayn.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png'
+  ],
+  'docs/tool/v2rayng.md': [
+    '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png'
   ]
 }
 

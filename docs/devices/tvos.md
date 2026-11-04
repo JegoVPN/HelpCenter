@@ -15,20 +15,20 @@ tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/zh/platforms/tvos, https://clash.md/zh/guide/tvos, https://apps.apple.com/app/id6794257189?platform=tv]
 title: tvOS 翻墙指南 - Apple TV 设备支持
-description: 在 Apple TV 上安装 Clash、添加无忧行 Mihomo 订阅、选中配置并启动。
+description: 在 Apple TV 上安装 Clash、添加无忧行订阅、选中配置并启动。
 ---
 
 # tvOS 翻墙指南
 
 Apple TV 当前推荐使用 Apple 原生版 [Clash tvOS（官网）](https://clash.md/zh/platforms/tvos)。请先从 [App Store 下载 Clash](https://apps.apple.com/app/id6794257189?platform=tv)；下面直接说明如何添加无忧行订阅并启动。
 
-## 复制 Mihomo 订阅
+## 复制订阅地址
 
 1. 在手机或电脑打开 [无忧行控制面板](https://jego.us) 并登录。
 2. 进入 **订阅节点**。
-3. 找到 **Mihomo** 订阅地址，点 **复制**。
+3. 复制第一行**通用（适配所有客户端）**的地址。通用地址导入后没有节点时，再复制 **Mihomo** 那一行。
 
-<img class="jego-wide-screenshot" src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png" alt="无忧行控制面板中的 Mihomo 订阅地址" loading="lazy">
+<img class="jego-wide-screenshot" src="/images/subscription-universal/subscription-urls-zh.png" alt="订阅节点页的订阅地址列表，第一行是通用（适配所有客户端）" loading="lazy">
 
 ## 添加配置并启动
 
@@ -40,8 +40,8 @@ Apple TV 当前推荐使用 Apple 原生版 [Clash tvOS（官网）](https://cla
     <figcaption>1. 首次打开后选择 Add a profile。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/tvos/03-filled-subscription-blurred.webp" alt="Apple TV 添加 Profile 页面已输入经过模糊处理的 Mihomo 订阅地址" loading="lazy">
-    <figcaption>2. 粘贴 Mihomo 地址后选择 Add profile；图中地址已模糊。</figcaption>
+    <img src="/images/clash-apple/tvos/03-filled-subscription-blurred.webp" alt="Apple TV 添加 Profile 页面已输入经过模糊处理的订阅地址" loading="lazy">
+    <figcaption>2. 粘贴订阅地址后选择 Add profile；图中地址已模糊。</figcaption>
   </figure>
   <figure>
     <img src="/images/clash-apple/tvos/04-home-ready.webp" alt="Apple TV 已选中无忧行 JegoVPN.com、Rule 模式且可以启动" loading="lazy">
@@ -61,7 +61,7 @@ Apple TV 显示已有延迟记录，但不提供 iPhone、iPad 和 Mac 上的 **
 
 ## 添加后无法启动
 
-先回到 Profile 详情确认 `无忧行 JegoVPN.com` 显示 **In use**，再重新选择 Rule 并启动。如果配置没有更新，重新输入从无忧行控制面板复制的 Mihomo 订阅。
+先回到 Profile 详情确认 `无忧行 JegoVPN.com` 显示 **In use**，再重新选择 Rule 并启动。如果配置没有更新，重新输入从无忧行控制面板复制的订阅地址。
 
 更多 Apple TV 界面说明见 [Clash 官方 tvOS 指南](https://clash.md/zh/guide/tvos)。
 

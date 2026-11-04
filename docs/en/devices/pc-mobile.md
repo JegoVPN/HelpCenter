@@ -21,7 +21,7 @@ description: Install a supported Jego client for your device and understand when
 
 Subscription service lets computer software and phone apps use Jego. Choose your device below and follow its client setup guide.
 
-Subscription addresses are under **Dashboard → Mobile Proxy**, along with the remaining monthly data.
+Subscription addresses are under **Dashboard → Mobile Proxy**, along with the remaining monthly data. The first row, **Universal (all apps)**, detects your client automatically and works for most clients; the few that need a client-specific URL say so in their guides.
 
 <img src="/images/jego-v1.5.10/subscription-panel-en.png" alt="Mobile Proxy page in the Jego Dashboard" />
 

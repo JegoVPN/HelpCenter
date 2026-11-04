@@ -60,9 +60,9 @@ After opening the Github Release page, you'll see many installation packages. Do
 
 ## Add Subscription
 
-In the **Jego Dashboard**, click on **Mobile Proxy** in the left navigation bar, find the Mihomo subscription address and click **Copy**.
+In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the first row, **Universal (all apps)**. It detects your client automatically and returns the matching format. If the universal URL imports no nodes or fails to update, copy the **Mihomo** row instead.
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png" alt="Jego Dashboard">
+<img src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row">
 
 <div class="tip custom-block" style="padding-top: 8px">
 

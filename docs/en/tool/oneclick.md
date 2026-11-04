@@ -52,9 +52,9 @@ Use an account you legitimately own and the official sources below; do not buy o
 
 ## Add Subscription
 
-In the **Jego Dashboard**, click on **Mobile Proxy** in the left navigation bar, find the **OneClick** subscription address and click **Copy**.
+In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the first row, **Universal (all apps)**. It detects OneClick automatically and returns a node list. OneClick can read only some of the lines, so if no usable nodes appear after import, switch to a recommended client from the notice at the top.
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FSw1y49nJ027tgYJL8gvd_2Fimage_3.png" alt="Jego Dashboard">
+<img src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row">
 
 <div class="tip custom-block" style="padding-top: 8px">
 

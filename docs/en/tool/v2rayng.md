@@ -59,15 +59,9 @@ After installation, open the software and enter the main interface, which is the
 
 ## **Add Subscription:**
 
-In the **Jego Dashboard**, click on **Mobile Proxy** in the left navigation bar, find the **v2rayNG** subscription address and click **Copy**.
-
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png" alt="Jego Dashboard">
-
-<div class="tip custom-block" style="padding-top: 8px">
-
-You can also get the subscription URL on your phone: open <https://jego.us> in the phone browser and sign in to copy it.
-
-</div>
+::: warning The Jego subscription does not work here
+v2rayNG does not support the protocols used by the lines in the Jego subscription, so no usable nodes appear after import, and the Dashboard has no v2rayNG-specific subscription URL. On Android, use [sing-box for Android](/en/subscription/clients/sing-boxforandroid) or [FlClash](/en/subscription/clients/flclash) instead.
+:::
 
 As shown in the figure below, click the `three horizontal lines` button in the upper left corner of the software main interface, enter the system settings interface in the popup window, then click subscription settings, as shown in the figure below.
 

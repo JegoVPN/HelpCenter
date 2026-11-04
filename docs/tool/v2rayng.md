@@ -59,15 +59,9 @@ Jego 已不再支持 v2rayNG 的当前订阅协议，建议改用受支持的替
 
 ## **添加订阅：**
 
-在**无忧行 - 控制面板**里点击左侧导航栏**订阅节点** ，找到**v2rayNG**订阅地址并点击**复制**。
-
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png" alt="无忧行控制面板">
-
-<div class="tip custom-block" style="padding-top: 8px">
-
-手机上也能取订阅地址：用手机浏览器打开 <https://jego.us> 登录即可复制。
-
-</div>
+::: warning 无法使用无忧行订阅
+v2rayNG 不支持无忧行订阅里线路使用的协议，导入后不会出现可用节点，控制面板里也没有 v2rayNG 专用的订阅地址。安卓手机请改用 [sing-box for Android](/subscription/clients/sing-boxforandroid) 或 [FlClash](/subscription/clients/flclash)。
+:::
 
 如下图所示点击软件主界面左上角`三道杠`按钮，在弹出窗口进入系统设置界面，然后点击订阅设置，如下图所示。
 

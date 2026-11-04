@@ -45,7 +45,7 @@ Select **Diagnostics** below this area when you want to check the connection. It
 
 ### Computers and phones
 
-- **Mobile Proxy:** Members can get a subscription URL here and import it into a supported computer or mobile client. See [Subscription Services](/en/subscription/) to choose a client by device.
+- **Mobile Proxy:** Members can get a subscription URL here and import it into a supported computer or mobile client. The first row, **Universal (all apps)**, detects the client automatically, so it is usually the one to copy. See [Subscription Services](/en/subscription/) to choose a client by device.
 
 ### Account and support
 

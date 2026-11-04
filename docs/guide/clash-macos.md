@@ -15,20 +15,20 @@ tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/zh/platforms/macos, https://clash.md/zh/guide/macos, https://apps.apple.com/app/id6794257189?platform=mac]
 title: Clash for macOS 使用指南 - 无忧行订阅
-description: 在 Mac 上安装 Clash、添加无忧行 Mihomo 订阅、选中配置并从首页启动。
+description: 在 Mac 上安装 Clash、添加无忧行订阅、选中配置并从首页启动。
 ---
 
 # Clash for macOS 使用指南
 
 请先从 [Clash macOS 官网](https://clash.md/zh/platforms/macos) 或 [App Store](https://apps.apple.com/app/id6794257189?platform=mac) 安装 Apple 原生版 Clash。
 
-## 复制 Mihomo 订阅
+## 复制订阅地址
 
 1. 打开 [无忧行控制面板](https://jego.us) 并登录。
 2. 进入 **订阅节点**。
-3. 找到 **Mihomo** 订阅地址，点 **复制**。
+3. 复制第一行**通用（适配所有客户端）**的地址。通用地址导入后没有节点时，再复制 **Mihomo** 那一行。
 
-<img class="jego-wide-screenshot" src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png" alt="无忧行控制面板中的 Mihomo 订阅地址" loading="lazy">
+<img class="jego-wide-screenshot" src="/images/subscription-universal/subscription-urls-zh.png" alt="订阅节点页的订阅地址列表，第一行是通用（适配所有客户端）" loading="lazy">
 
 ## 添加配置并启动
 
@@ -44,8 +44,8 @@ description: 在 Mac 上安装 Clash、添加无忧行 Mihomo 订阅、选中配
     <figcaption>2. 点添加配置；添加完成后也在这里选中无忧行配置并确认勾选。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/macos/04-filled-subscription-blurred.webp" alt="Mac 添加配置窗口，已填写无忧行名称与经过模糊处理的 Mihomo 订阅地址" loading="lazy">
-    <figcaption>3. 选择链接，粘贴 Mihomo 地址、填写名称并点添加；图中地址已模糊。</figcaption>
+    <img src="/images/clash-apple/macos/04-filled-subscription-blurred.webp" alt="Mac 添加配置窗口，已填写无忧行名称与经过模糊处理的订阅地址" loading="lazy">
+    <figcaption>3. 选择链接，粘贴订阅地址、填写名称并点添加；图中地址已模糊。</figcaption>
   </figure>
 </div>
 
@@ -61,7 +61,7 @@ description: 在 Mac 上安装 Clash、添加无忧行 Mihomo 订阅、选中配
 
 ## 更新订阅
 
-在配置列表右键 `无忧行 JegoVPN.com` 并选择同步；也可以打开配置详情后使用 **Sync Now**。如果同步后没有节点，请从无忧行控制面板重新复制 Mihomo 订阅再添加。
+在配置列表右键 `无忧行 JegoVPN.com` 并选择同步；也可以打开配置详情后使用 **Sync Now**。如果同步后没有节点，请从无忧行控制面板重新复制订阅地址再添加。
 
 更多 Mac 界面说明见 [Clash 官方 macOS 指南](https://clash.md/zh/guide/macos)。
 

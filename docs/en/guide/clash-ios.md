@@ -15,20 +15,20 @@ tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/platforms/ios, https://clash.md/guide/ios, https://apps.apple.com/app/id6794257189?platform=iphone]
 title: Clash for iOS - Jego Subscription Guide
-description: Install Clash on iPhone or iPad, paste the Jego Mihomo URL in Profile Center to create a profile, and start from Home.
+description: Install Clash on iPhone or iPad, paste the Jego subscription URL in Profile Center to create a profile, and start from Home.
 ---
 
 # Clash for iOS
 
 This guide covers iPhone and iPad. Install the native Apple version from the [Clash iOS website](https://clash.md/platforms/ios) or the [App Store](https://apps.apple.com/app/id6794257189?platform=iphone).
 
-## Copy the Mihomo subscription
+## Copy the subscription URL
 
 1. Sign in to the [Jego Dashboard](https://jego.us).
 2. Open **Mobile Proxy**.
-3. Find the **Mihomo** subscription and select **Copy**.
+3. Copy the first row, **Universal (all apps)**. If it imports no nodes, copy the **Mihomo** row instead.
 
-<img class="jego-wide-screenshot" src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png" alt="The Mihomo subscription URL in the Jego Dashboard" loading="lazy">
+<img class="jego-wide-screenshot" src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row" loading="lazy">
 
 Clash keeps nodes and rules in **Profile Center**. Paste the URL once and it downloads the nodes, sets up the rules, and builds a profile you can start right away.
 
@@ -46,8 +46,8 @@ Follow screenshots 1–7 in order. Allow the VPN configuration when iOS asks on 
     <figcaption>2. Select Create Profile. The plus button in the top right does the same.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/03-create-node-link-en.webp" alt="Create Nodes on iPhone with the Mihomo URL pasted on the URL tab" loading="lazy">
-    <figcaption>3. On the URL tab, paste the Mihomo URL you copied and select Next. Clash downloads the nodes first.</figcaption>
+    <img src="/images/clash-apple/iphone/03-create-node-link-en.webp" alt="Create Nodes on iPhone with the subscription URL pasted on the URL tab" loading="lazy">
+    <figcaption>3. On the URL tab, paste the subscription URL you copied and select Next. Clash downloads the nodes first.</figcaption>
   </figure>
   <figure>
     <img src="/images/clash-apple/iphone/04-select-nodes-en.webp" alt="Select Nodes on iPhone with 无忧行 JegoVPN.com already checked" loading="lazy">
@@ -81,8 +81,8 @@ The steps match iPhone. The entry points move to the sidebar.
     <figcaption>2. Select Create Profile. The plus button in the top right does the same.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/03-create-node-link-en.webp" alt="The Create Nodes window on iPad with the Mihomo URL pasted on the URL tab" loading="lazy">
-    <figcaption>3. The wizard opens in a window. On the URL tab, paste the Mihomo URL and select Next.</figcaption>
+    <img src="/images/clash-apple/ipad/03-create-node-link-en.webp" alt="The Create Nodes window on iPad with the subscription URL pasted on the URL tab" loading="lazy">
+    <figcaption>3. The wizard opens in a window. On the URL tab, paste the subscription URL and select Next.</figcaption>
   </figure>
   <figure>
     <img src="/images/clash-apple/ipad/04-select-nodes-en.webp" alt="The Select Nodes window on iPad with 无忧行 JegoVPN.com checked" loading="lazy">
@@ -138,7 +138,7 @@ Select the ⓘ button beside a source to update just that one.
 
 ## No nodes after adding
 
-First check that the whole URL was pasted. Use the **Copy** button in the Dashboard, since selecting the text by hand often drops characters. Then select **Update All Sources** once on the **Nodes** tab. If the list is still empty, copy a fresh **Mihomo** subscription from the Jego Dashboard and create the nodes again in Profile Center.
+First check that the whole URL was pasted. Use the **Copy** button in the Dashboard, since selecting the text by hand often drops characters. Then select **Update All Sources** once on the **Nodes** tab. If the list is still empty, copy the subscription URL again from the Jego Dashboard and create the nodes again in Profile Center.
 
 See the [official Clash iOS guide](https://clash.md/guide/ios) for more interface details.
 

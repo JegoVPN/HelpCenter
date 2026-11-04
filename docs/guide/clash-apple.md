@@ -15,12 +15,12 @@ tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/zh/guide/, https://apps.apple.com/app/id6794257189?platform=iphone, https://apps.apple.com/app/id6794257189?platform=mac, https://apps.apple.com/app/id6794257189?platform=tv]
 title: Clash Apple 使用指南 - 订阅服务
-description: 按 iOS、macOS 和 tvOS 选择 Clash 使用指南，添加无忧行 Mihomo 订阅并启动。
+description: 按 iOS、macOS 和 tvOS 选择 Clash 使用指南，添加无忧行订阅并启动。
 ---
 
 # Clash Apple 使用指南
 
-请选择你的设备。三篇指南都从复制无忧行 Mihomo 订阅开始，再按各自的界面演示创建配置、选择节点和启动的完整过程。
+请选择你的设备。三篇指南都从复制无忧行订阅地址开始，再按各自的界面演示创建配置、选择节点和启动的完整过程。
 
 <div class="installation-choice-grid">
   <a class="installation-choice-card" href="/guide/clash-ios">

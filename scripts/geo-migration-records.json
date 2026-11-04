@@ -5378,11 +5378,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 8,
         "currentMediaCount": 8,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apkpure.com",
           "github.com",
@@ -5793,11 +5797,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 7,
         "currentMediaCount": 7,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "127.0.0.1",
           "archive.org",
@@ -5963,11 +5971,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 5,
         "currentMediaCount": 5,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "appgallery.huawei.com",
           "developer.huawei.com",
@@ -6203,11 +6215,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 8,
         "currentMediaCount": 8,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us"
@@ -6293,7 +6309,11 @@
         },
         {
           "level": 3,
-          "text": "Configure Override Rules (Optional)"
+          "text": "Block QUIC (Recommended)"
+        },
+        {
+          "level": 3,
+          "text": "Add Custom Rules (Optional)"
         },
         {
           "level": 2,
@@ -6369,9 +6389,9 @@
           },
           "to": {
             "level": 3,
-            "text": "Configure Override Rules (Optional)"
+            "text": "Block QUIC (Recommended)"
           },
-          "disposition": "preserved-heading"
+          "disposition": "restructured-in-place"
         },
         {
           "from": {
@@ -6477,11 +6497,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 13,
         "currentMediaCount": 13,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us"
@@ -6618,11 +6642,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 5,
         "currentMediaCount": 5,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us"
@@ -6799,11 +6827,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 6,
         "currentMediaCount": 6,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FepWbFG2WzCAPvzzriSLX_2Fimage_3.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FepWbFG2WzCAPvzzriSLX_2Fimage_3.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apps.apple.com",
           "jego.us",
@@ -7118,11 +7150,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 8,
         "currentMediaCount": 8,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIiJUB1Wa62NjydQ7rhLb_2Fimage_1.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIiJUB1Wa62NjydQ7rhLb_2Fimage_1.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "gist.githubusercontent.com",
           "github.com",
@@ -7285,11 +7321,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 7,
         "currentMediaCount": 7,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FSw1y49nJ027tgYJL8gvd_2Fimage_3.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FSw1y49nJ027tgYJL8gvd_2Fimage_3.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apkpure.com",
           "apps.apple.com",
@@ -7435,11 +7475,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 6,
         "currentMediaCount": 6,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQm1BeQfkNoZIVisl8RpP_2Fimage_1.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQm1BeQfkNoZIVisl8RpP_2Fimage_1.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apps.apple.com",
           "file.olo4.com",
@@ -7697,11 +7741,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 5,
         "currentMediaCount": 5,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FR0ByTjT0xp3A9tvDTjft_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FR0ByTjT0xp3A9tvDTjft_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apps.apple.com",
           "jego.us",
@@ -8098,11 +8146,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 10,
         "currentMediaCount": 10,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us",
@@ -8379,11 +8431,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 12,
         "currentMediaCount": 12,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apps.apple.com",
           "github.com",
@@ -8548,11 +8604,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 5,
         "currentMediaCount": 5,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZMDHBqHudtCdWwPe57a1_2Fimage_1.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZMDHBqHudtCdWwPe57a1_2Fimage_1.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apkpure.com",
           "github.com",
@@ -8658,11 +8718,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 7,
         "currentMediaCount": 7,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIJSBJWhaXZhdze3wrTAj_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIJSBJWhaXZhdze3wrTAj_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apps.apple.com",
           "jego.us",
@@ -8802,11 +8866,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 15,
         "currentMediaCount": 15,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us",
@@ -8964,12 +9032,16 @@
       ],
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 6,
-        "currentMediaCount": 6,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "currentMediaCount": 5,
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us",
@@ -8977,10 +9049,11 @@
         ],
         "currentExternalHosts": [
           "github.com",
-          "jego.us",
           "play.google.com"
         ],
-        "removedExternalHosts": [],
+        "removedExternalHosts": [
+          "jego.us"
+        ],
         "addedExternalHosts": []
       },
       "contentChangeReviewed": true,
@@ -12270,11 +12343,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 8,
         "currentMediaCount": 8,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apkpure.com",
           "github.com",
@@ -12684,11 +12761,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 7,
         "currentMediaCount": 7,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "127.0.0.1",
           "archive.org",
@@ -12853,11 +12934,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 5,
         "currentMediaCount": 5,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "appgallery.huawei.com",
           "developer.huawei.com",
@@ -13093,11 +13178,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 8,
         "currentMediaCount": 8,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us"
@@ -13183,7 +13272,11 @@
         },
         {
           "level": 3,
-          "text": "配置覆写规则（可选）"
+          "text": "屏蔽 QUIC（推荐）"
+        },
+        {
+          "level": 3,
+          "text": "添加附加规则（可选）"
         },
         {
           "level": 2,
@@ -13259,9 +13352,9 @@
           },
           "to": {
             "level": 3,
-            "text": "配置覆写规则（可选）"
+            "text": "屏蔽 QUIC（推荐）"
           },
-          "disposition": "preserved-heading"
+          "disposition": "restructured-in-place"
         },
         {
           "from": {
@@ -13368,11 +13461,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 13,
         "currentMediaCount": 13,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us"
@@ -13509,11 +13606,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 5,
         "currentMediaCount": 5,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us"
@@ -13690,11 +13791,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 6,
         "currentMediaCount": 6,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FepWbFG2WzCAPvzzriSLX_2Fimage_3.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FepWbFG2WzCAPvzzriSLX_2Fimage_3.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apps.apple.com",
           "jego.us",
@@ -14008,11 +14113,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 8,
         "currentMediaCount": 8,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIiJUB1Wa62NjydQ7rhLb_2Fimage_1.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIiJUB1Wa62NjydQ7rhLb_2Fimage_1.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "gist.githubusercontent.com",
           "github.com",
@@ -14174,11 +14283,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 7,
         "currentMediaCount": 7,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FSw1y49nJ027tgYJL8gvd_2Fimage_3.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FSw1y49nJ027tgYJL8gvd_2Fimage_3.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apkpure.com",
           "apps.apple.com",
@@ -14322,11 +14435,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 6,
         "currentMediaCount": 6,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQm1BeQfkNoZIVisl8RpP_2Fimage_1.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQm1BeQfkNoZIVisl8RpP_2Fimage_1.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apps.apple.com",
           "file.olo4.com",
@@ -14583,11 +14700,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 5,
         "currentMediaCount": 5,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FR0ByTjT0xp3A9tvDTjft_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FR0ByTjT0xp3A9tvDTjft_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apps.apple.com",
           "jego.us",
@@ -14984,11 +15105,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 10,
         "currentMediaCount": 10,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us",
@@ -15264,11 +15389,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 12,
         "currentMediaCount": 12,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FQ9Ncmw0YFCe4ziEMoSuw_2Fimage_3.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apps.apple.com",
           "github.com",
@@ -15432,11 +15561,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 5,
         "currentMediaCount": 5,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZMDHBqHudtCdWwPe57a1_2Fimage_1.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZMDHBqHudtCdWwPe57a1_2Fimage_1.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apkpure.com",
           "github.com",
@@ -15541,11 +15674,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 7,
         "currentMediaCount": 7,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIJSBJWhaXZhdze3wrTAj_2Fimage_2.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FIJSBJWhaXZhdze3wrTAj_2Fimage_2.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "apps.apple.com",
           "jego.us",
@@ -15686,11 +15823,15 @@
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 15,
         "currentMediaCount": 15,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us",
@@ -15848,12 +15989,16 @@
       ],
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 6,
-        "currentMediaCount": 6,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "currentMediaCount": 5,
+        "removedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "github.com",
           "jego.us",
@@ -15861,10 +16006,11 @@
         ],
         "currentExternalHosts": [
           "github.com",
-          "jego.us",
           "play.google.com"
         ],
-        "removedExternalHosts": [],
+        "removedExternalHosts": [
+          "jego.us"
+        ],
         "addedExternalHosts": []
       },
       "contentChangeReviewed": true,

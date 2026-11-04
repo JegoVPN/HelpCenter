@@ -79,9 +79,9 @@ PuraX外屏目前仅显示华为白名单内的App，在本软件获得白名单
 
 ## 添加订阅
 
-在**无忧行 - 控制面板**里点击左侧导航栏**订阅节点** ，找到Mihomo 订阅地址并点击**复制**。
+在**无忧行 - 控制面板**里点击左侧导航栏**订阅节点**，复制 **Mihomo** 那一行的订阅地址。第一行的通用地址还没有在 ClashBox 上验证过，请先用 Mihomo 这一行。
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fbf6ZGnMBZioZr9rD5P5J_2Fimage_2.png" alt="无忧行控制面板">
+<img src="/images/subscription-universal/subscription-urls-zh.png" alt="订阅节点页的订阅地址列表，第一行是通用（适配所有客户端）">
 
 <div class="tip custom-block" style="padding-top: 8px">
 

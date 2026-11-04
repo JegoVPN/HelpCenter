@@ -55,9 +55,9 @@ The old archive is not an official, maintained, or integrity-verifiable distribu
 
 ### **Add Subscription:**
 
-In the **Jego Dashboard**, click on **Mobile Proxy** in the left navigation bar, find the **Clash/Mihomo Series** subscription address and click **Copy**.
+In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the first row, **Universal (all apps)**. It detects your client automatically and returns the matching format. If the universal URL imports no nodes or fails to update, copy the **Clash** row instead.
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png" alt="Jego Dashboard">
+<img src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row">
 
 <div class="tip custom-block" style="padding-top: 8px">
 
@@ -164,7 +164,7 @@ Nodes are separated by policy groups and can be tested for latency by group, mak
 ### Get Subscription Address
 
 1. Be sure to 🚫 **disable web translation function**, otherwise the obtained subscription address may be incorrect.
-2. In the **Jego Dashboard**, select **Mobile Proxy** in the left navigation, find the **Clash/Mihomo Series** subscription address, and click **Copy**.
+2. In the **Jego Dashboard**, select **Mobile Proxy** in the left navigation and copy the first row, **Universal (all apps)**. If it imports no nodes or fails to update, copy the **Clash** row instead.
 
 ### **Subscription download or update fails**
 

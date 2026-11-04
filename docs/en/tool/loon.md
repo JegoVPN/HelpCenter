@@ -47,9 +47,9 @@ If the [official Loon App Store page](https://apps.apple.com/us/app/loon/id13735
 
 ## Add Subscription
 
-In the **Jego Dashboard**, click on **Mobile Proxy** in the left navigation bar, find the Loon subscription address and click **Copy**.
+In the **Jego Dashboard**, click **Mobile Proxy** in the left navigation bar and copy the first row, **Universal (all apps)**. It detects Loon automatically and returns a node list. Loon can read only some of the lines, so if no usable nodes appear after import, switch to a recommended client from the notice at the top.
 
-<img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FepWbFG2WzCAPvzzriSLX_2Fimage_3.png" alt="Jego Dashboard">
+<img src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row">
 
 <div class="tip custom-block" style="padding-top: 8px">
 
