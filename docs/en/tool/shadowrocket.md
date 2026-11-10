@@ -35,11 +35,11 @@ Shadowrocket is a fully-featured iOS proxy tool client that supports most common
 
 ## <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2F7AV6HDd5wUpQFm7nVO7V_2Fshadowrocket_1.png" width="26" height="26" alt="Shadowrocket icon"> Get Shadowrocket
 
-Use an account you legitimately own and the official store; do not buy or share accounts. For Apple's official region requirements, see the [US Apple ID Registration Guide](/en/subscription/devices/us-apple-id); without a qualifying account, use another supported client available in your region, or the [browser extension](/en/guide/installation).
+Shadowrocket is not listed in the mainland China App Store, so you need a US Apple ID to download it. If you do not have one yet, follow the [US Apple ID Registration Guide](/en/subscription/devices/us-apple-id). Do not buy or borrow a shared account.
 
 ## Download Shadowrocket
 
-If the [official Shadowrocket App Store page](https://apps.apple.com/us/app/shadowrocket/id932747118) is available for your legitimate account region, purchase or install it there.
+Sign in to the App Store with your US Apple ID, then buy and install it from the [Shadowrocket App Store page](https://apps.apple.com/us/app/shadowrocket/id932747118). Shadowrocket is a paid app. If your balance is too low, add funds first by following [Recharge with a Gift Card](/en/subscription/devices/us-apple-id#recharge-with-a-gift-card) in the registration guide.
 
 ## Add Subscription
 

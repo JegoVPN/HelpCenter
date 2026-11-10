@@ -29,7 +29,7 @@ description: 在 iPhone 或 iPad 上选择合适的客户端，导入无忧行�
 
 ## 获取非大陆区 Apple ID
 
-部分 iOS/iPadOS 代理工具需要使用非中国大陆区 App Store 下载。应用商店账号地区的官方要求、美区账户的创建与礼品卡说明见[美区 Apple ID 注册教程](/subscription/devices/us-apple-id)；没有符合条件的账号时，直接选择本人真实地区可用且受支持的客户端即可。
+下面这些代理客户端在中国大陆区 App Store 都没有上架，需要用美区 Apple ID 下载。还没有美区账号的，先按[美区 Apple ID 注册教程](/subscription/devices/us-apple-id)注册一个，不用绑卡，+86 手机号就能注册。
 
 ## <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2F7GBp8VQdHNWWH3aalDTP_2Fios_3.svg" width="38" height="28" alt="iOS图标"> iPhone / iPad 翻墙客户端
 

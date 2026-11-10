@@ -25,6 +25,18 @@ export const TOOL_SLUGS = [
 ]
 
 export const APPROVED_MEDIA_RETIREMENTS = {
+  'docs/devices/us-apple-id.md': [
+    '/images/apple-id-us/apple-id-us-01.png',
+    '/images/apple-id-us/apple-id-us-04.png',
+    '/images/apple-id-us/apple-id-us-07.png',
+    '/images/apple-id-us/apple-id-us-08.png'
+  ],
+  'docs/en/devices/us-apple-id.md': [
+    '/images/apple-id-us/apple-id-us-01.png',
+    '/images/apple-id-us/apple-id-us-04.png',
+    '/images/apple-id-us/apple-id-us-07.png',
+    '/images/apple-id-us/apple-id-us-08.png'
+  ],
   'docs/devices/pc-mobile.md': [
     '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FISwY5XX4FX2qker0nOYC_2Fimage_3.png'
   ],

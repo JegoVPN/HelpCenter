@@ -35,11 +35,11 @@ Surge is an Apple-platform network tool; verify current features, platforms, pri
 
 ## <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FoBLta0TNRbF6ARUAOFxW_2Fsurge_1.png" width="26" height="26" alt="Surge icon"> Get Surge
 
-Use an account you legitimately own and the official store; do not buy or share accounts. For Apple's official region requirements, see the [US Apple ID Registration Guide](/en/subscription/devices/us-apple-id); without a qualifying account, use another supported client available in your region, or the [browser extension](/en/guide/installation).
+Surge is not listed in the mainland China App Store, so you need a US Apple ID to download it. If you do not have one yet, follow the [US Apple ID Registration Guide](/en/subscription/devices/us-apple-id). Do not buy or borrow a shared account.
 
 ## Download Surge
 
-If the [official Surge App Store page](https://apps.apple.com/us/app/surge-3/id1442620678?ls=1) is available for your legitimate account region, purchase or install it there.
+Sign in to the App Store with your US Apple ID, then download it from the [Surge App Store page](https://apps.apple.com/us/app/surge-3/id1442620678?ls=1).
 
 Surge's network proxy function requires Pro authorization unlock, which can be purchased through [AppStore in-app purchase](https://apps.apple.com/us/app/surge-3/id1442620678?ls=1) or visit its [official website](https://nssurge.com/) for purchase.
 

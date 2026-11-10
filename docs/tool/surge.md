@@ -35,11 +35,11 @@ Surge 是 Apple 平台的网络工具；当前功能、平台、价格和版本�
 
 ## <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FoBLta0TNRbF6ARUAOFxW_2Fsurge_1.png" width="26" height="26" alt="Surge图标"> 获取Surge
 
-只使用本人合法账户与官方商店入口，不要购买或共享账号。应用商店账号地区的官方要求见[美区 Apple ID 注册教程](/subscription/devices/us-apple-id)；没有符合条件的账号时，可改用本人地区可用且受支持的其他客户端，或使用[浏览器插件](/guide/installation)。
+Surge 在中国大陆区 App Store 没有上架，需要用美区 Apple ID 下载。还没有美区账号的，先按[美区 Apple ID 注册教程](/subscription/devices/us-apple-id)注册一个。不要购买或借用别人的共享账号。
 
 ## 下载 Surge
 
-如 [Surge 官方 App Store 页面](https://apps.apple.com/us/app/surge-3/id1442620678?ls=1)在你的合法账户地区可用，可从商店购买或安装。
+用美区 Apple ID 登录 App Store 后，打开 [Surge 的 App Store 页面](https://apps.apple.com/us/app/surge-3/id1442620678?ls=1)下载安装。
 
 Surge 的网络代理功能需要解锁 Pro 授权，可通过 [AppStore 内购](https://apps.apple.com/us/app/surge-3/id1442620678?ls=1)或访问其[官网](https://nssurge.com/)进行购买。
 

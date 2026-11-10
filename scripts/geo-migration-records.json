@@ -472,7 +472,7 @@
       ],
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 7,
-        "currentMediaCount": 7,
+        "currentMediaCount": 8,
         "removedMedia": [],
         "approvedRemovedMedia": [],
         "unexpectedRemovedMedia": [],
@@ -816,7 +816,15 @@
         },
         {
           "level": 2,
-          "text": "第二步：验证账号"
+          "text": "第二步：在 App Store 登录"
+        },
+        {
+          "level": 2,
+          "text": "第三步：填写账单信息"
+        },
+        {
+          "level": 2,
+          "text": "第四步：下载 Clash"
         },
         {
           "level": 2,
@@ -861,9 +869,9 @@
           },
           "to": {
             "level": 2,
-            "text": "第二步：验证账号"
+            "text": "第二步：在 App Store 登录"
           },
-          "disposition": "preserved-heading"
+          "disposition": "restructured-in-place"
         },
         {
           "from": {
@@ -872,7 +880,7 @@
           },
           "to": {
             "level": 2,
-            "text": "在美区 App Store 购买付费应用"
+            "text": "第三步：填写账单信息"
           },
           "disposition": "restructured-in-place"
         },
@@ -916,25 +924,39 @@
       ],
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 20,
-        "currentMediaCount": 20,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "currentMediaCount": 16,
+        "removedMedia": [
+          "/images/apple-id-us/apple-id-us-01.png",
+          "/images/apple-id-us/apple-id-us-04.png",
+          "/images/apple-id-us/apple-id-us-07.png",
+          "/images/apple-id-us/apple-id-us-08.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/apple-id-us/apple-id-us-01.png",
+          "/images/apple-id-us/apple-id-us-04.png",
+          "/images/apple-id-us/apple-id-us-07.png",
+          "/images/apple-id-us/apple-id-us-08.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "appleid.apple.com"
         ],
         "currentExternalHosts": [
           "account.apple.com",
-          "support.apple.com"
+          "apps.apple.com",
+          "support.apple.com",
+          "www.apple.com"
         ],
         "removedExternalHosts": [
           "appleid.apple.com"
         ],
         "addedExternalHosts": [
           "account.apple.com",
-          "support.apple.com"
+          "apps.apple.com",
+          "support.apple.com",
+          "www.apple.com"
         ]
       },
       "contentChangeReviewed": true,
@@ -1496,7 +1518,7 @@
       ],
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 7,
-        "currentMediaCount": 7,
+        "currentMediaCount": 8,
         "removedMedia": [],
         "approvedRemovedMedia": [],
         "unexpectedRemovedMedia": [],
@@ -1800,7 +1822,7 @@
     {
       "source": "docs/en/devices/us-apple-id.md",
       "route": "/en/devices/us-apple-id",
-      "strategy": "preserve-and-enhance",
+      "strategy": "restructure-in-place",
       "baselineH1": "US Apple ID Registration Guide",
       "currentH1": "US Apple ID Registration Guide",
       "baselineSections": [
@@ -1840,11 +1862,19 @@
         },
         {
           "level": 2,
-          "text": "Step 2: Verify the Account"
+          "text": "Step 2: Sign In to the App Store"
         },
         {
           "level": 2,
-          "text": "How to Buy Paid Apps in the US App Store"
+          "text": "Step 3: Complete the Billing Details"
+        },
+        {
+          "level": 2,
+          "text": "Step 4: Download Clash"
+        },
+        {
+          "level": 2,
+          "text": "Buy Paid Apps in the US App Store"
         },
         {
           "level": 3,
@@ -1885,9 +1915,9 @@
           },
           "to": {
             "level": 2,
-            "text": "Step 2: Verify the Account"
+            "text": "Step 2: Sign In to the App Store"
           },
-          "disposition": "preserved-heading"
+          "disposition": "restructured-in-place"
         },
         {
           "from": {
@@ -1896,9 +1926,9 @@
           },
           "to": {
             "level": 2,
-            "text": "How to Buy Paid Apps in the US App Store"
+            "text": "Step 3: Complete the Billing Details"
           },
-          "disposition": "preserved-heading"
+          "disposition": "restructured-in-place"
         },
         {
           "from": {
@@ -1940,25 +1970,39 @@
       ],
       "mediaAndExternalLinkChanges": {
         "baselineMediaCount": 20,
-        "currentMediaCount": 20,
-        "removedMedia": [],
-        "approvedRemovedMedia": [],
+        "currentMediaCount": 16,
+        "removedMedia": [
+          "/images/apple-id-us/apple-id-us-01.png",
+          "/images/apple-id-us/apple-id-us-04.png",
+          "/images/apple-id-us/apple-id-us-07.png",
+          "/images/apple-id-us/apple-id-us-08.png"
+        ],
+        "approvedRemovedMedia": [
+          "/images/apple-id-us/apple-id-us-01.png",
+          "/images/apple-id-us/apple-id-us-04.png",
+          "/images/apple-id-us/apple-id-us-07.png",
+          "/images/apple-id-us/apple-id-us-08.png"
+        ],
         "unexpectedRemovedMedia": [],
         "mediaPreserved": true,
-        "retirementDecision": null,
+        "retirementDecision": "human-confirmed outdated FAQ and AI-product media retired from rendered content; public asset files retained",
         "baselineExternalHosts": [
           "appleid.apple.com"
         ],
         "currentExternalHosts": [
           "account.apple.com",
-          "support.apple.com"
+          "apps.apple.com",
+          "support.apple.com",
+          "www.apple.com"
         ],
         "removedExternalHosts": [
           "appleid.apple.com"
         ],
         "addedExternalHosts": [
           "account.apple.com",
-          "support.apple.com"
+          "apps.apple.com",
+          "support.apple.com",
+          "www.apple.com"
         ]
       },
       "contentChangeReviewed": true,

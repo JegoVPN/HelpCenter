@@ -29,7 +29,7 @@ You can also get the subscription URL on your phone: open <https://jego.us> in t
 
 ## Get a Non-Mainland Apple ID
 
-Some iOS/iPadOS proxy apps must be downloaded from an App Store region outside mainland China. For Apple's official region requirements and the US-account creation and gift-card notes, see the [US Apple ID Registration Guide](/en/subscription/devices/us-apple-id); without a qualifying account, simply pick a supported client available in your real region.
+The proxy clients below are not listed in the mainland China App Store, so you need a US Apple ID to download them. If you do not have one yet, follow the [US Apple ID Registration Guide](/en/subscription/devices/us-apple-id). No card is required, and a +86 phone number works.
 
 ## <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2F7GBp8VQdHNWWH3aalDTP_2Fios_3.svg" width="38" height="28" alt="iOS icon"> iPhone / iPad proxy clients
 
