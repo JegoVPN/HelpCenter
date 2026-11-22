@@ -9,17 +9,17 @@ status: current
 owner: docs
 reviewStatus: verified
 lastVerified: 2026-08-31
-platforms: [chrome, edge]
+platforms: [chrome, edge, firefox]
 tools: []
 appliesTo: []
 sources: [https://support.google.com/chrome/answer/2664769, https://learn.microsoft.com/en-us/troubleshoot/microsoft-edge/development/self-host-extension-deploy, human-browser-test@chrome-149-edge-150-macos-2026-07-11, https://help.adspower.com/docs/extensions, https://doc.bitbrowser.net/zh/help1/kuo-zhan-zhong-xin-gong-neng, https://gologin.com/docs/browser-profiles/profile-features/browser-extensions/adding-browser-extensions, https://multilogin.com/help/profile-management/installing-browser-extensions]
 title: 如何安装 - 使用指南
-description: 在 Chrome、Edge 或基于 Chromium 的指纹浏览器中安装无忧行，并确认插件已经启用。
+description: 在 Chrome、Edge、Firefox 或基于 Chromium 的指纹浏览器中安装无忧行，并确认插件已经启用。
 ---
 
 # 如何安装
 
-无忧行推荐安装在 Chrome 或 Microsoft Edge。直接从浏览器的官方扩展商店安装最简单；使用 Chromium/Chrome 内核的指纹浏览器环境，通常也可以通过 Chrome 扩展入口安装。商店暂时无法使用时，本页还保留了手动安装方法。
+无忧行推荐安装在 Chrome 或 Microsoft Edge，也有官方 Firefox 版。直接从浏览器的官方扩展商店安装最简单；使用 Chromium/Chrome 内核的指纹浏览器环境，通常也可以通过 Chrome 扩展入口安装。商店暂时无法使用时，本页还保留了手动安装方法。
 
 ::: tip 安装前先确认版本
 可以在[更新插件](/guide/keep-updated)页面查看当前官方发布入口。保持浏览器和无忧行为最新版本，可以及时获得功能改进和问题修复；实际连接情况还会受到所在地区和目标网站的影响。
@@ -30,6 +30,7 @@ description: 在 Chrome、Edge 或基于 Chromium 的指纹浏览器中安装无
 <div class="installation-choice-grid">
   <a class="installation-choice-card" href="#chrome-install"><strong>Google Chrome</strong><span>从 Chrome Web Store 安装</span></a>
   <a class="installation-choice-card" href="#edge-install"><strong>Microsoft Edge</strong><span>从 Microsoft Edge 扩展商店安装</span></a>
+  <a class="installation-choice-card" href="#firefox-install"><strong>Firefox</strong><span>从 Firefox 附加组件商店安装</span></a>
   <a class="installation-choice-card" href="#fingerprint-browser-install"><strong>指纹浏览器</strong><span>在 Chromium 浏览器环境中安装</span></a>
 </div>
 
@@ -120,10 +121,32 @@ description: 在 Chrome、Edge 或基于 Chromium 的指纹浏览器中安装无
 
 接下来可以[注册账户](/guide/registration)，再按[开始使用无忧行](/guide/usage)完成登录、模式和节点设置。
 
+## 在 Firefox 中安装 {#firefox-install}
+
+无忧行有官方 Firefox 版，功能和 Chrome、Edge 版一样，用同一个账户登录。需要电脑版 Firefox 128 或更新版本，开始前先把 Firefox 更新到最新版本。
+
+### 从 Firefox 附加组件商店安装
+
+1. 打开[无忧行的 Firefox 附加组件商店页面](https://addons.mozilla.org/zh-CN/firefox/addon/jego-free-vpn-for-chatgpt/)。
+2. 点击**添加到 Firefox**。
+3. 浏览器弹出权限确认时，点击**添加**，完成安装。
+
+### 固定无忧行图标 {#firefox-pin}
+
+1. 点击 Firefox 工具栏右侧的扩展图标（拼图形状）。
+2. 在列表里找到**无忧行**，点击右侧的齿轮图标。
+3. 选择**固定到工具栏**，工具栏上出现无忧行图标后就可以直接点击使用。
+
+::: tip Firefox 版的使用范围
+Firefox 版只在普通窗口中生效，隐私窗口暂不支持；安卓版 Firefox 也暂不支持。
+:::
+
+接下来可以[注册账户](/guide/registration)，再按[开始使用无忧行](/guide/usage)完成登录、模式和节点设置。
+
 ## 在其他 Chromium 浏览器中安装
 
 ::: warning 兼容性说明
-QQ 浏览器、360 浏览器和指纹浏览器如果支持安装 Chrome 扩展，通常就可以安装无忧行。请先把浏览器更新到当前稳定版；Firefox 类型的环境、云手机和移动端环境不适用本教程。
+QQ 浏览器、360 浏览器和指纹浏览器如果支持安装 Chrome 扩展，通常就可以安装无忧行。请先把浏览器更新到当前稳定版。Firefox 请按上面的[在 Firefox 中安装](#firefox-install)操作；云手机和移动端环境不适用本教程。
 :::
 
 ### 指纹浏览器 {#fingerprint-browser-install}

@@ -9,17 +9,17 @@ status: current
 owner: docs
 reviewStatus: verified
 lastVerified: 2026-08-31
-platforms: [chrome, edge]
+platforms: [chrome, edge, firefox]
 tools: []
 appliesTo: []
 sources: [https://support.google.com/chrome/answer/2664769, https://learn.microsoft.com/en-us/troubleshoot/microsoft-edge/development/self-host-extension-deploy, human-browser-test@chrome-149-edge-150-macos-2026-07-11, https://help.adspower.com/docs/extensions, https://doc.bitbrowser.net/help1/extensions, https://gologin.com/docs/browser-profiles/profile-features/browser-extensions/adding-browser-extensions, https://multilogin.com/help/profile-management/installing-browser-extensions]
 title: How to Install - User Guide
-description: Install Jego in Chrome, Edge, or a Chromium-based fingerprint browser and confirm that the extension is enabled.
+description: Install Jego in Chrome, Edge, Firefox, or a Chromium-based fingerprint browser and confirm that the extension is enabled.
 ---
 
 # How to Install
 
-Jego is designed for Chrome and Microsoft Edge. Installing it from the browser's official extension store is the simplest path. Fingerprint (anti-detect) browser profiles that use a Chromium/Chrome engine can usually install it through a Chrome extension entry as well. This page also keeps the manual installation steps for times when the store is temporarily unavailable.
+Jego is designed for Chrome and Microsoft Edge, and there is also an official Firefox version. Installing it from the browser's official extension store is the simplest path. Fingerprint (anti-detect) browser profiles that use a Chromium/Chrome engine can usually install it through a Chrome extension entry as well. This page also keeps the manual installation steps for times when the store is temporarily unavailable.
 
 ::: tip Check the version before installation
 Use [Update the extension](/en/guide/keep-updated) to find the current official release entry. Keeping the browser and Jego up to date provides the latest improvements and fixes. Actual connection results can still vary by region and destination.
@@ -30,6 +30,7 @@ Use [Update the extension](/en/guide/keep-updated) to find the current official 
 <div class="installation-choice-grid">
   <a class="installation-choice-card" href="#chrome-install"><strong>Google Chrome</strong><span>Install from Chrome Web Store</span></a>
   <a class="installation-choice-card" href="#edge-install"><strong>Microsoft Edge</strong><span>Install from Microsoft Edge Add-ons</span></a>
+  <a class="installation-choice-card" href="#firefox-install"><strong>Firefox</strong><span>Install from Firefox Add-ons</span></a>
   <a class="installation-choice-card" href="#fingerprint-browser-install"><strong>Fingerprint browser</strong><span>Install in a Chromium browser profile</span></a>
 </div>
 
@@ -120,10 +121,32 @@ Pin Jego to the Chrome toolbar so you can open it directly from the upper-right 
 
 Next, [register an account](/en/guide/registration), then follow [Start using Jego](/en/guide/usage) to sign in and choose a mode and node.
 
+## Install Jego in Firefox {#firefox-install}
+
+Jego has an official Firefox version. It works the same as the Chrome and Edge versions and uses the same account. It needs desktop Firefox 128 or later, so update Firefox before you start.
+
+### Install from Firefox Add-ons
+
+1. Open [Jego's page on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/jego-free-vpn-for-chatgpt/).
+2. Click **Add to Firefox**.
+3. When Firefox asks for permissions, click **Add** to finish installing.
+
+### Pin the Jego icon {#firefox-pin}
+
+1. Click the extensions button (the puzzle-piece icon) on the right side of the Firefox toolbar.
+2. Find **Jego** in the list and click the gear icon next to it.
+3. Choose **Pin to Toolbar**. Once the Jego icon appears on the toolbar, click it to open the extension.
+
+::: tip What the Firefox version covers
+The Firefox version works in normal windows only; private windows are not supported yet. Firefox for Android is not supported yet either.
+:::
+
+Next, [register an account](/en/guide/registration), then follow [Start using Jego](/en/guide/usage) to sign in and choose a mode and node.
+
 ## Install in other Chromium browsers
 
 ::: warning Compatibility note
-QQ Browser, 360 Browser, and fingerprint (anti-detect) browsers can usually install Jego when they support Chrome extensions. Update the browser to its current stable version first. This guide does not apply to Firefox profiles, cloud phones, or mobile environments.
+QQ Browser, 360 Browser, and fingerprint (anti-detect) browsers can usually install Jego when they support Chrome extensions. Update the browser to its current stable version first. For Firefox, follow [Install Jego in Firefox](#firefox-install) above. This guide does not apply to cloud phones or mobile environments.
 :::
 
 ### Fingerprint (anti-detect) browsers {#fingerprint-browser-install}
