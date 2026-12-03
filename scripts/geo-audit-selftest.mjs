@@ -126,7 +126,10 @@ try {
     raw.replace('<strong>1.5.12</strong>', '<strong>1.5.11</strong>')
   )
   expectMutationFailure('回退 Edge 商店版本记录', 'docs/guide/keep-updated.md', (raw) =>
-    raw.replace('<span>Microsoft Edge</span>\n    <strong>1.5.12</strong>', '<span>Microsoft Edge</span>\n    <strong>1.5.11</strong>')
+    raw.replace('<span>Microsoft Edge</span>\n    <strong>1.5.15</strong>', '<span>Microsoft Edge</span>\n    <strong>1.5.12</strong>')
+  )
+  expectMutationFailure('回退 Firefox 商店版本记录', 'docs/guide/keep-updated.md', (raw) =>
+    raw.replace('<span>Firefox</span>\n    <strong>1.5.15</strong>', '<span>Firefox</span>\n    <strong>1.5.12</strong>')
   )
   expectMutationFailure('把手动安装浏览器改回纵排', 'docs/guide/keep-updated.md', (raw) =>
     raw.replace('class="manual-browser-grid"', 'class="manual-browser-list"')
