@@ -91,7 +91,7 @@ When you need a manual package, build the download address with this fixed forma
 1. Address prefix: `https://jegocloud.com/static/app/`
 2. Package filename: `JegoV` + version number + `.zip`
 
-For the current `1.5.12` release, the filename is `JegoV1.5.12.zip`. Join the address prefix and filename to form the complete download address.
+For the current `1.5.15` release, the filename is `JegoV1.5.15.zip`. Join the address prefix and filename to form the complete download address.
 
 You can also [contact support](/en/guide/support) for the current CRX package. After downloading it, follow the manual steps for your browser in the [installation guide](/en/guide/installation).
 
