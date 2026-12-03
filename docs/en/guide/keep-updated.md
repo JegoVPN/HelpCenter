@@ -31,8 +31,13 @@ Jego regularly updates the browser extension. Keeping it up to date gives your b
   </a>
   <a class="version-card" href="https://microsoftedge.microsoft.com/addons/detail/bkpoijbobhmbglhjjmnoedomdoabilol">
     <span>Microsoft Edge</span>
-    <strong>1.5.12</strong>
-    <small>October 11, 2026 · Microsoft Edge Add-ons</small>
+    <strong>1.5.15</strong>
+    <small>December 2, 2026 · Microsoft Edge Add-ons</small>
+  </a>
+  <a class="version-card" href="https://addons.mozilla.org/en-US/firefox/addon/jego-free-vpn-for-chatgpt/">
+    <span>Firefox</span>
+    <strong>1.5.15</strong>
+    <small>December 2, 2026 · Firefox Add-ons</small>
   </a>
 </div>
 
@@ -76,7 +81,7 @@ When you need a manual package, build the download address with this fixed forma
 1. Address prefix: `https://jegocloud.com/static/app/`
 2. Package filename: `JegoV` + version number + `.zip`
 
-For the current `1.5.9` release, the filename is `JegoV1.5.9.zip`. Join the address prefix and filename to form the complete download address.
+For the current `1.5.12` release, the filename is `JegoV1.5.12.zip`. Join the address prefix and filename to form the complete download address.
 
 You can also [contact support](/en/guide/support) for the current CRX package. After downloading it, follow the manual steps for your browser in the [installation guide](/en/guide/installation).
 

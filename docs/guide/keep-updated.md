@@ -31,8 +31,13 @@ description: 查看无忧行插件当前版本，在浏览器中完成更新，�
   </a>
   <a class="version-card" href="https://microsoftedge.microsoft.com/addons/detail/bkpoijbobhmbglhjjmnoedomdoabilol">
     <span>Microsoft Edge</span>
-    <strong>1.5.12</strong>
-    <small>2026年10月11日 · Microsoft Edge 扩展商店</small>
+    <strong>1.5.15</strong>
+    <small>2026年12月2日 · Microsoft Edge 扩展商店</small>
+  </a>
+  <a class="version-card" href="https://addons.mozilla.org/zh-CN/firefox/addon/jego-free-vpn-for-chatgpt/">
+    <span>Firefox</span>
+    <strong>1.5.15</strong>
+    <small>2026年12月2日 · Firefox 附加组件商店</small>
   </a>
 </div>
 
@@ -76,7 +81,7 @@ Edge 商店分批发布新版本期间，可以打开[在线安装说明](/guide
 1. 地址前半部分：`https://jegocloud.com/static/app/`
 2. 安装包文件名：`JegoV` + 版本号 + `.zip`
 
-以当前 `1.5.9` 版本为例，文件名是 `JegoV1.5.9.zip`。把地址前半部分和文件名连在一起，就是完整的下载地址。
+以当前 `1.5.12` 版本为例，文件名是 `JegoV1.5.12.zip`。把地址前半部分和文件名连在一起，就是完整的下载地址。
 
 也可以[联系支持](/guide/support)获取当前的 CRX 安装包。下载后，按照[安装教程](/guide/installation)里对应浏览器的手动安装步骤操作。
 
