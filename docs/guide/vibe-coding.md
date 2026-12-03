@@ -79,6 +79,18 @@ Claude 等 AI 应用会优先用 QUIC（UDP 443 端口）连接。当前节点�
 
 添加后，附加规则列表里会出现一条以 `AND,((NETWORK,UDP),(DST-PORT,443))` 开头的规则。这条规则只拦截 UDP 443 端口，语音通话、游戏等其他 UDP 连接不受影响。附加规则对所有订阅配置生效，更新订阅后不用重新设置。
 
+**使用 [Clash Verge Rev](/subscription/clients/clashverge) 时**，在订阅的规则编辑器里添加一条前置规则：
+
+1. 进入左侧<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">订阅</span>页，在无忧行的订阅卡片上点击右键，选择<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">编辑规则</span>。
+2. 在弹出的“编辑规则”窗口中，**规则类型**选 `逻辑与 (AND)`，**规则内容**填 `((NETWORK,UDP),(DST-PORT,443))`，**代理策略**选 `拦截请求 (REJECT)`。
+3. 点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">添加前置规则</span>，这条规则会出现在列表最上方，再点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">保存</span>。
+
+保存后当前订阅会自动重新激活。进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">规则</span>页，第一条是类型 `AND`、策略 `REJECT` 的规则，就说明已经生效。这条规则保存在这份订阅里，更新订阅后不用重新设置；以后另外导入新的订阅，需要在新订阅上再添加一次。
+
+::: warning 不要用“扩展覆写配置”添加
+网上有些旧教程让你在“全局扩展覆写配置”（Merge）里写 `prepend-rules`。当前版本的 Clash Verge Rev 不会处理这个字段，规则不会生效，请用上面的“编辑规则”添加。
+:::
+
 ### 5. 启动服务
 
 返回仪表盘，点击右下角的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">开启</span>按钮启动代理服务。

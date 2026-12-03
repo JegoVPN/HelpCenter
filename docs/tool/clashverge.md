@@ -95,6 +95,22 @@ Apple 芯片（M 系列）下载 aarch64 的 dmg，Intel 芯片下载 x64 的 dm
 
 <img src="/images/screenshot-20250807-130145.png" alt="成功运行中">
 
+## 屏蔽 QUIC（推荐） {#block-quic}
+
+Claude 等 AI 应用和浏览器会优先用 QUIC（UDP 443 端口）连接。当前节点不支持 UDP 时，这部分流量会绕过代理直接连接，对方网站会看到你的真实 IP。添加一条屏蔽 QUIC 的前置规则后，这些应用会改用 TCP 连接，流量继续经过代理。
+
+1. 进入左侧<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">订阅</span>页，在无忧行的订阅卡片上点击右键，选择<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">编辑规则</span>。
+2. 在弹出的“编辑规则”窗口中，**规则类型**选 `逻辑与 (AND)`，**规则内容**填 `((NETWORK,UDP),(DST-PORT,443))`，**代理策略**选 `拦截请求 (REJECT)`。
+3. 点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">添加前置规则</span>，这条规则会出现在列表最上方，再点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">保存</span>。
+
+保存后当前订阅会自动重新激活。进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">规则</span>页，第一条是类型 `AND`、策略 `REJECT` 的规则，就说明已经生效。这条规则保存在这份订阅里，更新订阅后不用重新设置；以后另外导入新的订阅，需要在新订阅上再添加一次。
+
+这条规则只拦截 UDP 443 端口，语音通话、游戏等其他 UDP 连接不受影响。
+
+::: warning 不要用“扩展覆写配置”添加
+网上有些旧教程让你在“全局扩展覆写配置”（Merge）里写 `prepend-rules`。当前版本的 Clash Verge Rev 不会处理这个字段，规则不会生效，请用上面的“编辑规则”添加。
+:::
+
 ## 选择代理模式
 
 ### **规则 / Rule：只代理国外流量**

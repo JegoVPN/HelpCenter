@@ -79,6 +79,18 @@ Go to <span style="background-color:green; color:white; padding:2px 6px; border-
 
 A rule starting with `AND,((NETWORK,UDP),(DST-PORT,443))` then appears in the added rules list. It only blocks UDP port 443, so voice calls, games, and other UDP connections are unaffected. Added rules apply to every profile and stay in place after subscription updates.
 
+**If you use [Clash Verge Rev](/en/subscription/clients/clashverge)**, add a prepend rule in the profile's rule editor:
+
+1. Open the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Profiles</span> page on the left, right-click the Jego profile card, and select <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Edit Rules</span>.
+2. In the **Edit Rules** window, set **Rule Type** to `Logical AND (AND)`, enter `((NETWORK,UDP),(DST-PORT,443))` in **Rule Content**, and set **Proxy Policy** to `Intercepts requests (REJECT)`.
+3. Click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Prepend Rule</span>. The rule appears at the top of the list. Then click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Save</span>.
+
+After you save, the current profile is reactivated automatically. Open the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Rules</span> page: if the first rule has type `AND` and policy `REJECT`, it is working. The rule is stored with this profile, so it stays in place after subscription updates; if you import another profile later, add it to that profile too.
+
+::: warning Don't add it with Extend Config
+Some older guides tell you to put `prepend-rules` in the global Extend Config (Merge) file. The current version of Clash Verge Rev ignores that field, so the rule never takes effect. Use **Edit Rules** as shown above.
+:::
+
 ### 5. Start Service
 
 Return to the dashboard and click the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Start</span> button in the lower right corner to activate the proxy service.

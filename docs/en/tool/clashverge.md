@@ -95,6 +95,22 @@ Then return to the homepage: turn on **System Proxy** and **TUN Mode** to enable
 
 <img src="/images/screenshot-20250807-130145.png" alt="Running Successfully">
 
+## Block QUIC (Recommended) {#block-quic}
+
+Claude and other AI apps, as well as browsers, prefer QUIC (UDP port 443). When the current node does not support UDP, this traffic bypasses the proxy and connects directly, so the destination site sees your real IP. After you add a prepend rule that blocks QUIC, these apps switch to TCP and the traffic keeps going through the proxy.
+
+1. Open the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Profiles</span> page on the left, right-click the Jego profile card, and select <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Edit Rules</span>.
+2. In the **Edit Rules** window, set **Rule Type** to `Logical AND (AND)`, enter `((NETWORK,UDP),(DST-PORT,443))` in **Rule Content**, and set **Proxy Policy** to `Intercepts requests (REJECT)`.
+3. Click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Prepend Rule</span>. The rule appears at the top of the list. Then click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Save</span>.
+
+After you save, the current profile is reactivated automatically. Open the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Rules</span> page: if the first rule has type `AND` and policy `REJECT`, it is working. The rule is stored with this profile, so it stays in place after subscription updates; if you import another profile later, add it to that profile too.
+
+This rule only blocks UDP port 443, so voice calls, games, and other UDP connections are unaffected.
+
+::: warning Don't add it with Extend Config
+Some older guides tell you to put `prepend-rules` in the global Extend Config (Merge) file. The current version of Clash Verge Rev ignores that field, so the rule never takes effect. Use **Edit Rules** as shown above.
+:::
+
 ## Select Proxy Mode
 
 ### **Rule Mode: Only proxy overseas traffic**
