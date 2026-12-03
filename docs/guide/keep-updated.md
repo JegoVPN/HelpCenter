@@ -9,7 +9,7 @@ status: current
 owner: docs
 reviewStatus: needs-review
 lastVerified: null
-platforms: [chrome, edge]
+platforms: [chrome, edge, firefox]
 tools: []
 appliesTo: []
 sources: []
@@ -41,7 +41,7 @@ description: 查看无忧行插件当前版本，在浏览器中完成更新，�
   </a>
 </div>
 
-要查看本机已安装的版本：进入扩展管理页（`chrome://extensions/` 或 `edge://extensions/`），找到无忧行，点击**详情**（Edge 为**详细信息**）。
+要查看本机已安装的版本：进入扩展管理页（`chrome://extensions/` 或 `edge://extensions/`），找到无忧行，点击**详情**（Edge 为**详细信息**）。Firefox 在地址栏输入 `about:addons`，点击无忧行即可看到版本。
 
 ## 在 Chrome 中更新
 
@@ -64,6 +64,16 @@ Edge 通常也会自动更新无忧行。需要立即检查时，下面三种方
 3. 完全退出 Edge 再重新打开，浏览器会自动检查扩展更新。
 
 Edge 商店分批发布新版本期间，可以打开[在线安装说明](/guide/installation#在线安装)，核对当前可用的官方入口。
+
+## 在 Firefox 中更新
+
+Firefox 通常也会自动更新无忧行。需要立即检查时：
+
+1. 在地址栏输入 `about:addons`，打开附加组件管理器。
+2. 点击页面上方的齿轮图标，选择**检查更新**。
+3. 有新版本时 Firefox 会自动安装。如果新版本需要新的权限，Firefox 右上角的菜单（三条横线）会出现提醒，点开后按提示确认更新。
+
+如果无忧行一直没有自动更新：在 `about:addons` 中点击无忧行打开详情，把**允许自动更新**设为**默认**或**开**。
 
 ## 更新手动安装的版本
 

@@ -868,10 +868,10 @@ if (!baselineMode) {
     const { body } = splitFrontmatter(page.raw)
     const h2 = [...body.matchAll(/^##\s+(.+?)\s*$/gm)].map((match) => match[1].trim())
     const expected = page.frontmatter.locale === 'en'
-      ? ['Current extension version', 'Update Jego in Chrome', 'Update Jego in Edge', 'Update a manually installed version', 'After updating', 'When you choose to reinstall Jego', 'Contact support']
-      : ['当前插件版本', '在 Chrome 中更新', '在 Edge 中更新', '更新手动安装的版本', '更新完成后', '需要重新安装时', '联系支持']
+      ? ['Current extension version', 'Update Jego in Chrome', 'Update Jego in Edge', 'Update Jego in Firefox', 'Update a manually installed version', 'After updating', 'When you choose to reinstall Jego', 'Contact support']
+      : ['当前插件版本', '在 Chrome 中更新', '在 Edge 中更新', '在 Firefox 中更新', '更新手动安装的版本', '更新完成后', '需要重新安装时', '联系支持']
     if (h2.join('|') !== expected.join('|')) {
-      fail(`更新插件页必须按版本、Chrome、Edge、手动安装、完成确认、重新安装和支持排列：${page.source}`)
+      fail(`更新插件页必须按版本、Chrome、Edge、Firefox、手动安装、完成确认、重新安装和支持排列：${page.source}`)
     }
     const hasOutcomeCopy = page.frontmatter.locale === 'en'
       ? /Jego regularly updates the browser extension[\s\S]{0,300}latest nodes and connection settings/.test(body)

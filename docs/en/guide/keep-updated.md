@@ -9,7 +9,7 @@ status: current
 owner: docs
 reviewStatus: needs-review
 lastVerified: null
-platforms: [chrome, edge]
+platforms: [chrome, edge, firefox]
 tools: []
 appliesTo: []
 sources: []
@@ -41,7 +41,7 @@ Jego regularly updates the browser extension. Keeping it up to date gives your b
   </a>
 </div>
 
-To see the version installed in this browser: open the extensions page (`chrome://extensions/` or `edge://extensions/`), find Jego, and select **Details**.
+To see the version installed in this browser: open the extensions page (`chrome://extensions/` or `edge://extensions/`), find Jego, and select **Details**. In Firefox, enter `about:addons` in the address bar and click Jego to see its version.
 
 ## Update Jego in Chrome
 
@@ -64,6 +64,16 @@ Edge normally updates Jego automatically as well. To check immediately, use any 
 3. Fully quit and reopen Edge so the browser checks for extension updates automatically.
 
 While Microsoft Edge Add-ons is rolling out a new version, open the [online installation guide](/en/guide/installation#online-installation) to check the currently available official source.
+
+## Update Jego in Firefox
+
+Firefox normally updates Jego automatically as well. To check immediately:
+
+1. Enter `about:addons` in the address bar to open the Add-ons Manager.
+2. Click the gear icon at the top of the page and select **Check for Updates**.
+3. Firefox installs any new version automatically. If the new version needs new permissions, a notice appears in the Firefox menu (the three-line icon in the upper-right corner); open it and confirm the update.
+
+If Jego never updates on its own: in `about:addons`, click Jego to open its details and set **Allow automatic updates** to **Default** or **On**.
 
 ## Update a manually installed version
 
