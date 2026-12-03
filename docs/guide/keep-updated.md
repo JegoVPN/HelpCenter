@@ -26,8 +26,8 @@ description: 查看无忧行插件当前版本，在浏览器中完成更新，�
 <div class="version-card-grid">
   <a class="version-card" href="https://chromewebstore.google.com/detail/bnnamacamhjbdoimlbkegmbgkekphcbb">
     <span>Chrome</span>
-    <strong>1.5.12</strong>
-    <small>2026年10月12日 · Chrome Web Store</small>
+    <strong>1.5.15</strong>
+    <small>2026年12月3日 · Chrome Web Store</small>
   </a>
   <a class="version-card" href="https://microsoftedge.microsoft.com/addons/detail/bkpoijbobhmbglhjjmnoedomdoabilol">
     <span>Microsoft Edge</span>

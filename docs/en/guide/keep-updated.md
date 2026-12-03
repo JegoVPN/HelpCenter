@@ -26,8 +26,8 @@ Jego regularly updates the browser extension. Keeping it up to date gives your b
 <div class="version-card-grid">
   <a class="version-card" href="https://chromewebstore.google.com/detail/bnnamacamhjbdoimlbkegmbgkekphcbb">
     <span>Chrome</span>
-    <strong>1.5.12</strong>
-    <small>October 12, 2026 · Chrome Web Store</small>
+    <strong>1.5.15</strong>
+    <small>December 3, 2026 · Chrome Web Store</small>
   </a>
   <a class="version-card" href="https://microsoftedge.microsoft.com/addons/detail/bkpoijbobhmbglhjjmnoedomdoabilol">
     <span>Microsoft Edge</span>
