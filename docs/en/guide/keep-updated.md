@@ -31,8 +31,8 @@ Jego regularly updates the browser extension. Keeping it up to date gives your b
   </a>
   <a class="version-card" href="https://microsoftedge.microsoft.com/addons/detail/bkpoijbobhmbglhjjmnoedomdoabilol">
     <span>Microsoft Edge</span>
-    <strong>1.5.16</strong>
-    <small>December 15, 2026 · Microsoft Edge Add-ons</small>
+    <strong>1.5.15</strong>
+    <small>December 2, 2026 · Microsoft Edge Add-ons</small>
   </a>
   <a class="version-card" href="https://addons.mozilla.org/en-US/firefox/addon/jego-free-vpn-for-chatgpt/">
     <span>Firefox</span>

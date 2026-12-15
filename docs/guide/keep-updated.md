@@ -31,8 +31,8 @@ description: 查看无忧行插件当前版本，在浏览器中完成更新，�
   </a>
   <a class="version-card" href="https://microsoftedge.microsoft.com/addons/detail/bkpoijbobhmbglhjjmnoedomdoabilol">
     <span>Microsoft Edge</span>
-    <strong>1.5.16</strong>
-    <small>2026年12月15日 · Microsoft Edge 扩展商店</small>
+    <strong>1.5.15</strong>
+    <small>2026年12月2日 · Microsoft Edge 扩展商店</small>
   </a>
   <a class="version-card" href="https://addons.mozilla.org/zh-CN/firefox/addon/jego-free-vpn-for-chatgpt/">
     <span>Firefox</span>
