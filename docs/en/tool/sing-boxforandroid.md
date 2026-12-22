@@ -64,7 +64,16 @@ You can also get the subscription URL on your phone: open <https://jego.us> in t
 
 ### Add Subscription
 
-Open the sing-box client, go to `Profiles -> New Profile -> Create Manually`
+The sing-box interface changed in version 1.13. Check whether the bottom bar has a `Profiles` tab, then follow the matching steps.
+
+**No Profiles tab (1.13 and later):**
+
+1. Open the sing-box client and stay on the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Dashboard</span> page. On the **Profiles** card, tap <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">＋</span> in the top-right corner.
+2. Select <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Create Manually</span>.
+3. Enter `Jego` in **Name**, select `Remote` for **Type**, and paste the subscription URL copied from Jego in **URL**.
+4. Leave everything else as it is and tap <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Create</span>.
+
+**With a Profiles tab (1.12 and earlier):** go to `Profiles -> New Profile -> Create Manually` and fill in the form as shown. The screenshots below all show this earlier interface.
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FRsirhK17unPD2bwSZu8I_2FScreenshot_2025-07-30-08-16-51-152_io_nekohasekai_sfa_1.jpg" alt="Create configuration 1" width="300"> <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FdSI01lsngpzA8cjod7zZ_2FScreenshot_2025-07-30-08-17-06-236_io_nekohasekai_sfa_2.jpg" alt="Create configuration 2" width="300">
 
@@ -83,7 +92,9 @@ Click `Dashboard`, make sure Profile selects the Jego just created, then click t
 
 The first time you start, you'll also be prompted for VPN permission, just click OK.
 
-#### Overview tab: Select internet mode
+#### Select internet mode
+
+1.13 and later: after starting, choose a mode on the **Mode** card of the **Dashboard** page. 1.12 and earlier: use the Overview tab.
 
 Reminder: The first time you use it, all three modes may not be selected. It's recommended to click on `Rule`.
 
@@ -91,13 +102,15 @@ Reminder: The first time you use it, all three modes may not be selected. It's r
 - `Direct`: direct connection — no traffic goes through the proxy
 - `Global`: global proxy — all traffic goes through the proxy
 
-#### Groups tab: Switch node servers
+#### Switch node servers
+
+1.13 and later: after starting, tap the folder icon with a number in the status bar at the bottom to open **Groups**. 1.12 and earlier: tap the Groups tab.
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2F4cQ0AKNudR808MoJ1zOt_2FScreenshot_2025-07-30-08-18-21-604_io_nekohasekai_sfa_1.jpg" alt="Node selection 1" width="300"> <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2F8rR5ZcKgpR3OQPVHoAPx_2FScreenshot_2025-07-30-08-18-27-812_io_nekohasekai_sfa_2.jpg" alt="Node selection 2" width="300">
 
 The default is auto-select. Here auto-select is on the `🇸🇬 Direct｜Singapore Four` server. Click `Auto Select` to manually select other servers.
 
-On this Tab, you can manually choose the node server you want to use.
+On this page, you can manually choose the node server you want to use.
 
 After connecting, open www.google.com or another overseas site — if it loads, the setup works.
 

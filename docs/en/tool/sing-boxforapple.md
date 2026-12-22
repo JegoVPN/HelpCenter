@@ -10,7 +10,7 @@ recommendation: recommended
 securityStatus: needs-review
 supportedVersions: []
 replacements: []
-officialSources: [https://github.com/SagerNet/sing-box, https://apps.apple.com/app/sing-box-vt/id6673731168]
+officialSources: [https://github.com/SagerNet/sing-box, https://apps.apple.com/app/sing-box-mt/id6785326793]
 translationKey: tool-sing-boxforapple
 contentType: tool-guide
 product: subscription-service
@@ -24,30 +24,36 @@ lastVerified: 2026-07-10
 platforms: [macos, ios, ipados, tvos]
 tools: [sing-boxforapple]
 appliesTo: []
-sources: [https://github.com/SagerNet/sing-box, https://apps.apple.com/app/sing-box-vt/id6673731168]
+sources: [https://github.com/SagerNet/sing-box, https://apps.apple.com/app/sing-box-mt/id6785326793]
 title: sing-box for Apple platforms - Tools & Software
-description: sing-box for Apple platforms is listed as sing-box VT in the App Store; verify current protocols, price, and platforms from official sources.
+description: Install and use sing-box on Apple devices. Get sing-box MT for iPhone, iPad, and Apple TV, or install the Mac app with Homebrew or from GitHub.
 ---
 
 # sing-box for Apple platforms
 
-sing-box for Apple platforms is listed as sing-box VT in the App Store and is the Apple-platform client from the sing-box project. Verify current protocols, price, and availability on the official project and store pages.
+sing-box for Apple platforms is the Apple-platform client from the sing-box project. The iOS, iPadOS, and tvOS app is listed as sing-box MT in the App Store. Verify current protocols, price, and availability on the official project and store pages.
 
 ## <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FX6LBfzRlMdWyQVvPC9eg_2Fimage_1.png" width="26" height="26" alt="sing-box icon"> Get sing-box for Apple platforms
 
-### Apple Family Series
+### iPhone, iPad, and Apple TV
 
-macOS, iOS, iPadOS, and tvOS builds can be installed from the App Store when Apple and the developer make them available for your legitimate account region.
+Install **sing-box MT** from the App Store. It requires iOS / iPadOS 15 or tvOS 17 and later. It isn't available in the mainland China App Store, so you need an Apple Account from another region.
 
-* [App Store](https://apps.apple.com/app/sing-box-vt/id6673731168)
+* [App Store: sing-box MT](https://apps.apple.com/app/sing-box-mt/id6785326793)
+
+::: warning If you already have sing-box VT
+sing-box VT has been removed from the App Store and no longer gets updates. Install the new sing-box MT app, then add your subscription again with the steps below.
+:::
 
 ::: info Account safety
 Use only an Apple Account you legitimately own. Do not buy or share accounts or falsify region, phone, or billing details. If the app is unavailable, choose a supported tool offered in your current region.
 :::
 
-macOS can also be installed through Github and command line
+### Mac
 
-* [GitHub Releases](https://github.com/SagerNet/sing-box/releases)
+The Mac app is no longer offered on the App Store. Install it in either of these ways; it requires macOS 13 or later.
+
+* [GitHub Releases](https://github.com/SagerNet/sing-box/releases): download the `.pkg` installer whose name starts with `SFM-`
 * Command line: `brew install sfm`
 
 Additional explanation:
@@ -72,7 +78,13 @@ You can also get the subscription URL on your phone: open <https://jego.us> in t
 
 ### Add Subscription
 
-Open the sing-box client, go to `Profiles -> New Profile`
+The sing-box interface changed in version 1.13. Check whether the left sidebar has a `Profiles` item, then follow the matching steps.
+
+**No Profiles item (1.13 and later):** open the client and stay on the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Dashboard</span> page. On the **Profile** card, click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">＋</span> in the top-right corner, then select <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Create Manually</span>.
+
+**With a Profiles item (1.12 and earlier):** open the client, go to `Profiles`, then click `New Profile`.
+
+The form is the same in both versions. The screenshots show the earlier interface:
 
 1. Fill in `Jego` in Name
 2. Select `Remote` for Type
@@ -83,11 +95,13 @@ Open the sing-box client, go to `Profiles -> New Profile`
 
 ### Enable sing-box
 
-Click Dashboard, make sure Profile selects the Jego just created, then click the `start button` in the red circle.
+Click Dashboard, make sure Profile selects the Jego just created, then click the `start button` in the red circle (in newer versions it is in the toolbar at the top of the window). If the page shows <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Install System Extension</span>, click it first and allow the extension when macOS asks.
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FFn3jEa3uWX1o2927aGHo_2Fimage_2.png" alt="macOS enable sing-box">
 
-#### Overview - Select internet mode
+#### Select internet mode {#macos-mode}
+
+1.13 and later: after starting, choose a mode on the **Mode** card of the **Dashboard** page. 1.12 and earlier: use Overview.
 
 Reminder: The first time you use it, all three modes may not be selected. It's recommended to click on `Rule`.
 
@@ -97,17 +111,25 @@ Reminder: The first time you use it, all three modes may not be selected. It's r
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FOHCHUCUIQ4chAL7HNnPm_2Fimage_3.png" alt="macOS internet mode">
 
-#### Groups - Switch node servers
+#### Switch node servers {#macos-groups}
+
+After starting, click **Groups** in the left sidebar.
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2F1pikxhPrKq6ac7M6ltdW_2Fimage_1.png" alt="macOS node selection">
 
-On this Tab, you can manually choose the node server you want to use.
+On this page, you can manually choose the node server you want to use.
 
 ## sing-box for iOS / SFI Usage Tutorial
 
 ### Add Subscription
 
-Open the sing-box client, go to `Profiles -> New Profile`
+The sing-box interface changed in version 1.13. Check whether the bottom bar has a `Profiles` item, then follow the matching steps.
+
+**No Profiles item (1.13 and later):** open the client and stay on the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Dashboard</span> page. On the **Profile** card, click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">＋</span> in the top-right corner, then select <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Create Manually</span>.
+
+**With a Profiles item (1.12 and earlier):** open the client, go to `Profiles`, then click `New Profile`.
+
+The form is the same in both versions. The screenshots show the earlier interface:
 
 1. Fill in `Jego` in Name
 2. Select `Remote` for Type
@@ -118,13 +140,16 @@ Open the sing-box client, go to `Profiles -> New Profile`
 
 ### Enable sing-box
 
-Click `Dashboard`, make sure Profile selects the Jego just created, then click the `Enabled` switch.
+Click `Dashboard`, make sure Profile selects the Jego just created, then start it: in 1.13 and later, tap the `▶` button at the bottom (on iPad it may be in the top-left corner); in 1.12 and earlier, turn on the `Enabled` switch. The first time, allow the VPN configuration when iOS asks.
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FxZVgmsq4OQLsT2eLghMZ_2F20250714-162650_1.png" alt="iOS enable sing-box 1" width="300">
 
 The usage logic is similar to macOS above, using the same UI framework.
 
-#### Overview tab - Select internet mode
+#### Select internet mode {#ios-mode}
+
+1.13 and later: after starting, choose a mode on the **Mode** card of the **Dashboard** page. 1.12 and earlier: use the Overview tab.
+
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fu0p5d9m5Kv1ZFfm2hvm8_2F20250715-064637_2.png" alt="iOS enable sing-box 2" width="300">
 Reminder: The first time you use it, all three modes may not be selected. It's recommended to click on `Rule`.
 
@@ -132,10 +157,13 @@ Reminder: The first time you use it, all three modes may not be selected. It's r
 - `Direct`: direct connection — no traffic goes through the proxy
 - `Global`: global proxy — all traffic goes through the proxy
 
-#### Groups tab - Switch node servers
+#### Switch node servers {#ios-groups}
+
+1.13 and later: after starting, tap the **Groups** icon in the status bar at the bottom, next to the connections icon; on iPad it may be in the sidebar. 1.12 and earlier: tap the Groups tab.
+
 <img src="/images/singbox-ios-groups.png" alt="sing-box groups" width="300">
 
-On this Tab, you can manually choose the node server you want to use.
+On this page, you can manually choose the node server you want to use.
 
 After connecting, open www.google.com or another overseas site — if it loads, the setup works.
 

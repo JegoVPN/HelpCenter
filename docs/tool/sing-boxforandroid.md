@@ -64,7 +64,16 @@ sing-box for Android 简称 SFA，SFA是sing-box官方推出的图形界面客�
 
 ### 添加订阅
 
-打开sing-box客户端，进入`Profiles -> New Profile -> Create Manually`
+sing-box 从 1.13 起改了界面，请先看底部有没有`Profiles`（配置）这个标签，再选择对应的步骤。
+
+**没有这个标签（1.13 及以上）：**
+
+1. 打开sing-box客户端，停留在<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">仪表</span>（Dashboard）页，找到**配置**（Profiles）卡片，点击右上角的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">＋</span>。
+2. 选择<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">手动创建</span>（Create Manually）。
+3. **名称**（Name）填`Jego`，**类型**（Type）选`远程`（Remote），**URL** 粘贴从无忧行复制的订阅地址。
+4. 其他不动，点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">创建</span>（Create）。
+
+**有这个标签（1.12 及更早）：** 进入`Profiles -> New Profile -> Create Manually`，然后按图填写。下面的截图都是这个旧版界面。
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FRsirhK17unPD2bwSZu8I_2FScreenshot_2025-07-30-08-16-51-152_io_nekohasekai_sfa_1.jpg" alt="创建配置1" width="300"> <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FdSI01lsngpzA8cjod7zZ_2FScreenshot_2025-07-30-08-17-06-236_io_nekohasekai_sfa_2.jpg" alt="创建配置2" width="300">
 
@@ -77,20 +86,24 @@ sing-box for Android 简称 SFA，SFA是sing-box官方推出的图形界面客�
 
 ### 开启sing-box
 
-点击`Dashboard`，确保Profile选中刚才创建的Jego，然后点击右下角的 `▶` 按钮开启sing-box。
+点击`Dashboard`（仪表），确保配置选中刚才创建的Jego，然后点击右下角的 `▶` 按钮开启sing-box。
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FBQfwN7xlCao01P3bCfBM_2FScreenshot_20250728_173617_com_android_vpndialogs_1.jpg" alt="VPN权限" width="300"> <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2Fq5glu31ZimAgjcxXLi5E_2FScreenshot_20250728_173755_io_nekohasekai_sfa_2.jpg" alt="sing-box运行" width="300">
 
 第一次启动还会提示要VPN权限，点确定即可。
 
-#### Overview 标签 - 选择上网模式
+#### 选择上网模式
+1.13 及以上：启动后，在**仪表**页的**模式**（Mode）卡片里选择。1.12 及更早：在 Overview 标签里选择。
+
 提醒：第一次使用可能三个模式都没选中，建议点一下`Rule`。
 
 - `Rule`：智能分流模式，按规则自动选择直连或代理
 - `Direct`：直连模式，所有流量都不走代理
 - `Global`：全局代理模式，所有流量都走代理
 
-#### Groups 标签：更换节点服务器
+#### 更换节点服务器
+1.13 及以上：启动后，点击底部状态栏里带数字的文件夹图标，打开**组**（Groups）页面。1.12 及更早：点击 Groups 标签。
+
 在这个页面里可以手动选择自己想使用的节点服务器。
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2F4cQ0AKNudR808MoJ1zOt_2FScreenshot_2025-07-30-08-18-21-604_io_nekohasekai_sfa_1.jpg" alt="节点选择1" width="300"> <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2F8rR5ZcKgpR3OQPVHoAPx_2FScreenshot_2025-07-30-08-18-27-812_io_nekohasekai_sfa_2.jpg" alt="节点选择2" width="300">

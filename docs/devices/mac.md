@@ -37,7 +37,7 @@ FlClash是一款基于Mihomo（原ClashMeta）的多平台代理客户端，简�
 
 <div class="client-guide-link"><img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FX6LBfzRlMdWyQVvPC9eg_2Fimage_1.png" width="26" height="26" alt="sing-box图标"><a href="/subscription/clients/sing-boxforapple">sing-box for Apple platforms</a></div>
 
-sing-box for Apple platforms / sing-box VT 是 Apple 平台客户端；当前协议、价格、维护和商店可用性以官方来源与工具页状态为准。
+sing-box 的 macOS 客户端，通过 Homebrew 或 GitHub Releases 安装，不再通过 App Store 提供。
 
 <div class="client-guide-link"><img src="/images/image_surge_3.png" width="26" height="26" alt="Surge图标"><a href="/subscription/clients/surge">Surge</a></div>
 

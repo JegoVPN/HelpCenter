@@ -37,7 +37,7 @@ FlClash is a multi-platform proxy client based on Mihomo (formerly ClashMeta), s
 
 <div class="client-guide-link"><img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FX6LBfzRlMdWyQVvPC9eg_2Fimage_1.png" width="26" height="26" alt="sing-box icon"><a href="/en/subscription/clients/sing-boxforapple">sing-box for Apple platforms</a></div>
 
-sing-box for Apple platforms / sing-box VT is an Apple-platform client; verify current protocols, price, maintenance, and store availability from official sources and the tool status.
+The macOS client for sing-box. Install it with Homebrew or from GitHub Releases; it is no longer offered on the App Store.
 
 <div class="client-guide-link"><img src="/images/image_surge_3.png" width="26" height="26" alt="Surge icon"><a href="/en/subscription/clients/surge">Surge</a></div>
 

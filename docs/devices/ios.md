@@ -47,7 +47,7 @@ Shadowrocket 是一个功能齐全的 iOS/iPadOS 代理工具客户端，支持�
 
 <div class="client-guide-link"><img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FX6LBfzRlMdWyQVvPC9eg_2Fimage_1.png" width="26" height="26" alt="sing-box图标"><a href="/subscription/clients/sing-boxforapple">sing-box for Apple platforms</a></div>
 
-sing-box for Apple platforms / sing-box VT 是 Apple 平台客户端；当前协议、价格、维护和商店可用性以官方来源与工具页状态为准。
+sing-box 的 iOS/iPadOS 客户端，在 App Store 中名为 sing-box MT，取代已经下架的 sing-box VT；中国大陆区 App Store 没有上架。
 
 <div class="client-guide-link"><img src="/images/image_surge_3.png" width="26" height="26" alt="Surge图标"><a href="/subscription/clients/surge">Surge</a></div>
 
