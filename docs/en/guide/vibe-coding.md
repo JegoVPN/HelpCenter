@@ -68,14 +68,15 @@ Configure the following on the proxy page (node selection):
 Node names and groups come from the current subscription configuration and can change. Compare bandwidth, stability, and third-party availability through actual results on the same network and at the same time.
 :::
 
-### 4. Tools Page: Block QUIC
+### 4. Added Rules Page: Block QUIC
 
 Claude and other AI apps prefer QUIC (UDP port 443). When the current node does not support UDP, this traffic bypasses the proxy and connects directly, so the destination site sees your real IP. After QUIC is blocked, apps switch to TCP and the traffic keeps going through the proxy.
 
-Go to <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Tools</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Advanced configuration</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Added rules</span>, then follow the steps for your FlClash version:
+Check your FlClash version under <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Tools</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">About</span>, then follow the steps for that version:
 
-* **0.9.0 and later**: Click the lightning icon <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Quick actions</span> in the upper right corner, select <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Block QUIC</span>, then click ✓ in the upper right corner to confirm.
-* **Earlier versions**: Click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Add</span>, set **Rule name** to `AND`, enter `((NETWORK,UDP),(DST-PORT,443))` in **Content**, set **Rule target** to `REJECT`, then click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Confirm</span>.
+* **0.9.7 and later**: Open the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Profiles</span> page, click the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Profile resources</span> icon in the upper right corner (on a computer, hover over an icon to see its name), then open <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Added rules</span>. Click the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Quick actions</span> icon in the upper right corner, select <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Block QUIC</span>, then click ✓ in the upper right corner to confirm.
+* **0.9.0 to 0.9.6**: Go to <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Tools</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Advanced configuration</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Added rules</span>. Click the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Quick actions</span> icon in the upper right corner (a lightning bolt in 0.9.0, a card-style icon from 0.9.1), select <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Block QUIC</span>, then click ✓ in the upper right corner to confirm.
+* **Earlier versions**: Go to <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Tools</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Advanced configuration</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Added rules</span>. Click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Add</span>, set **Rule name** to `AND`, enter `((NETWORK,UDP),(DST-PORT,443))` in **Content**, set **Rule target** to `REJECT`, then click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Confirm</span>.
 
 A rule starting with `AND,((NETWORK,UDP),(DST-PORT,443))` then appears in the added rules list. It only blocks UDP port 443, so voice calls, games, and other UDP connections are unaffected. Added rules apply to every profile and stay in place after subscription updates.
 
@@ -113,13 +114,15 @@ If you need custom routing rules, you can add them to FlClash's added rules.
 
 For instance, if you need DeepSeek.com to connect directly (without proxy), follow these steps:
 
-1. Go to <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Tools</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Advanced configuration</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Added rules</span>
+1. Open the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Added rules</span> page:
+   * **0.9.7 and later**: <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Profiles</span> → the <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Profile resources</span> icon in the upper right corner → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Added rules</span>
+   * **0.9.6 and earlier**: <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Tools</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Advanced configuration</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Added rules</span>
 2. Click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Add</span>
-3. In the popup dialog, configure:
-   * **Rule name**: Click to select, e.g., `DOMAIN-SUFFIX` (domain suffix matching)
+3. Fill in the rule:
+   * **Proxy type** (**Rule name** in 0.9.0 and earlier): Click to select, e.g., `DOMAIN-SUFFIX` (domain suffix matching)
    * **Content**: Click to enter, e.g., `deepseek.com` (main domain or subdomain)
-   * **Rule target**: Click to select, e.g., `DIRECT` (direct connection)
-4. Click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Confirm</span>
+   * **Split strategy** (**Rule target** in 0.9.0 and earlier): Click to select, e.g., `DIRECT` (direct connection)
+4. Click ✓ in the upper right corner to save (in 0.9.0 and earlier, click <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Confirm</span>)
 
 After this setup, visits to DeepSeek.com will bypass the proxy and use your local network directly.
 :::

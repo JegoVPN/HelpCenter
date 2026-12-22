@@ -71,7 +71,7 @@ FlClash 是基于 Mihomo（原 Clash Meta）的开源客户端，官方提供 Wi
 
 </div>
 
-打开 FlClash，依次进入 **配置** > **新配置+** > **URL** 。
+打开 FlClash，进入 **配置** 页，点击 **添加配置**（+ 图标），选择 **链接**（0.8.99 及更早的版本叫 **URL**）。下图是旧版界面，新版的按钮位置和名称会有差别。
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FA1tnxVXgicb51EQ4sbmy_2Fimage_3.png" alt="新配置+"> <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FUCyxhXIZubhodcSGWnUg_2Fimage_1.png" alt="URL">
 
@@ -89,10 +89,11 @@ FlClash 是基于 Mihomo（原 Clash Meta）的开源客户端，官方提供 Wi
 
 浏览器和 Claude 等 AI 应用会优先用 QUIC（UDP 443 端口）连接。当前节点不支持 UDP 时，这部分流量会绕过代理直接连接，暴露真实 IP。添加一条屏蔽 QUIC 的附加规则，这些应用会改用 TCP 连接，继续经过代理。
 
-依次进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">进阶配置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>，然后按 FlClash 版本操作：
+先在<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">关于</span>里查看 FlClash 的版本号，再按对应的版本操作：
 
-* **0.9.0 及以上**：点击右上角的闪电图标<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">快捷操作</span>，勾选<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">屏蔽 QUIC</span>，再点击右上角的 ✓ 确认。
-* **更早的版本**：点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">添加</span>，**规则名称**选 `AND`，**内容**填 `((NETWORK,UDP),(DST-PORT,443))`，**规则目标**选 `REJECT`，点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">确定</span>。
+* **0.9.7 及以上**：进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">配置</span>页，点击右上角的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">配置资源</span>图标（电脑上把鼠标停在图标上会显示名称），再进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>。点击右上角的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">快捷操作</span>图标，勾选<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">屏蔽 QUIC</span>，再点击右上角的 ✓ 确认。
+* **0.9.0 到 0.9.6**：依次进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">进阶配置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>。点击右上角的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">快捷操作</span>图标（0.9.0 是闪电图标，0.9.1 起换成了卡片样式的图标），勾选<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">屏蔽 QUIC</span>，再点击右上角的 ✓ 确认。
+* **更早的版本**：依次进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">进阶配置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>。点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">添加</span>，**规则名称**选 `AND`，**内容**填 `((NETWORK,UDP),(DST-PORT,443))`，**规则目标**选 `REJECT`，点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">确定</span>。
 
 这条规则只拦截 UDP 443 端口，语音通话、游戏等其他 UDP 连接不受影响。附加规则对所有订阅配置生效，更新订阅后不用重新设置。
 
@@ -100,13 +101,15 @@ FlClash 是基于 Mihomo（原 Clash Meta）的开源客户端，官方提供 Wi
 
 如果需要自定义某些域名的代理行为，可以在同一页面添加规则：
 
-1. 依次进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">进阶配置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>
+1. 进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>页：
+   * **0.9.7 及以上**：<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">配置</span> → 右上角的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">配置资源</span>图标 → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>
+   * **0.9.6 及以下**：<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">进阶配置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>
 2. 点击 <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">添加</span>
-3. 在弹出的对话框中配置：
-   * **规则名称**：点击后选择，如 `DOMAIN-SUFFIX`（域名后缀匹配）
+3. 填写规则：
+   * **代理类型**（0.9.0 及以下叫**规则名称**）：点击后选择，如 `DOMAIN-SUFFIX`（域名后缀匹配）
    * **内容**：点击后填写，如 `example.com`（主域名或者二级三级域名）
-   * **规则目标**：点击后选择，如 `DIRECT`（直连）、`REJECT`（拒绝）、`MATCH`（匹配）
-4. 点击 <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">确定</span>
+   * **分流策略**（0.9.0 及以下叫**规则目标**）：点击后选择，如 `DIRECT`（直连）、`REJECT`（拒绝）
+4. 点击右上角的 ✓ 保存（0.9.0 及以下点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">确定</span>）
 
 ::: tip 使用场景
 附加规则适用于需要特定域名走指定节点的场景，如 AI 开发工具、特定网站加速等。详见 [Vibe Coding 配置指南](/guide/vibe-coding)。

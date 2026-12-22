@@ -68,14 +68,15 @@ description: 以 FlClash 为例，为 Claude Code、Cursor 等 AI 编程工具�
 节点名称和分组来自当前订阅配置，可能更新。带宽、稳定性和第三方可用情况以相同网络与时间下的实际测试为准。
 :::
 
-### 4. 工具页面：屏蔽 QUIC
+### 4. 附加规则页面：屏蔽 QUIC
 
 Claude 等 AI 应用会优先用 QUIC（UDP 443 端口）连接。当前节点不支持 UDP 时，这部分流量会绕过代理直接连接，对方网站会看到你的真实 IP。屏蔽 QUIC 后，应用会改用 TCP 连接，流量继续经过代理。
 
-依次进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">进阶配置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>，然后按 FlClash 版本操作：
+先在<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">关于</span>里查看 FlClash 的版本号，再按对应的版本操作：
 
-* **0.9.0 及以上**：点击右上角的闪电图标<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">快捷操作</span>，勾选<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">屏蔽 QUIC</span>，再点击右上角的 ✓ 确认。
-* **更早的版本**：点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">添加</span>，**规则名称**选 `AND`，**内容**填 `((NETWORK,UDP),(DST-PORT,443))`，**规则目标**选 `REJECT`，点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">确定</span>。
+* **0.9.7 及以上**：进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">配置</span>页，点击右上角的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">配置资源</span>图标（电脑上把鼠标停在图标上会显示名称），再进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>。点击右上角的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">快捷操作</span>图标，勾选<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">屏蔽 QUIC</span>，再点击右上角的 ✓ 确认。
+* **0.9.0 到 0.9.6**：依次进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">进阶配置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>。点击右上角的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">快捷操作</span>图标（0.9.0 是闪电图标，0.9.1 起换成了卡片样式的图标），勾选<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">屏蔽 QUIC</span>，再点击右上角的 ✓ 确认。
+* **更早的版本**：依次进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">进阶配置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>。点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">添加</span>，**规则名称**选 `AND`，**内容**填 `((NETWORK,UDP),(DST-PORT,443))`，**规则目标**选 `REJECT`，点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">确定</span>。
 
 添加后，附加规则列表里会出现一条以 `AND,((NETWORK,UDP),(DST-PORT,443))` 开头的规则。这条规则只拦截 UDP 443 端口，语音通话、游戏等其他 UDP 连接不受影响。附加规则对所有订阅配置生效，更新订阅后不用重新设置。
 
@@ -113,13 +114,15 @@ Claude 等 AI 应用会优先用 QUIC（UDP 443 端口）连接。当前节点�
 
 假设你需要让 DeepSeek.com 直连（不走代理），可按以下步骤操作：
 
-1. 依次进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">进阶配置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>
+1. 进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>页：
+   * **0.9.7 及以上**：<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">配置</span> → 右上角的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">配置资源</span>图标 → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>
+   * **0.9.6 及以下**：<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">工具</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">进阶配置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">附加规则</span>
 2. 点击 <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">添加</span>
-3. 在弹出的对话框中配置：
-   * **规则名称**：点击后选择，如 `DOMAIN-SUFFIX`（域名后缀匹配）
+3. 填写规则：
+   * **代理类型**（0.9.0 及以下叫**规则名称**）：点击后选择，如 `DOMAIN-SUFFIX`（域名后缀匹配）
    * **内容**：点击后填写，如 `deepseek.com`（主域名或者二级三级域名）
-   * **规则目标**：点击后选择，如 `DIRECT`（直连）
-4. 点击 <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">确定</span>
+   * **分流策略**（0.9.0 及以下叫**规则目标**）：点击后选择，如 `DIRECT`（直连）
+4. 点击右上角的 ✓ 保存（0.9.0 及以下点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">确定</span>）
 
 这样设置后，访问 DeepSeek.com 将不经过代理，直接使用本地网络访问。
 :::
