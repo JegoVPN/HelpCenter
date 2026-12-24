@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { homedir, tmpdir, userInfo } from 'node:os'
 import path from 'node:path'
 import {
+  APPROVED_ASSET_DELETIONS,
   APPROVED_CONTENT_RESTRUCTURES,
   APPROVED_MEDIA_RETIREMENTS,
   BASELINE_COMMIT,
@@ -160,11 +161,17 @@ if (baseline) {
     }
   }
 
+  for (const media of APPROVED_ASSET_DELETIONS) {
+    if (existsSync(path.join(root, 'docs/public', media.replace(/^\//, '')))) fail(`已批准删除的图片不得恢复：${media}`)
+  }
+
   for (const asset of baseline.publicAssets || []) {
+    if (APPROVED_ASSET_DELETIONS.includes(asset.replace(/^docs\/public/, ''))) continue
     if (!existsSync(path.join(root, asset))) fail(`基线公开资产缺失：${asset}`)
   }
 
   for (const media of baseline.referencedMedia || []) {
+    if (APPROVED_ASSET_DELETIONS.includes(media)) continue
     if (!existsSync(path.join(root, 'docs/public', media.replace(/^\//, '')))) {
       fail(`基线媒体路径失效：${media}`)
     }

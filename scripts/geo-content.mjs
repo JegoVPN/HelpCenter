@@ -24,6 +24,13 @@ export const TOOL_SLUGS = [
   'v2rayng'
 ]
 
+// 所有者 2026-12-25 批准删除：无页面引用，且图中露出旧订阅域名。不得恢复。
+export const APPROVED_ASSET_DELETIONS = [
+  '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FDyLv7ygtf5WM9W3yG7zs_2Fimage_1.png',
+  '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FvcuzdBLdVvZgq9XT0TZy_2Fimage_1.png',
+  '/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FZi4WzVyeec9wgY50xRLc_2Fimage_2.png'
+]
+
 export const APPROVED_MEDIA_RETIREMENTS = {
   'docs/devices/us-apple-id.md': [
     '/images/apple-id-us/apple-id-us-01.png',
