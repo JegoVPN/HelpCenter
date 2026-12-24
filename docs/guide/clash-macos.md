@@ -32,20 +32,20 @@ description: 在 Mac 上安装 Clash，粘贴无忧行订阅地址添加配置�
 
 ## 添加配置并启动
 
-本页按 Clash 1.0.22 编写。
+本页按 Clash 1.0.22 编写。图里红圈标出的就是要点的地方；有 1、2 编号时，按顺序点。
 
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/macos/01-profiles-empty.webp" alt="Mac 上还没有配置时的 Clash 配置页，顶部是添加配置卡片" loading="lazy">
-    <figcaption>1. 点左侧栏的「配置」，在「添加配置」里点输入框右边的粘贴按钮，Clash 会自动下载并添加。</figcaption>
+    <img src="/images/clash-apple/macos/01-profiles-empty.webp" alt="Mac 上还没有配置时的 Clash 配置页，红圈依次标出左侧栏的配置和输入框右边的粘贴按钮" loading="lazy">
+    <figcaption>1. 先点左侧栏的「配置」，再点输入框右边的粘贴按钮。刚才复制的地址会填进去，Clash 会自动下载并添加。图中地址的后半段已打码。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/macos/02-profiles.webp" alt="Mac 上的 Clash 配置页，无忧行 JegoVPN.com 左边的圆圈已勾选" loading="lazy">
+    <img src="/images/clash-apple/macos/02-profiles.webp" alt="Mac 上的 Clash 配置页，红圈标出无忧行这一行左边的圆圈" loading="lazy">
     <figcaption>2. 确认无忧行这一行左边的圆圈已勾选；没有勾选就点一下圆圈。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/macos/03-home-ready.webp" alt="Mac 上的 Clash 首页，顶部显示无忧行 JegoVPN.com，右上角是蓝色启动按钮" loading="lazy">
-    <figcaption>3. 回到首页，出站模式保持「规则」，点右上角的「启动」。</figcaption>
+    <img src="/images/clash-apple/macos/03-home-ready.webp" alt="Mac 上的 Clash 首页，红圈依次标出左侧栏的首页和右上角的启动按钮" loading="lazy">
+    <figcaption>3. 点左侧栏的「首页」，出站模式保持「规则」，再点右上角的「启动」。</figcaption>
   </figure>
   <figure>
     <img src="/images/clash-apple/macos/04-home-running.webp" alt="Mac 上已启动的 Clash 首页，右上角按钮显示为绿色停止" loading="lazy">
@@ -61,8 +61,8 @@ description: 在 Mac 上安装 Clash，粘贴无忧行订阅地址添加配置�
 
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/macos/05-proxies.webp" alt="Mac 上的代理页面，展开的策略组中正在使用的节点以蓝色高亮" loading="lazy">
-    <figcaption>点左侧栏的「代理」，展开策略组，再点一个节点。蓝色高亮的是正在使用的节点。</figcaption>
+    <img src="/images/clash-apple/macos/05-proxies.webp" alt="Mac 上的代理页面，红圈依次标出左侧栏的代理和一个节点" loading="lazy">
+    <figcaption>先点左侧栏的「代理」，展开策略组，再点一个节点。蓝色高亮的是正在使用的节点。</figcaption>
   </figure>
 </div>
 
@@ -76,8 +76,16 @@ Claude、ChatGPT 等 AI 应用和浏览器会优先用 QUIC（UDP 443 端口）�
 
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/macos/06-udp-fallback.webp" alt="Mac 上的 UDP 兜底窗口，已勾选拒绝 QUIC" loading="lazy">
-    <figcaption>点左侧栏的「更多」，进入「客户端设置」，点「UDP 兜底」，再选「拒绝 QUIC」。</figcaption>
+    <img src="/images/clash-apple/macos/07-more.webp" alt="Mac 上的 Clash 更多页面，红圈依次标出左侧栏的更多和客户端设置" loading="lazy">
+    <figcaption>1. 先点左侧栏的「更多」，再点「客户端设置」。</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/macos/08-client-settings.webp" alt="Mac 上的客户端设置页面，红圈标出 UDP 兜底" loading="lazy">
+    <figcaption>2. 点「UDP 兜底」。</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/macos/06-udp-fallback.webp" alt="Mac 上的 UDP 兜底窗口，红圈标出已勾选的拒绝 QUIC" loading="lazy">
+    <figcaption>3. 点「拒绝 QUIC」，前面出现 ✓ 就设置好了，再点右上角的 ✕ 关闭窗口。</figcaption>
   </figure>
 </div>
 
@@ -87,7 +95,14 @@ Claude、ChatGPT 等 AI 应用和浏览器会优先用 QUIC（UDP 443 端口）�
 
 ## 更新配置链接
 
-在 **配置** 页点无忧行这一行右边的「⋯」，选 **更新**。点右上角的 ⟳ 可以一次更新全部配置。
+<div class="clash-step-grid clash-step-grid--wide">
+  <figure>
+    <img src="/images/clash-apple/macos/09-profile-more.webp" alt="Mac 上的 Clash 配置页，红圈依次标出左侧栏的配置和无忧行这一行右边的更多按钮" loading="lazy">
+    <figcaption>先点左侧栏的「配置」，再点无忧行这一行右边的「⋯」，在菜单里选「更新」。</figcaption>
+  </figure>
+</div>
+
+点右上角的 ⟳ 可以一次更新全部配置。
 
 更新后仍然没有节点，请从无忧行控制面板重新复制订阅地址再添加；通用地址不行时，改用 **Mihomo** 那一行的地址。
 

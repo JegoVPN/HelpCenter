@@ -32,17 +32,19 @@ The currently recommended Apple TV client is the native [Clash tvOS app](https:/
 
 ## Add a profile and start
 
+The red circles show what to select. When there are numbers, select in that order.
+
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/tvos/01-welcome-en.webp" alt="The Clash welcome page on Apple TV with Restore from iCloud and Add a profile" loading="lazy">
+    <img src="/images/clash-apple/tvos/01-welcome-en.webp" alt="The Clash welcome page on Apple TV with Add a profile circled in red" loading="lazy">
     <figcaption>1. Select Add a profile on the first launch.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/tvos/02-add-profile-en.webp" alt="The Add profile page on Apple TV with the profile URL and name filled in" loading="lazy">
-    <figcaption>2. Enter the subscription URL under Profile URL, keep Default Rules, then select Add profile at the bottom. The name is optional.</figcaption>
+    <img src="/images/clash-apple/tvos/02-add-profile-en.webp" alt="The add profile page on Apple TV with the profile URL and the add button circled in order" loading="lazy">
+    <figcaption>2. Enter the subscription URL under Profile URL, keep Default Rules, then select Add profile at the bottom. The name is optional. The rest of the URL is blurred in this picture.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/tvos/03-home-ready-en.webp" alt="Clash Home on Apple TV with 无忧行 JegoVPN.com in use and the outbound mode set to Rule" loading="lazy">
+    <img src="/images/clash-apple/tvos/03-home-ready-en.webp" alt="Clash Home on Apple TV with the START button circled in red" loading="lazy">
     <figcaption>3. Back on Home, check that the Jego profile is in use and the outbound mode is Rule, then select START.</figcaption>
   </figure>
   <figure>
@@ -67,7 +69,7 @@ If Clash on your iPhone, iPad, or Mac already has the Jego profile, you can sync
 
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/tvos/05-nodes-en.webp" alt="The Nodes page on Apple TV with policy groups on the left and nodes on the right" loading="lazy">
+    <img src="/images/clash-apple/tvos/05-nodes-en.webp" alt="The nodes page on Apple TV with a policy group and a node circled in order" loading="lazy">
     <figcaption>Select the current node on Home, or open Utilities → Nodes. Choose a policy group on the left, then a node on the right.</figcaption>
   </figure>
 </div>

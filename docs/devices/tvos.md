@@ -32,17 +32,19 @@ Apple TV 当前推荐使用 Apple 原生版 [Clash tvOS（官网）](https://cla
 
 ## 添加配置并启动
 
+图里红圈标出的就是要选的地方；有 1、2 编号时，按顺序选。
+
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/tvos/01-welcome.webp" alt="Apple TV 首次打开 Clash 时的欢迎页，有从 iCloud 恢复和添加配置两个按钮" loading="lazy">
+    <img src="/images/clash-apple/tvos/01-welcome.webp" alt="Apple TV 首次打开 Clash 时的欢迎页，红圈标出添加配置" loading="lazy">
     <figcaption>1. 首次打开后选「添加配置」。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/tvos/02-add-profile.webp" alt="Apple TV 添加配置页面，已填写配置地址和名称" loading="lazy">
-    <figcaption>2. 在「配置地址」里输入订阅地址，规则保持「默认规则」，再选最下面的「添加配置」。名称可以不填。</figcaption>
+    <img src="/images/clash-apple/tvos/02-add-profile.webp" alt="Apple TV 添加配置页面，红圈依次标出配置地址和最下面的添加配置" loading="lazy">
+    <figcaption>2. 先在「配置地址」里输入订阅地址，规则保持「默认规则」，再选最下面的「添加配置」。名称可以不填。图中地址的后半段已打码。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/tvos/03-home-ready.webp" alt="Apple TV 上的 Clash 首页，正在使用无忧行 JegoVPN.com，出站模式为规则" loading="lazy">
+    <img src="/images/clash-apple/tvos/03-home-ready.webp" alt="Apple TV 上的 Clash 首页，红圈标出启动按钮" loading="lazy">
     <figcaption>3. 回到首页，确认「正在使用」里是无忧行、出站模式是「规则」，然后选「启动」。</figcaption>
   </figure>
   <figure>
@@ -67,7 +69,7 @@ iPhone、iPad 或 Mac 上的 Clash 已经添加过无忧行，可以直接同步
 
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/tvos/05-nodes.webp" alt="Apple TV 上的节点页面，左侧是策略组，右侧是节点" loading="lazy">
+    <img src="/images/clash-apple/tvos/05-nodes.webp" alt="Apple TV 上的节点页面，红圈依次标出左侧的策略组和右侧的一个节点" loading="lazy">
     <figcaption>在首页选当前节点那一行，或进入「工具」→「节点」。先在左边选策略组，再在右边选节点。</figcaption>
   </figure>
 </div>

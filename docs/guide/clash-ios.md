@@ -34,13 +34,15 @@ description: 在 iPhone 和 iPad 上安装 Clash，粘贴无忧行订阅地址�
 
 ## iPhone：添加配置并启动
 
+图里红圈标出的就是要点的地方；有 1、2 编号时，按顺序点。
+
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/01-home-empty.webp" alt="iPhone 上刚安装好的 Clash 首页，显示还没有配置和添加配置输入框" loading="lazy">
-    <figcaption>1. 打开 Clash，首页显示「还没有配置」。点输入框右边的粘贴按钮，Clash 会自动下载并添加配置。</figcaption>
+    <img src="/images/clash-apple/iphone/01-home-empty.webp" alt="iPhone 上刚安装好的 Clash 首页，输入框里是 jegovpn.com 开头的订阅地址，红圈标出右边的粘贴按钮" loading="lazy">
+    <figcaption>1. 打开 Clash，首页显示「还没有配置」。点输入框右边的粘贴按钮，刚才复制的地址会填进去，Clash 会自动下载并添加配置。图中地址的后半段已打码。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/02-home-ready.webp" alt="iPhone 上的 Clash 首页，顶部显示无忧行 JegoVPN.com，右上角是蓝色启动按钮" loading="lazy">
+    <img src="/images/clash-apple/iphone/02-home-ready.webp" alt="iPhone 上的 Clash 首页，顶部显示无忧行 JegoVPN.com，红圈标出右上角的启动按钮" loading="lazy">
     <figcaption>2. 添加完成后会自动选中，首页顶部显示配置名。出站模式保持「规则」，点右上角的「启动」。</figcaption>
   </figure>
   <figure>
@@ -57,12 +59,16 @@ description: 在 iPhone 和 iPad 上安装 Clash，粘贴无忧行订阅地址�
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/04-add-menu.webp" alt="iPhone 上的 Clash 配置页，右上角加号菜单已展开，第一项是粘贴链接" loading="lazy">
-    <figcaption>1. 点底栏的「配置」，再点右上角的 ＋，选「粘贴链接」。</figcaption>
+    <img src="/images/clash-apple/iphone/10-profiles.webp" alt="iPhone 上的 Clash 配置页，红圈依次标出底栏的配置和右上角的加号" loading="lazy">
+    <figcaption>1. 先点底栏的「配置」，再点右上角的 ＋。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/05-paste-link.webp" alt="iPhone 上的粘贴链接页面，输入框右边是粘贴按钮" loading="lazy">
-    <figcaption>2. 点输入框右边的粘贴按钮。添加完成后页面会自动关闭。</figcaption>
+    <img src="/images/clash-apple/iphone/04-add-menu.webp" alt="iPhone 上展开的加号菜单，红圈标出粘贴链接" loading="lazy">
+    <figcaption>2. 在弹出的菜单里点「粘贴链接」。</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/iphone/05-paste-link.webp" alt="iPhone 上的粘贴链接页面，红圈标出输入框右边的粘贴按钮" loading="lazy">
+    <figcaption>3. 点输入框右边的粘贴按钮。添加完成后页面会自动关闭。</figcaption>
   </figure>
 </div>
 
@@ -74,20 +80,20 @@ description: 在 iPhone 和 iPad 上安装 Clash，粘贴无忧行订阅地址�
 
 <div class="clash-step-grid">
   <figure>
-    <img src="/images/clash-apple/ipad/01-home-empty.webp" alt="iPad 上刚安装好的 Clash 首页，左侧栏有首页、代理、规则、活动和配置" loading="lazy">
+    <img src="/images/clash-apple/ipad/01-home-empty.webp" alt="iPad 上刚安装好的 Clash 首页，红圈标出输入框右边的粘贴按钮" loading="lazy">
     <figcaption>1. 首页显示「还没有配置」时，点输入框右边的粘贴按钮。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/02-home-ready.webp" alt="iPad 上的 Clash 首页，顶部显示无忧行 JegoVPN.com 和蓝色启动按钮" loading="lazy">
+    <img src="/images/clash-apple/ipad/02-home-ready.webp" alt="iPad 上的 Clash 首页，顶部显示无忧行 JegoVPN.com，红圈标出启动按钮" loading="lazy">
     <figcaption>2. 确认顶部是刚添加的配置，出站模式保持「规则」，点「启动」。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/04-add-menu.webp" alt="iPad 上的配置页，右上角加号菜单已展开" loading="lazy">
-    <figcaption>3. 以后再添加，点左侧栏的「配置」，再点右上角的 ＋，选「粘贴链接」。</figcaption>
+    <img src="/images/clash-apple/ipad/04-add-menu.webp" alt="iPad 上的配置页，右上角加号菜单已展开，红圈标出配置和粘贴链接" loading="lazy">
+    <figcaption>3. 以后再添加，先点左侧栏的「配置」，再点右上角的 ＋，然后点「粘贴链接」。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/05-proxies.webp" alt="iPad 上从左侧栏进入代理后的策略组和节点列表" loading="lazy">
-    <figcaption>4. 选节点时点左侧栏的「代理」，再点策略组里的节点。</figcaption>
+    <img src="/images/clash-apple/ipad/05-proxies.webp" alt="iPad 上的代理页面，红圈依次标出左侧栏的代理和一个节点" loading="lazy">
+    <figcaption>4. 选节点时先点左侧栏的「代理」，再点策略组里的节点。</figcaption>
   </figure>
 </div>
 
@@ -97,12 +103,12 @@ description: 在 iPhone 和 iPad 上安装 Clash，粘贴无忧行订阅地址�
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/03-home-running.webp" alt="iPhone 上已启动的 Clash 首页与代理卡片" loading="lazy">
+    <img src="/images/clash-apple/iphone/11-home-proxies.webp" alt="iPhone 上已启动的 Clash 首页，红圈标出代理卡片" loading="lazy">
     <figcaption>1. 在首页点「代理」卡片。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/06-proxies.webp" alt="iPhone 上的代理页面，展开的策略组中正在使用的节点带蓝色勾选，右侧显示延迟" loading="lazy">
-    <figcaption>2. 点开策略组，再点节点。前面有 ✓ 的是正在使用的节点，右边的数字是延迟，红点表示测速失败。</figcaption>
+    <img src="/images/clash-apple/iphone/06-proxies.webp" alt="iPhone 上的代理页面，策略组已展开，红圈标出其中一个节点" loading="lazy">
+    <figcaption>2. 点开策略组，再点想用的节点。前面有 ✓ 的是正在使用的节点，右边的数字是延迟，红点表示测速失败。</figcaption>
   </figure>
 </div>
 
@@ -124,12 +130,16 @@ Claude、ChatGPT 等 AI 应用和浏览器会优先用 QUIC（UDP 443 端口）�
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/08-client-settings.webp" alt="iPhone 上的客户端设置页面，UDP 兜底显示为关闭" loading="lazy">
-    <figcaption>1. 点底栏的「更多」，进入「客户端设置」，再点「UDP 兜底」。iPad 从左侧栏的「更多」进入。</figcaption>
+    <img src="/images/clash-apple/iphone/12-more.webp" alt="iPhone 上的 Clash 更多页面，红圈依次标出底栏的更多和客户端设置" loading="lazy">
+    <figcaption>1. 先点底栏的「更多」，再往下滑，点「客户端设置」。iPad 从左侧栏的「更多」进入。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/09-udp-fallback.webp" alt="iPhone 上的 UDP 兜底页面，已勾选拒绝 QUIC" loading="lazy">
-    <figcaption>2. 点「拒绝 QUIC」，前面出现 ✓ 就设置好了。</figcaption>
+    <img src="/images/clash-apple/iphone/08-client-settings.webp" alt="iPhone 上的客户端设置页面，红圈标出 UDP 兜底" loading="lazy">
+    <figcaption>2. 点「UDP 兜底」。</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/iphone/09-udp-fallback.webp" alt="iPhone 上的 UDP 兜底页面，红圈标出已勾选的拒绝 QUIC" loading="lazy">
+    <figcaption>3. 点「拒绝 QUIC」，前面出现 ✓ 就设置好了。</figcaption>
   </figure>
 </div>
 
@@ -143,8 +153,8 @@ Claude、ChatGPT 等 AI 应用和浏览器会优先用 QUIC（UDP 443 端口）�
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/07-row-menu.webp" alt="iPhone 上长按配置后弹出的菜单，有更新和复制链接" loading="lazy">
-    <figcaption>点底栏的「配置」，长按无忧行这一行，选「更新」。想一次更新所有配置，点列表下面的「全部更新」。</figcaption>
+    <img src="/images/clash-apple/iphone/07-row-menu.webp" alt="iPhone 上长按配置后弹出的菜单，红圈依次标出无忧行这一行和更新" loading="lazy">
+    <figcaption>点底栏的「配置」，按住无忧行这一行不放，等菜单弹出后点「更新」。想一次更新所有配置，点列表下面的「全部更新」。</figcaption>
   </figure>
 </div>
 
@@ -157,6 +167,8 @@ Claude、ChatGPT 等 AI 应用和浏览器会优先用 QUIC（UDP 443 端口）�
 ## 1.0.21 及更早版本 {#older-versions}
 
 iPhone 底栏没有「配置」，就说明是 1.0.21 或更早的版本。点首页左上角的配置名，进去就能添加配置；添加后同样回到首页点 **启动**。
+
+「拒绝 QUIC」在 1.0.21 里也有：**更多** › **应用设置** › **客户端设置** › **UDP 兜底**。
 
 在 App Store 更新到 1.0.22 后，按本页上面的步骤操作即可。
 

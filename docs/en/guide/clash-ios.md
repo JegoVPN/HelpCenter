@@ -34,14 +34,16 @@ This page follows Clash 1.0.22. If the App Store does not offer 1.0.22 yet, see 
 
 ## iPhone: add a profile and start
 
+The red circles show where to tap. When there are numbers, tap in that order.
+
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/01-home-empty-en.webp" alt="Clash Home on a fresh iPhone install, showing No Profile Yet and the Add Profile field" loading="lazy">
-    <figcaption>1. Open Clash. Home shows No Profile Yet. Tap the paste button beside the field, and Clash downloads and adds the profile.</figcaption>
+    <img src="/images/clash-apple/iphone/01-home-empty-en.webp" alt="Clash Home on a new iPhone install with a jegovpn.com subscription URL in the box and the paste button circled in red" loading="lazy">
+    <figcaption>1. Open Clash. Home shows No Profile Yet. Tap the paste button to the right of the box: the URL you copied fills in, and Clash downloads and adds the profile. The rest of the URL is blurred in this picture.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/02-home-ready-en.webp" alt="Clash Home on iPhone with 无忧行 JegoVPN.com at the top and a blue START button" loading="lazy">
-    <figcaption>2. The new profile is selected for you and its name appears at the top. Keep Outbound Mode on Rule and tap START.</figcaption>
+    <img src="/images/clash-apple/iphone/02-home-ready-en.webp" alt="Clash Home on iPhone with the START button circled in red" loading="lazy">
+    <figcaption>2. The new profile is selected automatically and its name appears at the top of Home. Leave the outbound mode on Rule and tap START at the top right.</figcaption>
   </figure>
   <figure>
     <img src="/images/clash-apple/iphone/03-home-running-en.webp" alt="Clash running on iPhone with a green STOP button" loading="lazy">
@@ -57,12 +59,16 @@ If you type the URL by hand, tap **Done** on the keyboard to start adding it.
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/04-add-menu-en.webp" alt="The Profiles tab on iPhone with the plus menu open and Paste Link first" loading="lazy">
-    <figcaption>1. Tap Profiles at the bottom, tap + at the top right, then choose Paste Link.</figcaption>
+    <img src="/images/clash-apple/iphone/10-profiles-en.webp" alt="The Profiles page on iPhone with the Profiles tab and the plus button circled in order" loading="lazy">
+    <figcaption>1. Tap Profiles at the bottom, then tap ＋ at the top right.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/05-paste-link-en.webp" alt="The Paste Link page on iPhone with the paste button beside the field" loading="lazy">
-    <figcaption>2. Tap the paste button beside the field. The page closes once the profile is added.</figcaption>
+    <img src="/images/clash-apple/iphone/04-add-menu-en.webp" alt="The open plus menu on iPhone with Paste Link circled in red" loading="lazy">
+    <figcaption>2. Tap Paste Link in the menu.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/iphone/05-paste-link-en.webp" alt="The Paste Link page on iPhone with the paste button circled in red" loading="lazy">
+    <figcaption>3. Tap the paste button to the right of the box. The page closes by itself once the profile is added.</figcaption>
   </figure>
 </div>
 
@@ -74,20 +80,20 @@ The steps match iPhone, with Profiles and Proxies in the sidebar.
 
 <div class="clash-step-grid">
   <figure>
-    <img src="/images/clash-apple/ipad/01-home-empty-en.webp" alt="Clash Home on a fresh iPad install, with Home, Proxies, Rules, Activity, and Profiles in the sidebar" loading="lazy">
-    <figcaption>1. When Home shows No Profile Yet, tap the paste button beside the field.</figcaption>
+    <img src="/images/clash-apple/ipad/01-home-empty-en.webp" alt="Clash Home on a new iPad install with the paste button circled in red" loading="lazy">
+    <figcaption>1. When Home shows No Profile Yet, tap the paste button to the right of the box.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/02-home-ready-en.webp" alt="Clash Home on iPad with 无忧行 JegoVPN.com at the top and a blue START button" loading="lazy">
-    <figcaption>2. Check that the new profile is at the top, keep Outbound Mode on Rule, and tap START.</figcaption>
+    <img src="/images/clash-apple/ipad/02-home-ready-en.webp" alt="Clash Home on iPad with the START button circled in red" loading="lazy">
+    <figcaption>2. Check that the new profile is shown at the top, leave the outbound mode on Rule, and tap START.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/04-add-menu-en.webp" alt="The Profiles page on iPad with the plus menu open" loading="lazy">
-    <figcaption>3. To add another one later, open Profiles in the sidebar, tap + at the top right, then choose Paste Link.</figcaption>
+    <img src="/images/clash-apple/ipad/04-add-menu-en.webp" alt="The Profiles page on iPad with the plus menu open, Profiles and Paste Link circled in red" loading="lazy">
+    <figcaption>3. To add another profile later, tap Profiles in the sidebar, tap ＋ at the top right, then tap Paste Link.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/05-proxies-en.webp" alt="Policy groups and nodes on iPad after opening Proxies from the sidebar" loading="lazy">
-    <figcaption>4. To choose a node, open Proxies in the sidebar and tap a node in a group.</figcaption>
+    <img src="/images/clash-apple/ipad/05-proxies-en.webp" alt="The Proxies page on iPad with Proxies and a node circled in order" loading="lazy">
+    <figcaption>4. To choose a node, tap Proxies in the sidebar, then tap a node in a policy group.</figcaption>
   </figure>
 </div>
 
@@ -97,12 +103,12 @@ In Split View, or when the window is narrow, the interface switches to the same 
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/03-home-running-en.webp" alt="Connected Clash Home on iPhone with the Proxies card" loading="lazy">
+    <img src="/images/clash-apple/iphone/11-home-proxies-en.webp" alt="Clash Home on iPhone while connected, with the Proxies card circled in red" loading="lazy">
     <figcaption>1. Tap the Proxies card on Home.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/06-proxies-en.webp" alt="The Proxies page on iPhone with the node in use checked inside an expanded group and latency on the right" loading="lazy">
-    <figcaption>2. Open a group, then tap a node. The checkmark is the node in use, the number is its latency, and a red dot means the test failed.</figcaption>
+    <img src="/images/clash-apple/iphone/06-proxies-en.webp" alt="The Proxies page on iPhone with a policy group open and one node circled in red" loading="lazy">
+    <figcaption>2. Open a policy group and tap the node you want. The checkmark is the node in use, the number on the right is its latency, and a red dot means the test failed.</figcaption>
   </figure>
 </div>
 
@@ -124,12 +130,16 @@ Claude, ChatGPT, other AI apps, and browsers prefer QUIC (UDP port 443). When th
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/08-client-settings-en.webp" alt="Client Settings on iPhone with UDP Fallback set to Off" loading="lazy">
-    <figcaption>1. Tap More at the bottom, open Client Settings, then tap UDP Fallback. On iPad, More is in the sidebar.</figcaption>
+    <img src="/images/clash-apple/iphone/12-more-en.webp" alt="The More page on iPhone with the More tab and Client Settings circled in order" loading="lazy">
+    <figcaption>1. Tap More at the bottom, scroll down, and tap Client Settings. On iPad, More is in the sidebar.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/09-udp-fallback-en.webp" alt="The UDP Fallback page on iPhone with Reject QUIC checked" loading="lazy">
-    <figcaption>2. Tap Reject QUIC. A checkmark means it is on.</figcaption>
+    <img src="/images/clash-apple/iphone/08-client-settings-en.webp" alt="Client Settings on iPhone with UDP Fallback circled in red" loading="lazy">
+    <figcaption>2. Tap UDP Fallback.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/iphone/09-udp-fallback-en.webp" alt="The UDP Fallback page on iPhone with the checked Reject QUIC option circled in red" loading="lazy">
+    <figcaption>3. Tap Reject QUIC. A checkmark means it is on.</figcaption>
   </figure>
 </div>
 
@@ -143,8 +153,8 @@ When Jego changes its nodes, update once to get the latest ones.
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/07-row-menu-en.webp" alt="The menu shown after touching and holding a profile on iPhone, with Update and Copy Link" loading="lazy">
-    <figcaption>Tap Profiles at the bottom, touch and hold the Jego row, then choose Update. To update every profile at once, tap Update All below the list.</figcaption>
+    <img src="/images/clash-apple/iphone/07-row-menu-en.webp" alt="The menu shown after a long press on a profile on iPhone, with the profile and Update circled in order" loading="lazy">
+    <figcaption>Tap Profiles at the bottom, press and hold the Jego profile until a menu appears, then tap Update. To update every profile at once, tap Update All below the list.</figcaption>
   </figure>
 </div>
 
@@ -157,6 +167,8 @@ When Jego changes its nodes, update once to get the latest ones.
 ## 1.0.21 and earlier {#older-versions}
 
 If there is no Profiles tab at the bottom of the iPhone screen, you have 1.0.21 or earlier. Tap the profile name at the top left of Home to add a profile, then return to Home and tap **START**.
+
+Reject QUIC is in 1.0.21 too: **More** › **App Settings** › **Client Settings** › **UDP Fallback**.
 
 After updating to 1.0.22 in the App Store, follow the steps above.
 

@@ -32,20 +32,20 @@ Install the native Apple version from the [Clash macOS website](https://clash.md
 
 ## Add a profile and start
 
-This page follows Clash 1.0.22.
+This page follows Clash 1.0.22. The red circles show where to click. When there are numbers, click in that order.
 
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/macos/01-profiles-empty-en.webp" alt="The Clash Profiles page on Mac before any profile is added, with the Add Profile card at the top" loading="lazy">
-    <figcaption>1. Open Profiles in the sidebar. Under Add Profile, click the paste button beside the field, and Clash downloads and adds the profile.</figcaption>
+    <img src="/images/clash-apple/macos/01-profiles-empty-en.webp" alt="The Profiles page on Mac before any profile is added, with Profiles and the paste button circled in order" loading="lazy">
+    <figcaption>1. Click Profiles in the sidebar, then click the paste button to the right of the box. The URL you copied fills in, and Clash downloads and adds the profile. The rest of the URL is blurred in this picture.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/macos/02-profiles-en.webp" alt="The Profiles page on Mac with the circle beside 无忧行 JegoVPN.com checked" loading="lazy">
-    <figcaption>2. Check that the circle to the left of the Jego row is checked. If it is not, click it.</figcaption>
+    <img src="/images/clash-apple/macos/02-profiles-en.webp" alt="The Profiles page on Mac with the circle beside the Jego profile marked in red" loading="lazy">
+    <figcaption>2. Check that the circle to the left of the Jego profile is selected. If not, click it.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/macos/03-home-ready-en.webp" alt="Clash Home on Mac with 无忧行 JegoVPN.com at the top and a blue START button" loading="lazy">
-    <figcaption>3. Return to Home, keep Outbound Mode on Rule, and click START at the top right.</figcaption>
+    <img src="/images/clash-apple/macos/03-home-ready-en.webp" alt="Clash Home on Mac with Home and the START button circled in order" loading="lazy">
+    <figcaption>3. Click Home in the sidebar, leave the outbound mode on Rule, then click START at the top right.</figcaption>
   </figure>
   <figure>
     <img src="/images/clash-apple/macos/04-home-running-en.webp" alt="Clash running on Mac with a green STOP button" loading="lazy">
@@ -61,8 +61,8 @@ If you type the URL by hand, press Return to start adding it.
 
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/macos/05-proxies-en.webp" alt="The Proxies page on Mac with the node in use highlighted in blue inside an expanded group" loading="lazy">
-    <figcaption>Open Proxies in the sidebar, expand a group, and click a node. The node in use is highlighted in blue.</figcaption>
+    <img src="/images/clash-apple/macos/05-proxies-en.webp" alt="The Proxies page on Mac with Proxies and a node circled in order" loading="lazy">
+    <figcaption>Click Proxies in the sidebar, expand a policy group, then click a node. The node in use is highlighted in blue.</figcaption>
   </figure>
 </div>
 
@@ -76,8 +76,16 @@ Claude, ChatGPT, other AI apps, and browsers prefer QUIC (UDP port 443). When th
 
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/macos/06-udp-fallback-en.webp" alt="The UDP Fallback window on Mac with Reject QUIC checked" loading="lazy">
-    <figcaption>Open More in the sidebar, then Client Settings, click UDP Fallback, and choose Reject QUIC.</figcaption>
+    <img src="/images/clash-apple/macos/07-more-en.webp" alt="The More page on Mac with More and Client Settings circled in order" loading="lazy">
+    <figcaption>1. Click More in the sidebar, then Client Settings.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/macos/08-client-settings-en.webp" alt="Client Settings on Mac with UDP Fallback circled in red" loading="lazy">
+    <figcaption>2. Click UDP Fallback.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/macos/06-udp-fallback-en.webp" alt="The UDP Fallback window on Mac with the checked Reject QUIC option circled in red" loading="lazy">
+    <figcaption>3. Click Reject QUIC. A checkmark means it is on. Click ✕ at the top right to close the window.</figcaption>
   </figure>
 </div>
 
@@ -87,7 +95,14 @@ The choice takes effect right away, applies to every profile, and stays on after
 
 ## Update the profile URL
 
-On the **Profiles** page, click ⋯ at the right of the Jego row and choose **Update**. The ⟳ button at the top right updates every profile at once.
+<div class="clash-step-grid clash-step-grid--wide">
+  <figure>
+    <img src="/images/clash-apple/macos/09-profile-more-en.webp" alt="The Profiles page on Mac with Profiles and the more button of the Jego profile circled in order" loading="lazy">
+    <figcaption>Click Profiles in the sidebar, click ⋯ to the right of the Jego profile, then choose Update.</figcaption>
+  </figure>
+</div>
+
+The ⟳ button at the top right updates every profile at once.
 
 If there are still no nodes, copy the subscription URL again from the Jego Dashboard and add it again. If the Universal URL does not work, use the **Mihomo** row.
 
