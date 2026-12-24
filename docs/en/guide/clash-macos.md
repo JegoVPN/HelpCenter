@@ -13,7 +13,7 @@ dateModified: 2026-12-25
 platforms: [macos]
 tools: [clash]
 appliesTo: [jego-subscription]
-sources: [https://clash.md/platforms/macos, https://clash.md/guide/macos, https://apps.apple.com/app/id6794257189?platform=mac]
+sources: [https://clash.md/platforms/macos, https://clash.md/guide/macos, https://apps.apple.com/app/id6794257189?platform=mac, https://clash.md/guide/udp-fallback]
 title: Clash for macOS - Jego Subscription Guide
 description: Install Clash on Mac, paste the Jego subscription URL to add a profile, then start, choose nodes, and update.
 ---
@@ -69,6 +69,21 @@ If you type the URL by hand, press Return to start adding it.
 Group names and counts come from your subscription; PROXY and AUTO in the screenshot are examples. Once connected, click **Test All** to compare latency.
 
 The menu bar icon can also start, stop, switch the outbound mode, change profiles, and choose nodes without opening the main window. Use **Rule** mode every day.
+
+## Reject QUIC (recommended) {#reject-quic}
+
+Claude, ChatGPT, other AI apps, and browsers prefer QUIC (UDP port 443). When the current node does not support UDP, this traffic bypasses the proxy and connects directly, so the destination site may see your real IP. Clash has a built-in **Reject QUIC** option. It is off by default; once it is on, websites switch to the proxy on their own.
+
+<div class="clash-step-grid clash-step-grid--wide">
+  <figure>
+    <img src="/images/clash-apple/macos/06-udp-fallback-en.webp" alt="The UDP Fallback window on Mac with Reject QUIC checked" loading="lazy">
+    <figcaption>Open More in the sidebar, then Client Settings, click UDP Fallback, and choose Reject QUIC.</figcaption>
+  </figure>
+</div>
+
+The choice takes effect right away, applies to every profile, and stays on after you update a profile. It does not affect nodes that support UDP.
+
+**Reject QUIC** only covers web traffic. When a node does not support UDP, games, FaceTime, and voice calls still connect directly and show your real IP. To stop that too, choose **Reject all UDP that can't use the proxy**. The trade-off is that games and calls stop working on nodes without UDP.
 
 ## Update the profile URL
 

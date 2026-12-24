@@ -13,7 +13,7 @@ dateModified: 2026-12-25
 platforms: [macos]
 tools: [clash]
 appliesTo: [jego-subscription]
-sources: [https://clash.md/zh/platforms/macos, https://clash.md/zh/guide/macos, https://apps.apple.com/app/id6794257189?platform=mac]
+sources: [https://clash.md/zh/platforms/macos, https://clash.md/zh/guide/macos, https://apps.apple.com/app/id6794257189?platform=mac, https://clash.md/zh/guide/udp-fallback]
 title: Clash for macOS 使用指南 - 无忧行订阅
 description: 在 Mac 上安装 Clash，粘贴无忧行订阅地址添加配置，然后启动、选择节点和更新。
 ---
@@ -69,6 +69,21 @@ description: 在 Mac 上安装 Clash，粘贴无忧行订阅地址添加配置�
 策略组的名字和数量由订阅决定，图中的 PROXY 和 AUTO 只是示例。连上以后点 **全部测速** 可以比较延迟。
 
 菜单栏图标里也能启动、停止、切换出站模式、换配置和选节点，不用打开主窗口。日常使用请选择 **规则** 模式。
+
+## 拒绝 QUIC（推荐） {#reject-quic}
+
+Claude、ChatGPT 等 AI 应用和浏览器会优先用 QUIC（UDP 443 端口）连接。当前节点不支持 UDP 时，这部分流量会绕过代理直接连接，对方网站可能看到你的真实 IP。Clash 自带「拒绝 QUIC」选项，默认是关闭的，打开后网页会自动改走代理。
+
+<div class="clash-step-grid clash-step-grid--wide">
+  <figure>
+    <img src="/images/clash-apple/macos/06-udp-fallback.webp" alt="Mac 上的 UDP 兜底窗口，已勾选拒绝 QUIC" loading="lazy">
+    <figcaption>点左侧栏的「更多」，进入「客户端设置」，点「UDP 兜底」，再选「拒绝 QUIC」。</figcaption>
+  </figure>
+</div>
+
+选好马上生效，对所有配置都有效，更新配置后不用重新设置。节点本身支持 UDP 时，这个选项不会影响它。
+
+「拒绝 QUIC」只处理网页这类流量。节点不支持 UDP 时，游戏、FaceTime 和语音通话仍会直接连接，露出真实 IP。如果连这些也不想露出，就选「拒绝所有走不了代理的 UDP」，代价是节点不支持 UDP 时，游戏和通话会用不了。
 
 ## 更新配置链接
 

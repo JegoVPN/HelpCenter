@@ -8,7 +8,7 @@ locale: zh-Hans
 status: current
 owner: docs
 reviewStatus: needs-review
-lastVerified: null
+lastVerified: 2026-12-25
 platforms: [windows, macos, linux, android, ios, ipados, harmonyos]
 tools: [flclash]
 appliesTo: []
@@ -91,6 +91,8 @@ Claude 等 AI 应用会优先用 QUIC（UDP 443 端口）连接。当前节点�
 ::: warning 不要用“扩展覆写配置”添加
 网上有些旧教程让你在“全局扩展覆写配置”（Merge）里写 `prepend-rules`。当前版本的 Clash Verge Rev 不会处理这个字段，规则不会生效，请用上面的“编辑规则”添加。
 :::
+
+**使用 Apple 版 Clash 时**（[iPhone / iPad](/guide/clash-ios#reject-quic)、[Mac](/guide/clash-macos#reject-quic)），不用写规则：进入<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">更多</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">客户端设置</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">UDP 兜底</span>，选择<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">拒绝 QUIC</span>。这个选项默认关闭，选好后对所有配置生效。
 
 ### 5. 启动服务
 

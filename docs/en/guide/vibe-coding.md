@@ -8,7 +8,7 @@ locale: en
 status: current
 owner: docs
 reviewStatus: needs-review
-lastVerified: null
+lastVerified: 2026-12-25
 platforms: [windows, macos, linux, android, ios, ipados, harmonyos]
 tools: [flclash]
 appliesTo: []
@@ -91,6 +91,8 @@ After you save, the current profile is reactivated automatically. Open the <span
 ::: warning Don't add it with Extend Config
 Some older guides tell you to put `prepend-rules` in the global Extend Config (Merge) file. The current version of Clash Verge Rev ignores that field, so the rule never takes effect. Use **Edit Rules** as shown above.
 :::
+
+**With Clash for Apple platforms** ([iPhone / iPad](/en/guide/clash-ios#reject-quic), [Mac](/en/guide/clash-macos#reject-quic)), no rule is needed: open <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">More</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Client Settings</span> → <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">UDP Fallback</span> and choose <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Reject QUIC</span>. It is off by default and applies to every profile once selected.
 
 ### 5. Start Service
 

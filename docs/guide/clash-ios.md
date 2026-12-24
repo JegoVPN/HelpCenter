@@ -13,7 +13,7 @@ dateModified: 2026-12-25
 platforms: [ios, ipados]
 tools: [clash]
 appliesTo: [jego-subscription]
-sources: [https://clash.md/zh/platforms/ios, https://clash.md/zh/guide/ios, https://apps.apple.com/app/id6794257189?platform=iphone]
+sources: [https://clash.md/zh/platforms/ios, https://clash.md/zh/guide/ios, https://apps.apple.com/app/id6794257189?platform=iphone, https://clash.md/zh/guide/udp-fallback]
 title: Clash for iOS 使用指南 - 无忧行订阅
 description: 在 iPhone 和 iPad 上安装 Clash，粘贴无忧行订阅地址添加配置，然后从首页启动、选节点和更新。
 ---
@@ -117,6 +117,25 @@ description: 在 iPhone 和 iPad 上安装 Clash，粘贴无忧行订阅地址�
 - **规则**：按配置里的规则决定哪些走代理、哪些直连。日常使用选这个。
 - **全局**：所有流量都走 GLOBAL 策略组里选中的节点。
 - **直连**：不使用代理，这时代理页没有节点是正常现象。
+
+## 拒绝 QUIC（推荐） {#reject-quic}
+
+Claude、ChatGPT 等 AI 应用和浏览器会优先用 QUIC（UDP 443 端口）连接。当前节点不支持 UDP 时，这部分流量会绕过代理直接连接，对方网站可能看到你的真实 IP。Clash 自带「拒绝 QUIC」选项，默认是关闭的，打开后网页会自动改走代理。
+
+<div class="clash-step-grid clash-step-grid--phone">
+  <figure>
+    <img src="/images/clash-apple/iphone/08-client-settings.webp" alt="iPhone 上的客户端设置页面，UDP 兜底显示为关闭" loading="lazy">
+    <figcaption>1. 点底栏的「更多」，进入「客户端设置」，再点「UDP 兜底」。iPad 从左侧栏的「更多」进入。</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/iphone/09-udp-fallback.webp" alt="iPhone 上的 UDP 兜底页面，已勾选拒绝 QUIC" loading="lazy">
+    <figcaption>2. 点「拒绝 QUIC」，前面出现 ✓ 就设置好了。</figcaption>
+  </figure>
+</div>
+
+选好马上生效，对所有配置都有效，更新配置后不用重新设置。节点本身支持 UDP 时，这个选项不会影响它。
+
+「拒绝 QUIC」只处理网页这类流量。节点不支持 UDP 时，游戏、FaceTime 和语音通话仍会直接连接，露出真实 IP。如果连这些也不想露出，就选「拒绝所有走不了代理的 UDP」，代价是节点不支持 UDP 时，游戏和通话会用不了。
 
 ## 更新配置链接
 

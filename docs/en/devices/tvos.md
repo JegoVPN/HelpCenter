@@ -74,6 +74,10 @@ If Clash on your iPhone, iPad, or Mac already has the Jego profile, you can sync
 
 With Default Rules, the policy groups are PROXY and AUTO. With Profile's own rules, they come from your subscription. Node names come from your subscription; the ones shown are examples. **Test all** at the top right measures latency for the current group. Use **Rule** mode every day. No nodes in Direct mode is normal.
 
+::: tip Apple TV has no Reject QUIC option
+When a node does not support UDP, QUIC traffic bypasses the proxy and connects directly, which may show your real IP. On Apple TV, choose a node that supports UDP, such as a Hysteria2 or TUIC node. iPhone, iPad, and Mac [have the option built in](/en/guide/clash-ios#reject-quic).
+:::
+
 ## Update the profile URL
 
 Select the profile name on Home, open the Jego profile, then select **Update now**.

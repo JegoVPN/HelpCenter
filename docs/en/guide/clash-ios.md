@@ -13,7 +13,7 @@ dateModified: 2026-12-25
 platforms: [ios, ipados]
 tools: [clash]
 appliesTo: [jego-subscription]
-sources: [https://clash.md/platforms/ios, https://clash.md/guide/ios, https://apps.apple.com/app/id6794257189?platform=iphone]
+sources: [https://clash.md/platforms/ios, https://clash.md/guide/ios, https://apps.apple.com/app/id6794257189?platform=iphone, https://clash.md/guide/udp-fallback]
 title: Clash for iOS - Jego Subscription Guide
 description: Install Clash on iPhone or iPad, paste the Jego subscription URL to add a profile, then start, choose nodes, and update.
 ---
@@ -117,6 +117,25 @@ The **Outbound Mode** card on Home has three options:
 - **Rule**: the rules in the profile decide what uses the proxy and what goes direct. Use this every day.
 - **Global**: sends all traffic through the node selected in the GLOBAL group.
 - **Direct**: turns the proxy off. An empty Proxies page is normal in this mode.
+
+## Reject QUIC (recommended) {#reject-quic}
+
+Claude, ChatGPT, other AI apps, and browsers prefer QUIC (UDP port 443). When the current node does not support UDP, this traffic bypasses the proxy and connects directly, so the destination site may see your real IP. Clash has a built-in **Reject QUIC** option. It is off by default; once it is on, websites switch to the proxy on their own.
+
+<div class="clash-step-grid clash-step-grid--phone">
+  <figure>
+    <img src="/images/clash-apple/iphone/08-client-settings-en.webp" alt="Client Settings on iPhone with UDP Fallback set to Off" loading="lazy">
+    <figcaption>1. Tap More at the bottom, open Client Settings, then tap UDP Fallback. On iPad, More is in the sidebar.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/iphone/09-udp-fallback-en.webp" alt="The UDP Fallback page on iPhone with Reject QUIC checked" loading="lazy">
+    <figcaption>2. Tap Reject QUIC. A checkmark means it is on.</figcaption>
+  </figure>
+</div>
+
+The choice takes effect right away, applies to every profile, and stays on after you update a profile. It does not affect nodes that support UDP.
+
+**Reject QUIC** only covers web traffic. When a node does not support UDP, games, FaceTime, and voice calls still connect directly and show your real IP. To stop that too, choose **Reject all UDP that can't use the proxy**. The trade-off is that games and calls stop working on nodes without UDP.
 
 ## Update the profile URL
 
