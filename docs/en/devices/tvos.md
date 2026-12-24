@@ -72,7 +72,7 @@ If Clash on your iPhone, iPad, or Mac already has the Jego profile, you can sync
   </figure>
 </div>
 
-Group and node names come from your subscription; the ones shown are examples. **Test all** at the top right measures latency for the current group. Use **Rule** mode every day. No nodes in Direct mode is normal.
+With Default Rules, the policy groups are PROXY and AUTO. With Profile's own rules, they come from your subscription. Node names come from your subscription; the ones shown are examples. **Test all** at the top right measures latency for the current group. Use **Rule** mode every day. No nodes in Direct mode is normal.
 
 ## Update the profile URL
 
@@ -81,7 +81,7 @@ Select the profile name on Home, open the Jego profile, then select **Update now
 ## If Clash does not start
 
 1. Open the Jego profile and check that it says **In use**.
-2. If Home shows an extra option that mentions the VPN profile, select it first, then select **START**.
+2. If the START button changes to one that mentions the VPN profile, select it, allow the VPN configuration when asked, then select **START**.
 3. If it still fails, select **Edit** in the profile and enter the subscription URL from the Jego Dashboard again.
 
 See the [official Clash tvOS guide](https://clash.md/guide/tvos) for more interface details.
