@@ -8,8 +8,8 @@ locale: en
 status: current
 owner: docs
 reviewStatus: verified
-lastVerified: 2026-09-12
-dateModified: 2026-09-12
+lastVerified: 2026-12-25
+dateModified: 2026-12-25
 platforms: [ios, ipados, macos, tvos]
 tools: [clash]
 appliesTo: [jego-subscription]

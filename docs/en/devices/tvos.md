@@ -8,14 +8,14 @@ locale: en
 status: current
 owner: docs
 reviewStatus: verified
-lastVerified: 2026-09-01
-dateModified: 2026-09-01
+lastVerified: 2026-12-25
+dateModified: 2026-12-25
 platforms: [tvos]
 tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/platforms/tvos, https://clash.md/guide/tvos, https://apps.apple.com/app/id6794257189?platform=tv]
 title: tvOS Proxy Guide - Apple TV Device Support
-description: Install Clash on Apple TV, add a Jego subscription, activate the Profile, and start the Tunnel.
+description: Install Clash on Apple TV, enter the Jego subscription URL or restore from iCloud, then start, choose nodes, and update.
 ---
 
 # tvOS Proxy Guide
@@ -30,32 +30,59 @@ The currently recommended Apple TV client is the native [Clash tvOS app](https:/
 
 <img class="jego-wide-screenshot" src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row" loading="lazy">
 
-## Add the Profile and start
-
-Follow screenshots 1–3 to add the Profile and return Home. Allow the VPN configuration when tvOS asks on the first start.
+## Add a profile and start
 
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/tvos/01-first-launch.webp" alt="Clash on its first Apple TV launch with Add a profile" loading="lazy">
+    <img src="/images/clash-apple/tvos/01-welcome-en.webp" alt="The Clash welcome page on Apple TV with Restore from iCloud and Add a profile" loading="lazy">
     <figcaption>1. Select Add a profile on the first launch.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/tvos/03-filled-subscription-blurred.webp" alt="Add Profile on Apple TV with a blurred subscription URL filled in" loading="lazy">
-    <figcaption>2. Paste the URL, then select Add profile. The example URL is blurred.</figcaption>
+    <img src="/images/clash-apple/tvos/02-add-profile-en.webp" alt="The Add profile page on Apple TV with the profile URL and name filled in" loading="lazy">
+    <figcaption>2. Enter the subscription URL under Profile URL, keep Default Rules, then select Add profile at the bottom. The name is optional.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/tvos/04-home-ready.webp" alt="Apple TV Home with the Jego Profile, Rule mode, and START available" loading="lazy">
-    <figcaption>3. Return Home, confirm the Jego Profile and Rule, then select START.</figcaption>
+    <img src="/images/clash-apple/tvos/03-home-ready-en.webp" alt="Clash Home on Apple TV with 无忧行 JegoVPN.com in use and the outbound mode set to Rule" loading="lazy">
+    <figcaption>3. Back on Home, check that the Jego profile is in use and the outbound mode is Rule, then select START.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/tvos/04-home-running-en.webp" alt="Clash running on Apple TV with the STOP button, connected time, and speed" loading="lazy">
+    <figcaption>4. When the button changes to STOP and the line below says Connected, Clash is running.</figcaption>
   </figure>
 </div>
 
-For a long URL, use the Apple TV keyboard notification on a nearby iPhone or iPad, or type with the keyboard in Apple TV Remote.
+Allow the VPN configuration when tvOS asks on the first start.
+
+You do not have to type the long URL with the remote. Select the field, open the keyboard notification on a nearby iPhone, and paste the URL there.
+
+## Restore from iCloud
+
+If Clash on your iPhone, iPad, or Mac already has the Jego profile, you can sync it to Apple TV:
+
+1. In Clash on that device, open **Profiles**, then **iCloud Backup & Restore**, and turn on **Sync Profiles to Apple TV**.
+2. Make sure Apple TV is signed in to iCloud.
+3. Select **Restore from iCloud** on the Apple TV welcome page. If you already have a profile, select its name on Home to find the same option in the list.
 
 ## Choose a node
 
-Select **Node** on Home or open **Utilities** → **Nodes**. Choose a policy group on the left and a node on the right; the current node displays **In use**. Apple TV shows stored latency results but does not include **Test All**.
+<div class="clash-step-grid clash-step-grid--wide">
+  <figure>
+    <img src="/images/clash-apple/tvos/05-nodes-en.webp" alt="The Nodes page on Apple TV with policy groups on the left and nodes on the right" loading="lazy">
+    <figcaption>Select the current node on Home, or open Utilities → Nodes. Choose a policy group on the left, then a node on the right.</figcaption>
+  </figure>
+</div>
 
-If the Tunnel does not start, confirm that `无忧行 JegoVPN.com` displays **In use**, select Rule again, and retry.
+Group and node names come from your subscription; the ones shown are examples. **Test all** at the top right measures latency for the current group. Use **Rule** mode every day. No nodes in Direct mode is normal.
+
+## Update the profile URL
+
+Select the profile name on Home, open the Jego profile, then select **Update now**.
+
+## If Clash does not start
+
+1. Open the Jego profile and check that it says **In use**.
+2. If Home shows an extra option that mentions the VPN profile, select it first, then select **START**.
+3. If it still fails, select **Edit** in the profile and enter the subscription URL from the Jego Dashboard again.
 
 See the [official Clash tvOS guide](https://clash.md/guide/tvos) for more interface details.
 

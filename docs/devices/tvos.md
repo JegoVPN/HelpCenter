@@ -8,14 +8,14 @@ locale: zh-Hans
 status: current
 owner: docs
 reviewStatus: verified
-lastVerified: 2026-09-01
-dateModified: 2026-09-01
+lastVerified: 2026-12-25
+dateModified: 2026-12-25
 platforms: [tvos]
 tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/zh/platforms/tvos, https://clash.md/zh/guide/tvos, https://apps.apple.com/app/id6794257189?platform=tv]
 title: tvOS 翻墙指南 - Apple TV 设备支持
-description: 在 Apple TV 上安装 Clash、添加无忧行订阅、选中配置并启动。
+description: 在 Apple TV 上安装 Clash，输入无忧行订阅地址或从 iCloud 恢复配置，然后启动、选择节点和更新。
 ---
 
 # tvOS 翻墙指南
@@ -32,36 +32,57 @@ Apple TV 当前推荐使用 Apple 原生版 [Clash tvOS（官网）](https://cla
 
 ## 添加配置并启动
 
-按图中 1–3 的顺序添加配置并返回 Home。首次选择 **START** 时，按 tvOS 提示允许添加 VPN 配置。
-
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/tvos/01-first-launch.webp" alt="Apple TV 首次打开 Clash 时的 Add a profile 页面" loading="lazy">
-    <figcaption>1. 首次打开后选择 Add a profile。</figcaption>
+    <img src="/images/clash-apple/tvos/01-welcome.webp" alt="Apple TV 首次打开 Clash 时的欢迎页，有从 iCloud 恢复和添加配置两个按钮" loading="lazy">
+    <figcaption>1. 首次打开后选「添加配置」。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/tvos/03-filled-subscription-blurred.webp" alt="Apple TV 添加 Profile 页面已输入经过模糊处理的订阅地址" loading="lazy">
-    <figcaption>2. 粘贴订阅地址后选择 Add profile；图中地址已模糊。</figcaption>
+    <img src="/images/clash-apple/tvos/02-add-profile.webp" alt="Apple TV 添加配置页面，已填写配置地址和名称" loading="lazy">
+    <figcaption>2. 在「配置地址」里输入订阅地址，规则保持「默认规则」，再选最下面的「添加配置」。名称可以不填。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/tvos/04-home-ready.webp" alt="Apple TV 已选中无忧行 JegoVPN.com、Rule 模式且可以启动" loading="lazy">
-    <figcaption>3. 回到 Home，确认无忧行配置和 Rule，然后选择 START。</figcaption>
+    <img src="/images/clash-apple/tvos/03-home-ready.webp" alt="Apple TV 上的 Clash 首页，正在使用无忧行 JegoVPN.com，出站模式为规则" loading="lazy">
+    <figcaption>3. 回到首页，确认「正在使用」里是无忧行、出站模式是「规则」，然后选「启动」。</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/tvos/04-home-running.webp" alt="Apple TV 上已启动的 Clash 首页，显示停止按钮、连接时长和网速" loading="lazy">
+    <figcaption>4. 按钮变成「停止」，下面显示「已连接」，就表示已经连上。</figcaption>
   </figure>
 </div>
 
-输入长地址时，可以使用附近 iPhone 或 iPad 弹出的 Apple TV 键盘，也可以使用 Apple TV Remote 的键盘输入。
+第一次启动时，按 tvOS 提示允许 Clash 添加 VPN 配置。
+
+订阅地址很长，不用遥控器逐个输入：选中输入框后，附近的 iPhone 会弹出键盘通知，点开就能直接粘贴。
+
+## 从 iCloud 恢复
+
+iPhone、iPad 或 Mac 上的 Clash 已经添加过无忧行，可以直接同步到 Apple TV：
+
+1. 在那台设备的 Clash 里点 **配置**，打开 **iCloud 备份与恢复**，开启 **同步配置到 Apple TV**。
+2. 确认 Apple TV 登录了 iCloud。
+3. 在 Apple TV 的欢迎页选 **从 iCloud 恢复**。已经有配置时，在首页的「正在使用」里选配置名，进入列表后也能看到这一项。
 
 ## 选择节点
 
-1. 在 Home 选择 **Node**，或进入 **Utilities** → **Nodes**。
-2. 用 Siri Remote 在左侧选择策略组，再在右侧选择节点。
-3. 当前节点会显示 **In use**。
+<div class="clash-step-grid clash-step-grid--wide">
+  <figure>
+    <img src="/images/clash-apple/tvos/05-nodes.webp" alt="Apple TV 上的节点页面，左侧是策略组，右侧是节点" loading="lazy">
+    <figcaption>在首页选当前节点那一行，或进入「工具」→「节点」。先在左边选策略组，再在右边选节点。</figcaption>
+  </figure>
+</div>
 
-Apple TV 显示已有延迟记录，但不提供 iPhone、iPad 和 Mac 上的 **Test All**。日常使用请选择 **Rule**；Direct 模式下不显示节点列表是正常现象。
+策略组和节点的名字由订阅决定，图中只是示例。右上角的 **全部测速** 会测当前策略组的延迟。日常使用请选择 **规则** 模式；直连模式下不显示节点是正常现象。
+
+## 更新配置链接
+
+在首页的「正在使用」里选配置名，打开无忧行这份配置，再选 **立即更新**。
 
 ## 添加后无法启动
 
-先回到 Profile 详情确认 `无忧行 JegoVPN.com` 显示 **In use**，再重新选择 Rule 并启动。如果配置没有更新，重新输入从无忧行控制面板复制的订阅地址。
+1. 打开无忧行这份配置的详情，确认显示 **使用中**。
+2. 首页多出一个带「VPN 配置」字样的选项时，先选它，再选 **启动**。
+3. 仍然不行，就在配置详情里选 **编辑**，重新输入从无忧行控制面板复制的订阅地址。
 
 更多 Apple TV 界面说明见 [Clash 官方 tvOS 指南](https://clash.md/zh/guide/tvos)。
 

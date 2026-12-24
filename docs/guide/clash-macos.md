@@ -8,14 +8,14 @@ locale: zh-Hans
 status: current
 owner: docs
 reviewStatus: verified
-lastVerified: 2026-09-01
-dateModified: 2026-09-01
+lastVerified: 2026-12-25
+dateModified: 2026-12-25
 platforms: [macos]
 tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/zh/platforms/macos, https://clash.md/zh/guide/macos, https://apps.apple.com/app/id6794257189?platform=mac]
 title: Clash for macOS 使用指南 - 无忧行订阅
-description: 在 Mac 上安装 Clash、添加无忧行订阅、选中配置并从首页启动。
+description: 在 Mac 上安装 Clash，粘贴无忧行订阅地址添加配置，然后启动、选择节点和更新。
 ---
 
 # Clash for macOS 使用指南
@@ -32,36 +32,53 @@ description: 在 Mac 上安装 Clash、添加无忧行订阅、选中配置并�
 
 ## 添加配置并启动
 
-按图中 1–3 的顺序添加并选中配置。第一次启动时，按 macOS 提示允许 Clash 添加 VPN 配置。
+本页按 Clash 1.0.22 编写。
 
 <div class="clash-step-grid clash-step-grid--wide">
   <figure>
-    <img src="/images/clash-apple/macos/01-home.webp" alt="Mac 上的 Clash 首页与左侧配置入口" loading="lazy">
-    <figcaption>1. 从首页左侧栏进入配置；顶部显示当前 Profile。</figcaption>
+    <img src="/images/clash-apple/macos/01-profiles-empty.webp" alt="Mac 上还没有配置时的 Clash 配置页，顶部是添加配置卡片" loading="lazy">
+    <figcaption>1. 点左侧栏的「配置」，在「添加配置」里点输入框右边的粘贴按钮，Clash 会自动下载并添加。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/macos/02-profiles-and-add.webp" alt="Mac 配置页面已选中无忧行 JegoVPN.com 并显示添加配置入口" loading="lazy">
-    <figcaption>2. 点添加配置；添加完成后也在这里选中无忧行配置并确认勾选。</figcaption>
+    <img src="/images/clash-apple/macos/02-profiles.webp" alt="Mac 上的 Clash 配置页，无忧行 JegoVPN.com 左边的圆圈已勾选" loading="lazy">
+    <figcaption>2. 确认无忧行这一行左边的圆圈已勾选；没有勾选就点一下圆圈。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/macos/04-filled-subscription-blurred.webp" alt="Mac 添加配置窗口，已填写无忧行名称与经过模糊处理的订阅地址" loading="lazy">
-    <figcaption>3. 选择链接，粘贴订阅地址、填写名称并点添加；图中地址已模糊。</figcaption>
+    <img src="/images/clash-apple/macos/03-home-ready.webp" alt="Mac 上的 Clash 首页，顶部显示无忧行 JegoVPN.com，右上角是蓝色启动按钮" loading="lazy">
+    <figcaption>3. 回到首页，出站模式保持「规则」，点右上角的「启动」。</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/macos/04-home-running.webp" alt="Mac 上已启动的 Clash 首页，右上角按钮显示为绿色停止" loading="lazy">
+    <figcaption>4. 按钮变成绿色的「停止」并显示连接时长，就表示已经连上。</figcaption>
   </figure>
 </div>
 
-添加完成后回到首页，确认顶部是 `无忧行 JegoVPN.com`、出站模式为 **规则**，再点右上角 **启动**。
+第一次启动时，按钮可能显示 **设置** 或 **激活**。先点它，再按 macOS 的提示允许 Clash 添加 VPN 配置。
+
+如果是手动输入地址，输完后按回车才会开始添加。
 
 ## 选择节点
 
-1. 从左侧栏进入 **代理（Proxies）**。
-2. 打开策略组并选择一个节点。
-3. 连接后可用 **Test All** 比较延迟。
+<div class="clash-step-grid clash-step-grid--wide">
+  <figure>
+    <img src="/images/clash-apple/macos/05-proxies.webp" alt="Mac 上的代理页面，展开的策略组中正在使用的节点以蓝色高亮" loading="lazy">
+    <figcaption>点左侧栏的「代理」，展开策略组，再点一个节点。蓝色高亮的是正在使用的节点。</figcaption>
+  </figure>
+</div>
 
-日常使用请选择 **Rule**。菜单栏可以快速启动、停止以及切换 Rule / Global / Direct；选择节点仍需回到主窗口的 Proxies。
+策略组的名字和数量由订阅决定，图中的 PROXY 和 AUTO 只是示例。连上以后点 **全部测速** 可以比较延迟。
 
-## 更新订阅
+菜单栏图标里也能启动、停止、切换出站模式、换配置和选节点，不用打开主窗口。日常使用请选择 **规则** 模式。
 
-在配置列表右键 `无忧行 JegoVPN.com` 并选择同步；也可以打开配置详情后使用 **Sync Now**。如果同步后没有节点，请从无忧行控制面板重新复制订阅地址再添加。
+## 更新配置链接
+
+在 **配置** 页点无忧行这一行右边的「⋯」，选 **更新**。点右上角的 ⟳ 可以一次更新全部配置。
+
+更新后仍然没有节点，请从无忧行控制面板重新复制订阅地址再添加；通用地址不行时，改用 **Mihomo** 那一行的地址。
+
+## 1.0.21 及更早版本
+
+配置同样从左侧栏的 **配置** 进入。主要区别是网络工具在左侧栏的 **工具** 里，客户端设置在 **更多** › **应用设置** 里。
 
 更多 Mac 界面说明见 [Clash 官方 macOS 指南](https://clash.md/zh/guide/macos)。
 

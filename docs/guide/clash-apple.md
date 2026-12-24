@@ -8,8 +8,8 @@ locale: zh-Hans
 status: current
 owner: docs
 reviewStatus: verified
-lastVerified: 2026-09-12
-dateModified: 2026-09-12
+lastVerified: 2026-12-25
+dateModified: 2026-12-25
 platforms: [ios, ipados, macos, tvos]
 tools: [clash]
 appliesTo: [jego-subscription]
@@ -20,7 +20,7 @@ description: 按 iOS、macOS 和 tvOS 选择 Clash 使用指南，添加无忧�
 
 # Clash Apple 使用指南
 
-请选择你的设备。三篇指南都从复制无忧行订阅地址开始，再按各自的界面演示创建配置、选择节点和启动的完整过程。
+请选择你的设备。三篇指南都从复制无忧行订阅地址开始，再按各自的界面演示添加配置、启动和选择节点。
 
 <div class="installation-choice-grid">
   <a class="installation-choice-card" href="/guide/clash-ios">

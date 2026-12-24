@@ -8,14 +8,14 @@ locale: zh-Hans
 status: current
 owner: docs
 reviewStatus: verified
-lastVerified: 2026-09-12
-dateModified: 2026-09-12
+lastVerified: 2026-12-25
+dateModified: 2026-12-25
 platforms: [ios, ipados]
 tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/zh/platforms/ios, https://clash.md/zh/guide/ios, https://apps.apple.com/app/id6794257189?platform=iphone]
 title: Clash for iOS 使用指南 - 无忧行订阅
-description: 在 iPhone 和 iPad 上安装 Clash，在配置中心粘贴无忧行订阅地址创建配置，并从首页启动。
+description: 在 iPhone 和 iPad 上安装 Clash，粘贴无忧行订阅地址添加配置，然后从首页启动、选节点和更新。
 ---
 
 # Clash for iOS 使用指南
@@ -30,71 +30,64 @@ description: 在 iPhone 和 iPad 上安装 Clash，在配置中心粘贴无忧�
 
 <img class="jego-wide-screenshot" src="/images/subscription-universal/subscription-urls-zh.png" alt="订阅节点页的订阅地址列表，第一行是通用（适配所有客户端）" loading="lazy">
 
-Clash 把节点和规则都放在**配置中心**里管理。粘贴一次地址，它会下载节点、配好规则，生成一份可以直接启动的配置。
+本页按 Clash 1.0.22 编写。App Store 还没有更新到 1.0.22 时，请看下面的 [1.0.21 及更早版本](#older-versions)。
 
-## iPhone：创建配置并启动
-
-按图中 1–7 的顺序操作。第一次启动时，按 iOS 提示允许添加 VPN 配置。
+## iPhone：添加配置并启动
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/01-home.webp" alt="iPhone 上刚安装好的 Clash 首页，顶部显示内置的 Direct 配置" loading="lazy">
-    <figcaption>1. 点首页顶部的配置名，打开配置中心。刚装好时这里是内置的 Direct。</figcaption>
+    <img src="/images/clash-apple/iphone/01-home-empty.webp" alt="iPhone 上刚安装好的 Clash 首页，显示还没有配置和添加配置输入框" loading="lazy">
+    <figcaption>1. 打开 Clash，首页显示「还没有配置」。点输入框右边的粘贴按钮，Clash 会自动下载并添加配置。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/02-profile-center.webp" alt="iPhone 上的 Clash 配置中心，顶部有配置库、节点库、规则库三个页签" loading="lazy">
-    <figcaption>2. 点「创建配置」，右上角的加号也是同一个入口。</figcaption>
+    <img src="/images/clash-apple/iphone/02-home-ready.webp" alt="iPhone 上的 Clash 首页，顶部显示无忧行 JegoVPN.com，右上角是蓝色启动按钮" loading="lazy">
+    <figcaption>2. 添加完成后会自动选中，首页顶部显示配置名。出站模式保持「规则」，点右上角的「启动」。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/03-create-node-link.webp" alt="iPhone 上的创建节点页面，链接页签中已粘贴配置链接" loading="lazy">
-    <figcaption>3. 在「链接」页签粘贴刚复制的订阅地址，点「下一步」。Clash 会先把节点下载下来。</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/iphone/04-select-nodes.webp" alt="iPhone 上的选择节点页面，无忧行 JegoVPN.com 已勾选" loading="lazy">
-    <figcaption>4. 回到「选择节点」，无忧行这一条已经勾上，直接点「下一步」。</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/iphone/05-select-rules.webp" alt="iPhone 上的选择规则页面，默认配置已选中" loading="lazy">
-    <figcaption>5. 规则保持「默认配置」，点「完成」。</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/iphone/06-finish.webp" alt="iPhone 上的完成页面，显示名称、节点和规则" loading="lazy">
-    <figcaption>6. 名称留空就会用来源的名字「无忧行 JegoVPN.com」，直接点「保存」。</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/iphone/07-home-running.webp" alt="iPhone 上已启动的 Clash 首页，按钮显示为绿色停止" loading="lazy">
-    <figcaption>7. 回到首页，出站模式保持「规则」，点启动。按钮变成绿色的「停止」就表示正在运行。</figcaption>
+    <img src="/images/clash-apple/iphone/03-home-running.webp" alt="iPhone 上已启动的 Clash 首页，右上角按钮显示为绿色停止" loading="lazy">
+    <figcaption>3. 按钮变成绿色的「停止」，下面显示连接时长，就表示已经连上。</figcaption>
   </figure>
 </div>
 
-## iPad：创建配置并启动
+第一次启动时，iOS 会询问是否允许 Clash 添加 VPN 配置，点 **允许**。
 
-步骤和 iPhone 一样，入口换到了左侧栏。
+如果是手动输入地址，输完后点键盘上的 **完成** 才会开始添加。
+
+## 已经有配置时再添加 {#add-another}
+
+<div class="clash-step-grid clash-step-grid--phone">
+  <figure>
+    <img src="/images/clash-apple/iphone/04-add-menu.webp" alt="iPhone 上的 Clash 配置页，右上角加号菜单已展开，第一项是粘贴链接" loading="lazy">
+    <figcaption>1. 点底栏的「配置」，再点右上角的 ＋，选「粘贴链接」。</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/iphone/05-paste-link.webp" alt="iPhone 上的粘贴链接页面，输入框右边是粘贴按钮" loading="lazy">
+    <figcaption>2. 点输入框右边的粘贴按钮。添加完成后页面会自动关闭。</figcaption>
+  </figure>
+</div>
+
+回到配置列表，点一下刚添加的那一行就能切换过去，前面有 ✓ 的是正在使用的配置。
+
+## iPad：添加配置并启动
+
+步骤和 iPhone 一样，只是「配置」和「代理」在左侧栏。
 
 <div class="clash-step-grid">
   <figure>
-    <img src="/images/clash-apple/ipad/01-home.webp" alt="iPad 上刚安装好的 Clash，左侧栏有首页、代理、规则和配置" loading="lazy">
-    <figcaption>1. 点左侧栏的「配置」。刚装好时顶部是内置的 Direct。</figcaption>
+    <img src="/images/clash-apple/ipad/01-home-empty.webp" alt="iPad 上刚安装好的 Clash 首页，左侧栏有首页、代理、规则、活动和配置" loading="lazy">
+    <figcaption>1. 首页显示「还没有配置」时，点输入框右边的粘贴按钮。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/02-profile-center.webp" alt="iPad 上的配置中心，右侧是配置库、节点库和规则库" loading="lazy">
-    <figcaption>2. 点「创建配置」，右上角的加号也是同一个入口。</figcaption>
+    <img src="/images/clash-apple/ipad/02-home-ready.webp" alt="iPad 上的 Clash 首页，顶部显示无忧行 JegoVPN.com 和蓝色启动按钮" loading="lazy">
+    <figcaption>2. 确认顶部是刚添加的配置，出站模式保持「规则」，点「启动」。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/03-create-node-link.webp" alt="iPad 上弹出的创建节点窗口，链接页签中已粘贴配置链接" loading="lazy">
-    <figcaption>3. 向导以窗口弹出。在「链接」页签粘贴订阅地址，点「下一步」。</figcaption>
+    <img src="/images/clash-apple/ipad/04-add-menu.webp" alt="iPad 上的配置页，右上角加号菜单已展开" loading="lazy">
+    <figcaption>3. 以后再添加，点左侧栏的「配置」，再点右上角的 ＋，选「粘贴链接」。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/04-select-nodes.webp" alt="iPad 上的选择节点窗口，无忧行 JegoVPN.com 已勾选" loading="lazy">
-    <figcaption>4. 无忧行这一条已经勾上，点「下一步」。接下来的选择规则和完成两步与 iPhone 相同。</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/ipad/05-home-running.webp" alt="iPad 上已启动的 Clash，按钮显示为绿色停止" loading="lazy">
-    <figcaption>5. 回到首页，出站模式保持「规则」，点启动。</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/ipad/06-proxies.webp" alt="iPad 上从左侧栏进入代理后的分组和节点列表" loading="lazy">
-    <figcaption>6. 选节点点左侧栏的「代理」，再点开分组选节点。</figcaption>
+    <img src="/images/clash-apple/ipad/05-proxies.webp" alt="iPad 上从左侧栏进入代理后的策略组和节点列表" loading="lazy">
+    <figcaption>4. 选节点时点左侧栏的「代理」，再点策略组里的节点。</figcaption>
   </figure>
 </div>
 
@@ -104,41 +97,49 @@ Clash 把节点和规则都放在**配置中心**里管理。粘贴一次地址�
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/07-home-running.webp" alt="iPhone 上已启动的 Clash 首页与代理卡片" loading="lazy">
+    <img src="/images/clash-apple/iphone/03-home-running.webp" alt="iPhone 上已启动的 Clash 首页与代理卡片" loading="lazy">
     <figcaption>1. 在首页点「代理」卡片。</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/08-proxies.webp" alt="iPhone 上的代理页面，展开的分组中有一个节点带蓝色勾选和延迟" loading="lazy">
-    <figcaption>2. 点开分组再点节点。蓝色勾表示已经选中，绿色毫秒数越小通常越快。想重新测速就点闪电按钮。</figcaption>
+    <img src="/images/clash-apple/iphone/06-proxies.webp" alt="iPhone 上的代理页面，展开的策略组中正在使用的节点带蓝色勾选，右侧显示延迟" loading="lazy">
+    <figcaption>2. 点开策略组，再点节点。前面有 ✓ 的是正在使用的节点，右边的数字是延迟，红点表示测速失败。</figcaption>
   </figure>
 </div>
 
-默认配置会生成两个分组：**PROXY** 是主选择组，**AUTO** 会自己挑延迟低的节点。想固定用某个地区，就在 PROXY 里选具体节点；不想操心就让它留在 AUTO。
+策略组的名字和数量由订阅决定，图中的 PROXY 和 AUTO 只是示例。标着「自动选最快」的策略组会自己挑延迟低的节点；想固定用某个地区，就在「手动选择」的策略组里点具体节点。
+
+连上以后，点右上角的闪电按钮可以全部测速。延迟低不代表网速一定快，不满意就换一个节点试试。
 
 ## 出站模式
 
 首页的**出站模式**卡片有三个选项：
 
-- **规则**：按配置里的规则分流，国内网站和局域网直连，其余流量走你选的节点。日常使用选这个。
-- **全局**：所有流量都走同一个节点。
-- **直连**：不使用代理。
+- **规则**：按配置里的规则决定哪些走代理、哪些直连。日常使用选这个。
+- **全局**：所有流量都走 GLOBAL 策略组里选中的节点。
+- **直连**：不使用代理，这时代理页没有节点是正常现象。
 
 ## 更新配置链接
 
-无忧行调整节点后，在配置中心里刷新一次就能拿到最新节点。
+无忧行调整节点后，更新一次就能拿到最新节点。
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/09-node-library.webp" alt="iPhone 上的节点库页面，列出配置链接来源和更新全部外部资源按钮" loading="lazy">
-    <figcaption>点首页的配置名打开配置中心，切到「节点库」，再点「更新全部外部资源」。</figcaption>
+    <img src="/images/clash-apple/iphone/07-row-menu.webp" alt="iPhone 上长按配置后弹出的菜单，有更新和复制链接" loading="lazy">
+    <figcaption>点底栏的「配置」，长按无忧行这一行，选「更新」。想一次更新所有配置，点列表下面的「全部更新」。</figcaption>
   </figure>
 </div>
 
-点来源右侧的 ⓘ，可以只更新这一条。
-
 ## 添加后没有节点
 
-先确认地址粘完整了，从控制面板复制时请用 **复制** 按钮，手动选中容易漏掉字符。然后到节点库点一次 **更新来源**。如果列表仍然是空的，回无忧行控制面板重新复制订阅地址，在配置中心重新创建一次节点。
+1. 在配置页长按这份配置，选 **更新**。
+2. 仍然没有节点，就回无忧行控制面板，用 **复制** 按钮重新复制地址。手动选中文字容易漏掉字符。
+3. 通用地址不行时，改用 **Mihomo** 那一行的地址，按 [上面的步骤](#add-another) 重新添加。
+
+## 1.0.21 及更早版本 {#older-versions}
+
+iPhone 底栏没有「配置」，就说明是 1.0.21 或更早的版本。点首页左上角的配置名，进去就能添加配置；添加后同样回到首页点 **启动**。
+
+在 App Store 更新到 1.0.22 后，按本页上面的步骤操作即可。
 
 更多 iPhone 与 iPad 界面说明见 [Clash 官方 iOS 指南](https://clash.md/zh/guide/ios)。
 

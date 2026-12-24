@@ -8,14 +8,14 @@ locale: en
 status: current
 owner: docs
 reviewStatus: verified
-lastVerified: 2026-09-12
-dateModified: 2026-09-12
+lastVerified: 2026-12-25
+dateModified: 2026-12-25
 platforms: [ios, ipados]
 tools: [clash]
 appliesTo: [jego-subscription]
 sources: [https://clash.md/platforms/ios, https://clash.md/guide/ios, https://apps.apple.com/app/id6794257189?platform=iphone]
 title: Clash for iOS - Jego Subscription Guide
-description: Install Clash on iPhone or iPad, paste the Jego subscription URL in Profile Center to create a profile, and start from Home.
+description: Install Clash on iPhone or iPad, paste the Jego subscription URL to add a profile, then start, choose nodes, and update.
 ---
 
 # Clash for iOS
@@ -30,71 +30,64 @@ This guide covers iPhone and iPad. Install the native Apple version from the [Cl
 
 <img class="jego-wide-screenshot" src="/images/subscription-universal/subscription-urls-en.png" alt="Subscription URL list on the Mobile Proxy page, with Universal (all apps) in the first row" loading="lazy">
 
-Clash keeps nodes and rules in **Profile Center**. Paste the URL once and it downloads the nodes, sets up the rules, and builds a profile you can start right away.
+This page follows Clash 1.0.22. If the App Store does not offer 1.0.22 yet, see [1.0.21 and earlier](#older-versions) below.
 
-## iPhone: create a profile and start
-
-Follow screenshots 1–7 in order. Allow the VPN configuration when iOS asks on the first start.
+## iPhone: add a profile and start
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/01-home-en.webp" alt="Clash Home on a fresh iPhone install, showing the built-in Direct profile" loading="lazy">
-    <figcaption>1. Select the profile name at the top of Home to open Profile Center. On a fresh install this is the built-in Direct.</figcaption>
+    <img src="/images/clash-apple/iphone/01-home-empty-en.webp" alt="Clash Home on a fresh iPhone install, showing No Profile Yet and the Add Profile field" loading="lazy">
+    <figcaption>1. Open Clash. Home shows No Profile Yet. Tap the paste button beside the field, and Clash downloads and adds the profile.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/02-profile-center-en.webp" alt="Profile Center on iPhone with the Profiles, Nodes, and Rules tabs" loading="lazy">
-    <figcaption>2. Select Create Profile. The plus button in the top right does the same.</figcaption>
+    <img src="/images/clash-apple/iphone/02-home-ready-en.webp" alt="Clash Home on iPhone with 无忧行 JegoVPN.com at the top and a blue START button" loading="lazy">
+    <figcaption>2. The new profile is selected for you and its name appears at the top. Keep Outbound Mode on Rule and tap START.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/03-create-node-link-en.webp" alt="Create Nodes on iPhone with the subscription URL pasted on the URL tab" loading="lazy">
-    <figcaption>3. On the URL tab, paste the subscription URL you copied and select Next. Clash downloads the nodes first.</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/iphone/04-select-nodes-en.webp" alt="Select Nodes on iPhone with 无忧行 JegoVPN.com already checked" loading="lazy">
-    <figcaption>4. Back on Select Nodes, the Jego source is already checked. Select Next.</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/iphone/05-select-rules-en.webp" alt="Select Rules on iPhone with Default Rules selected" loading="lazy">
-    <figcaption>5. Keep Default Rules and select Done.</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/iphone/06-finish-en.webp" alt="The finish screen on iPhone showing Name, Nodes, and Rules" loading="lazy">
-    <figcaption>6. Leave Name blank to use the source name, 无忧行 JegoVPN.com. Select Save.</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/iphone/07-home-running-en.webp" alt="Clash running on iPhone with a green STOP button" loading="lazy">
-    <figcaption>7. Back on Home, keep Outbound Mode on Rule and select START. A green STOP means Clash is running.</figcaption>
+    <img src="/images/clash-apple/iphone/03-home-running-en.webp" alt="Clash running on iPhone with a green STOP button" loading="lazy">
+    <figcaption>3. A green STOP button with the connected time below the name means Clash is connected.</figcaption>
   </figure>
 </div>
 
-## iPad: create a profile and start
+On the first start, iOS asks whether Clash may add a VPN configuration. Tap **Allow**.
 
-The steps match iPhone. The entry points move to the sidebar.
+If you type the URL by hand, tap **Done** on the keyboard to start adding it.
+
+## Add another profile {#add-another}
+
+<div class="clash-step-grid clash-step-grid--phone">
+  <figure>
+    <img src="/images/clash-apple/iphone/04-add-menu-en.webp" alt="The Profiles tab on iPhone with the plus menu open and Paste Link first" loading="lazy">
+    <figcaption>1. Tap Profiles at the bottom, tap + at the top right, then choose Paste Link.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/clash-apple/iphone/05-paste-link-en.webp" alt="The Paste Link page on iPhone with the paste button beside the field" loading="lazy">
+    <figcaption>2. Tap the paste button beside the field. The page closes once the profile is added.</figcaption>
+  </figure>
+</div>
+
+Back in the list, tap the new row to switch to it. The profile in use has a checkmark.
+
+## iPad: add a profile and start
+
+The steps match iPhone, with Profiles and Proxies in the sidebar.
 
 <div class="clash-step-grid">
   <figure>
-    <img src="/images/clash-apple/ipad/01-home-en.webp" alt="Clash on a fresh iPad install, with Home, Proxies, Rules, and Profiles in the sidebar" loading="lazy">
-    <figcaption>1. Select Profiles in the sidebar. On a fresh install the profile at the top is the built-in Direct.</figcaption>
+    <img src="/images/clash-apple/ipad/01-home-empty-en.webp" alt="Clash Home on a fresh iPad install, with Home, Proxies, Rules, Activity, and Profiles in the sidebar" loading="lazy">
+    <figcaption>1. When Home shows No Profile Yet, tap the paste button beside the field.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/02-profile-center-en.webp" alt="Profile Center on iPad with the Profiles, Nodes, and Rules tabs" loading="lazy">
-    <figcaption>2. Select Create Profile. The plus button in the top right does the same.</figcaption>
+    <img src="/images/clash-apple/ipad/02-home-ready-en.webp" alt="Clash Home on iPad with 无忧行 JegoVPN.com at the top and a blue START button" loading="lazy">
+    <figcaption>2. Check that the new profile is at the top, keep Outbound Mode on Rule, and tap START.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/03-create-node-link-en.webp" alt="The Create Nodes window on iPad with the subscription URL pasted on the URL tab" loading="lazy">
-    <figcaption>3. The wizard opens in a window. On the URL tab, paste the subscription URL and select Next.</figcaption>
+    <img src="/images/clash-apple/ipad/04-add-menu-en.webp" alt="The Profiles page on iPad with the plus menu open" loading="lazy">
+    <figcaption>3. To add another one later, open Profiles in the sidebar, tap + at the top right, then choose Paste Link.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/ipad/04-select-nodes-en.webp" alt="The Select Nodes window on iPad with 无忧行 JegoVPN.com checked" loading="lazy">
-    <figcaption>4. The Jego source is already checked. Select Next. Select Rules and the finish screen work exactly as they do on iPhone.</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/ipad/05-home-running-en.webp" alt="Clash running on iPad with a green STOP button" loading="lazy">
-    <figcaption>5. Back on Home, keep Outbound Mode on Rule and select START.</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/clash-apple/ipad/06-proxies-en.webp" alt="Proxy groups and nodes on iPad after opening Proxies from the sidebar" loading="lazy">
-    <figcaption>6. To choose a node, select Proxies in the sidebar, then open a group and select a node.</figcaption>
+    <img src="/images/clash-apple/ipad/05-proxies-en.webp" alt="Policy groups and nodes on iPad after opening Proxies from the sidebar" loading="lazy">
+    <figcaption>4. To choose a node, open Proxies in the sidebar and tap a node in a group.</figcaption>
   </figure>
 </div>
 
@@ -104,41 +97,49 @@ In Split View, or when the window is narrow, the interface switches to the same 
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/07-home-running-en.webp" alt="Connected Clash Home on iPhone with the Proxies card" loading="lazy">
-    <figcaption>1. Select the Proxies card on Home.</figcaption>
+    <img src="/images/clash-apple/iphone/03-home-running-en.webp" alt="Connected Clash Home on iPhone with the Proxies card" loading="lazy">
+    <figcaption>1. Tap the Proxies card on Home.</figcaption>
   </figure>
   <figure>
-    <img src="/images/clash-apple/iphone/08-proxies-en.webp" alt="The Proxies screen on iPhone with a node checked inside an expanded group" loading="lazy">
-    <figcaption>2. Open a group, then select a node. A blue checkmark means it is selected, and a smaller green number is usually faster. Select the lightning button to test again.</figcaption>
+    <img src="/images/clash-apple/iphone/06-proxies-en.webp" alt="The Proxies page on iPhone with the node in use checked inside an expanded group and latency on the right" loading="lazy">
+    <figcaption>2. Open a group, then tap a node. The checkmark is the node in use, the number is its latency, and a red dot means the test failed.</figcaption>
   </figure>
 </div>
 
-Default Rules creates two groups: **PROXY** is the main selector and **AUTO** picks the lowest-latency node for you. Choose a specific node under PROXY to stay in one region, or leave it on AUTO.
+Group names and counts come from your subscription; PROXY and AUTO in the screenshots are examples. A group marked **Fastest, tested** picks a low-latency node for you. To stay in one region, tap a specific node in a **Manual choice** group.
+
+Once connected, tap the lightning button at the top right to test every node. Low latency does not always mean high speed, so try another node if one feels slow.
 
 ## Outbound mode
 
 The **Outbound Mode** card on Home has three options:
 
-- **Rule**: routes by the rules in the profile. China and local traffic go direct, everything else uses the node you selected. Use this every day.
-- **Global**: sends all traffic through one node.
-- **Direct**: turns the proxy off.
+- **Rule**: the rules in the profile decide what uses the proxy and what goes direct. Use this every day.
+- **Global**: sends all traffic through the node selected in the GLOBAL group.
+- **Direct**: turns the proxy off. An empty Proxies page is normal in this mode.
 
 ## Update the profile URL
 
-When Jego changes its nodes, refresh once in Profile Center to pick up the latest ones.
+When Jego changes its nodes, update once to get the latest ones.
 
 <div class="clash-step-grid clash-step-grid--phone">
   <figure>
-    <img src="/images/clash-apple/iphone/09-node-library-en.webp" alt="The Nodes tab on iPhone listing profile URL sources and Update All Sources" loading="lazy">
-    <figcaption>Select the profile name on Home to open Profile Center, switch to Nodes, and select Update All Sources.</figcaption>
+    <img src="/images/clash-apple/iphone/07-row-menu-en.webp" alt="The menu shown after touching and holding a profile on iPhone, with Update and Copy Link" loading="lazy">
+    <figcaption>Tap Profiles at the bottom, touch and hold the Jego row, then choose Update. To update every profile at once, tap Update All below the list.</figcaption>
   </figure>
 </div>
 
-Select the ⓘ button beside a source to update just that one.
-
 ## No nodes after adding
 
-First check that the whole URL was pasted. Use the **Copy** button in the Dashboard, since selecting the text by hand often drops characters. Then select **Update All Sources** once on the **Nodes** tab. If the list is still empty, copy the subscription URL again from the Jego Dashboard and create the nodes again in Profile Center.
+1. On the Profiles tab, touch and hold the profile and choose **Update**.
+2. If there are still no nodes, copy the URL again with the **Copy** button in the Jego Dashboard. Selecting the text by hand often drops characters.
+3. If the Universal URL does not work, copy the **Mihomo** row and add it with [the steps above](#add-another).
+
+## 1.0.21 and earlier {#older-versions}
+
+If there is no Profiles tab at the bottom of the iPhone screen, you have 1.0.21 or earlier. Tap the profile name at the top left of Home to add a profile, then return to Home and tap **START**.
+
+After updating to 1.0.22 in the App Store, follow the steps above.
 
 See the [official Clash iOS guide](https://clash.md/guide/ios) for more interface details.
 
