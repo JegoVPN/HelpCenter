@@ -116,7 +116,7 @@ Added rules are suitable for scenarios where specific domains need to go through
 
 ## Enable Proxy
 
-Then return to the dashboard: **select Rule for outbound mode**, **turn on TUN (virtual network card)**, then click **Start in the bottom right corner**.
+Then return to the dashboard: **select Rule for outbound mode**, **turn on TUN (virtual network card)**, then click the **Start button** (▶). In 0.9.1 and later it is on the right side of the status card at the top; in 0.9.0 and earlier it is in the bottom right corner. The screenshot below shows an older version.
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FMsBeIDztWugUwwvG8IFR_2Fimage_1.png" alt="Enable proxy">
 
@@ -169,6 +169,16 @@ In Global mode, foreign traffic goes through the proxy as usual; mainland traffi
 
 ## FlClash Mobile Version Usage Tutorial
 
-Please watch from 2 minutes 04 seconds of this video.
+These steps are for Android phones and follow the 0.9.7 interface. Differences in older versions are noted in parentheses.
+
+1. **Install**: On your phone, open the [FlClash releases page](https://github.com/chen08209/FlClash/releases), expand Assets under the latest version, then download and install the file whose name ends in `android-arm64.apk`. For older 32-bit phones, choose `android-armv7.apk`. On first launch, read the disclaimer and tap <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Agree</span>.
+2. **Copy the subscription URL**: Open <https://jego.us> in the phone browser, sign in, and copy the **Universal (all apps)** row under **Mobile Proxy**.
+3. **Import the subscription**: Back in FlClash, tap <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Profiles</span> at the bottom, tap <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Add profile</span> in the middle of the page (if you already have a profile, tap the **+** icon), and choose <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Link</span> (called **URL** in 0.8.99 and earlier). Paste the subscription URL and tap ✓ in the upper right corner (<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Submit</span> in 0.9.0 and earlier). The import worked when the new profile appears in the list.
+4. **Start**: Tap <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Dashboard</span> at the bottom, set the outbound mode to <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Rule</span>, then tap the Start button ▶ on the right side of the status card (bottom right corner in 0.9.0 and earlier). The first time, the phone asks whether to allow a VPN connection. Tap Allow or OK.
+5. **Switch nodes**: Tap <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Proxies</span> at the bottom, open **❇️Manual Select**, and choose a node.
+
+If websites do not open after connecting, switch to another node first. If that does not help, tap **three dots -> Sync** on the profile under <span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">Profiles</span> to update the subscription, then try again.
+
+You can also watch the video, starting at 2 minutes 04 seconds. It shows an older version, so follow the steps above where button positions differ.
 
 <YouTube videoId="HtZWdMHui6I" title="FlClash Usage Tutorial Video" />

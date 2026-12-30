@@ -117,7 +117,7 @@ FlClash 是基于 Mihomo（原 Clash Meta）的开源客户端，官方提供 Wi
 
 ## 开启代理
 
-然后回到仪表盘：**出站模式选规则**，**虚拟网卡打开**，然后点击**右下角的开始**。
+然后回到仪表盘：**出站模式选规则**，**虚拟网卡打开**，然后点击**启动键**（▶）。0.9.1 及以上的启动键在最上方状态卡片的右侧，0.9.0 及以下在右下角。下图是旧版界面。
 
 <img src="/images/image_spaces_2FtaiByLw8cj0IZKJTlaiM_2Fuploads_2FMsBeIDztWugUwwvG8IFR_2Fimage_1.png" alt="开启代理">
 
@@ -170,6 +170,16 @@ FlClash 是基于 Mihomo（原 Clash Meta）的开源客户端，官方提供 Wi
 
 ## FlClash手机版本使用教程
 
-请从这个视频的2分04秒看起。
+以下步骤适用于安卓手机，按 0.9.7 的界面写，旧版不同的地方在括号里注明。
+
+1. **安装**：在手机上打开 [FlClash 下载页](https://github.com/chen08209/FlClash/releases)，展开最新版本的 Assets，下载文件名以 `android-arm64.apk` 结尾的安装包并安装。较老的 32 位手机选 `android-armv7.apk`。首次打开时，阅读免责声明后点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">同意</span>。
+2. **复制订阅地址**：用手机浏览器打开 <https://jego.us> 登录，在**订阅节点**里复制**通用（适配所有客户端）**那一行。
+3. **导入订阅**：回到 FlClash，点击底部的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">配置</span>，再点击页面中间的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">添加配置</span>（已经有配置时，点击 **+** 图标），选择<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">链接</span>（0.8.99 及更早的版本叫 **URL**）。粘贴订阅地址，点击右上角的 ✓（0.9.0 及以下点击<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">提交</span>）。列表里出现新的配置，就是导入成功了。
+4. **启动**：点击底部的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">仪表盘</span>，出站模式选<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">规则</span>，再点击状态卡片右侧的启动键 ▶（0.9.0 及以下在右下角）。第一次启动时，手机会询问是否允许建立 VPN 连接，点击允许或确定。
+5. **换节点**：点击底部的<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">代理</span>，点开 **❇️Manual Select**，选择一个节点。
+
+连接后打不开网站时，先换一个节点；仍然不行，就在<span style="background-color:green; color:white; padding:2px 6px; border-radius:3px;">配置</span>页点击该配置的**三个点 -> 同步**，更新订阅后再试。
+
+也可以看视频演示，从 2 分 04 秒开始。视频是旧版界面，按钮位置与新版不同时，以上面的步骤为准。
 
 <YouTube videoId="HtZWdMHui6I" title="FlClash 使用教程视频" />
