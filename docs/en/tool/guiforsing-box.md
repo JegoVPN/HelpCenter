@@ -33,10 +33,6 @@ description: Install GUI.for.SingBox, import the Jego subscription, and start th
 
 GUI.for.SingBox is a graphical client made by the open source community based on the sing-box kernel in Windows systems. It provides an intuitive graphical interface to manage sing-box proxy configurations, supporting subscription import, node selection and other functions.
 
-::: info Welcome
-Welcome to the 2025 GUI.for.SingBox usage tutorial
-:::
-
 > Tip: GUI.for.SingBox takes some getting used to. Unless you specifically need the sing-box kernel, [FlClash](/en/subscription/clients/flclash) is the easier choice.
 
 ## Get GUI.for.SingBox

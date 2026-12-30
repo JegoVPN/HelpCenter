@@ -33,8 +33,8 @@ description: A multi-platform proxy client based on Mihomo (formerly ClashMeta),
 
 A multi-platform proxy client based on Mihomo (formerly ClashMeta), simple to use, open source and ad-free.
 
-::: info Welcome
-Welcome to the 2025 FlClash usage tutorial
+::: info Versions covered
+This guide follows FlClash 0.9.7, and the steps note where older versions differ. Some screenshots come from an earlier version, so follow the button names and positions in the text.
 :::
 
 FlClash is an open-source client based on Mihomo (formerly Clash Meta), with official builds for Windows, macOS, Linux, and Android.

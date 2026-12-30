@@ -33,10 +33,6 @@ description: 介绍如何安装 GUI.for.SingBox、导入无忧行订阅并开始
 
 GUI.for.SingBox是开源社区基于sing-box内核在Windows系统里做的图形客户端。它提供了直观的图形界面来管理sing-box代理配置，支持订阅导入、节点选择等功能。
 
-::: info 欢迎
-欢迎阅读2025年GUI.for.SingBox使用教程
-:::
-
 > 提示：GUI.for.SingBox 的上手体验一般。如果不是特别需要 sing-box 内核，建议优先使用 [FlClash](flclash)。
 
 ## 获取 GUI.for.SingBox

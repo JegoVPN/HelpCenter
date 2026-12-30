@@ -33,8 +33,6 @@ description: 介绍 ClashBox 在 HarmonyOS 上的安装和订阅步骤；该软�
 
 ClashBox/ClashNEXT是首个基于Navigation框架的HarmonyOS NEXT(OpenHarmony)平台的代理软件，使用改版的Mihomo(ClashMeta)内核。
 
-欢迎阅读2025年的ClashBox/ClashNEXT使用教程
-
 ::: danger 注意
 ClashBox暂未开源，请谨慎使用。
 :::

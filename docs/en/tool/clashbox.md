@@ -33,8 +33,6 @@ description: Install ClashBox on HarmonyOS and import a subscription; it is not 
 
 ClashBox/ClashNEXT is the first proxy software based on the Navigation framework for HarmonyOS NEXT(OpenHarmony) platform, using a modified Mihomo(ClashMeta) kernel.
 
-Welcome to the 2025 ClashBox/ClashNEXT usage tutorial
-
 ::: danger Note
 ClashBox is not yet open source, please use with caution.
 :::

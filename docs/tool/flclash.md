@@ -33,8 +33,8 @@ description: 基于Mihomo（原ClashMeta）的多平台代理客户端，简单�
 
 基于Mihomo（原ClashMeta）的多平台代理客户端，简单易用，开源无广告。
 
-::: info 欢迎
-欢迎阅读2025年FlClash使用教程
+::: info 适用版本
+本教程按 FlClash 0.9.7 编写，旧版操作不同的地方已在步骤里注明。部分截图来自较早的版本，按钮名称和位置以文字说明为准。
 :::
 
 FlClash 是基于 Mihomo（原 Clash Meta）的开源客户端，官方提供 Windows、macOS、Linux 和 Android 版本。
